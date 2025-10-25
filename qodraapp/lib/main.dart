@@ -29,7 +29,6 @@ class QodraApp extends StatelessWidget {
       onGenerateRoute: onGenerateRoute,
       initialRoute: SplashView.routeName,
       supportedLocales: S.delegate.supportedLocales,
-      title: 'Flutter Demo',
     );
   }
 }
