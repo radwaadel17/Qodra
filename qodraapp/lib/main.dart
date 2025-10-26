@@ -3,7 +3,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:qodraapp/core/services/on_generate_routes.dart';
 import 'package:qodraapp/core/services/service_locator.dart';
 import 'package:qodraapp/core/services/shared_perefrences.dart';
-import 'package:qodraapp/features/splash_screen/presentation/views/splash_view.dart';
+import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 void main() async {
@@ -27,7 +27,7 @@ class QodraApp extends StatelessWidget {
       locale: const Locale('ar'),
       debugShowCheckedModeBanner: false,
       onGenerateRoute: onGenerateRoute,
-      initialRoute: SplashView.routeName,
+      initialRoute: RoutesName.splashScreen,
       supportedLocales: S.delegate.supportedLocales,
     );
   }

@@ -1,10 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/features/splash_screen/presentation/views/splash_view.dart';
 /// Centralized route names
 
 Route<dynamic> onGenerateRoute(RouteSettings settings) {
   switch (settings.name) {
-    case SplashView.routeName:
+    case RoutesName.splashScreen:
       return MaterialPageRoute(
         builder: (_) => const SplashView(),
         settings: settings,
