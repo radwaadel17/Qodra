@@ -21,8 +21,5 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
 }
 
 
-/// Example pages included so this file is self-contained.
-/// Replace these with your real pages or import them instead.
-
 
 
