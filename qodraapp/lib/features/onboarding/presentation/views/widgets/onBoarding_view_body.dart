@@ -1,3 +1,4 @@
+// ignore: file_names
 import 'package:flutter/material.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/widgets/custom_page_view.dart';
 
@@ -6,6 +7,10 @@ class OnBoardingViewBody extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const CustomPageView();
+    return const Column(
+      children: [
+        CustomPageView(),
+      ],
+     );
   }
 }

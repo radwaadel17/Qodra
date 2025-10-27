@@ -6,9 +6,9 @@ class CustomPageView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return  PageView(
+    return PageView(
       children:const [
-      PageViewItem()
+      PageViewItem() , 
       ],
     );
   }
