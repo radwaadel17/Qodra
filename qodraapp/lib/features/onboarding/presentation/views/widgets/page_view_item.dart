@@ -30,10 +30,10 @@ class _PageViewItemState extends State<PageViewItem> {
                   height: 56.h,
                 ),
                 SizedBox(
-                    width: context.screenWidth * 0.8,
+                    width: context.screenWidth * 0.9,
                     child: Text(
                       widget.onBoardingEntity.title,
-                      style: AppTextStyles.text20Medium,
+                      style: AppTextStyles.text20Medium.copyWith(height: 1.3),
                       textAlign: TextAlign.center,
                     )),
                 SizedBox(
