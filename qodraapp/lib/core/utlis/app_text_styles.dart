@@ -1,93 +1,94 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class AppTextStyles {
-  static const TextStyle text24Medium = TextStyle(
+  static TextStyle text24Medium = TextStyle(
     fontFamily: 'Cairo',
-    fontSize: 24,
+    fontSize: 24.sp,
     fontWeight: FontWeight.w500,
     height: 1.0,
   );
 
-  static const TextStyle text24Regular = TextStyle(
+  static TextStyle text24Regular = TextStyle(
     fontFamily: 'Cairo',
-    fontSize: 24,
+    fontSize: 24.sp,
     fontWeight: FontWeight.w400,
     height: 1.0,
   );
 
-  static const TextStyle text22Medium = TextStyle(
+  static TextStyle text22Medium = TextStyle(
     fontFamily: 'Cairo',
-    fontSize: 22,
+    fontSize: 22.sp,
     fontWeight: FontWeight.w500,
     height: 1.0,
   );
 
-  static const TextStyle text22Regular = TextStyle(
+  static TextStyle text22Regular = TextStyle(
     fontFamily: 'Cairo',
-    fontSize: 22,
+    fontSize: 22.sp,
     fontWeight: FontWeight.w400,
     height: 1.0,
   );
 
-  static const TextStyle text20Medium = TextStyle(
+  static TextStyle text20Medium = TextStyle(
     fontFamily: 'Cairo',
-    fontSize: 20,
+    fontSize: 20.sp,
     fontWeight: FontWeight.w500,
     height: 1.0,
   );
 
-  static const TextStyle text20Regular = TextStyle(
+  static TextStyle text20Regular = TextStyle(
     fontFamily: 'Cairo',
-    fontSize: 20,
+    fontSize: 20.sp,
     fontWeight: FontWeight.w400,
     height: 1.0,
   );
 
-  static const TextStyle text18Medium = TextStyle(
+  static TextStyle text18Medium = TextStyle(
     fontFamily: 'Cairo',
-    fontSize: 18,
+    fontSize: 18.sp,
     fontWeight: FontWeight.w500,
     height: 1.0,
   );
 
-  static const TextStyle text18Regular = TextStyle(
+  static TextStyle text18Regular = TextStyle(
     fontFamily: 'Cairo',
-    fontSize: 18,
+    fontSize: 18.sp,
     fontWeight: FontWeight.w400,
     height: 1.0,
   );
 
-  static const TextStyle text16Medium = TextStyle(
+  static TextStyle text16Medium = TextStyle(
     fontFamily: 'Cairo',
-    fontSize: 16,
+    fontSize: 16.sp,
     fontWeight: FontWeight.w500,
     height: 1.0,
   );
 
-  static const TextStyle text16Regular = TextStyle(
+  static TextStyle text16Regular = TextStyle(
     fontFamily: 'Cairo',
-    fontSize: 16,
+    fontSize: 16.sp,
     fontWeight: FontWeight.w400,
-    height: 1.0,
+    height: 1.5,
   );
 
-  static const TextStyle text14Medium = TextStyle(
+  static TextStyle text14Medium = TextStyle(
     fontFamily: 'Cairo',
-    fontSize: 14,
+    fontSize: 14.sp,
     fontWeight: FontWeight.w500,
     height: 1.0,
   );
 
-  static const TextStyle text14Regular = TextStyle(
+  static TextStyle text14Regular = TextStyle(
     fontFamily: 'Cairo',
-    fontSize: 14,
+    fontSize: 14.sp,
     fontWeight: FontWeight.w400,
     height: 1.0,
   );
 
-  static const TextStyle text12Regular = TextStyle(
+  static TextStyle text12Regular = TextStyle(
     fontFamily: 'Cairo',
-    fontSize: 12,
+    fontSize: 12.sp,
     fontWeight: FontWeight.w400,
     height: 1.0,
   );

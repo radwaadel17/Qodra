@@ -6,12 +6,20 @@ class Assets {
   /// assets/images/LogoImage.png
   static const String imagesLogoImage = "assets/images/LogoImage.png";
 
+  /// Assets for imagesOnboardingImageOne
+  /// assets/images/OnboardingImageOne.svg
+  static const String imagesOnboardingImageOne = "assets/images/OnboardingImageOne.svg";
+
+  /// Assets for imagesOnboardingImageThree
+  /// assets/images/OnboardingImageThree.svg
+  static const String imagesOnboardingImageThree = "assets/images/OnboardingImageThree.svg";
+
+  /// Assets for imagesOnboardingImageTwo
+  /// assets/images/OnboardingImageTwo.svg
+  static const String imagesOnboardingImageTwo = "assets/images/OnboardingImageTwo.svg";
+
   /// Assets for imagesQodraLogoTxt
   /// assets/images/QodraLogoTxt.svg
   static const String imagesQodraLogoTxt = "assets/images/QodraLogoTxt.svg";
-
-  /// Assets for imagesTyre 1
-  /// assets/images/tyre 1.svg
-  static const String imagesTyre1 = "assets/images/tyre 1.svg";
 }
 
