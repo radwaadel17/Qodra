@@ -2,6 +2,10 @@
 class Assets {
   Assets._();
   
+  /// Assets for imagesArrowIcon
+  /// assets/images/arrowIcon.svg
+  static const String imagesArrowIcon = "assets/images/arrowIcon.svg";
+
   /// Assets for imagesLogoImage
   /// assets/images/LogoImage.png
   static const String imagesLogoImage = "assets/images/LogoImage.png";
