@@ -9,7 +9,9 @@ class OnBoardingViewBody extends StatelessWidget {
   Widget build(BuildContext context) {
     return const Column(
       children: [
-        CustomPageView(),
+        Expanded(child: CustomPageView()),
+        //dots indicator
+        //buttom
       ],
      );
   }

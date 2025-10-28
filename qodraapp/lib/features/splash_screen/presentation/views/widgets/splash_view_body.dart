@@ -3,6 +3,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:qodraapp/core/functions/splash_animation.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
+import 'package:qodraapp/core/utlis/app_routes_name.dart';
 
 class SplashViewBody extends StatefulWidget {
   const SplashViewBody({super.key});
@@ -21,19 +22,19 @@ class _SplashViewBodyState extends State<SplashViewBody>
   late final Animation<double> textOpacity;
   @override
   void initState() {
-    // TODO: implement initState
     super.initState();
     _initAnimations();
     _startAnimations();
+    _navigate();
   }
 
   @override
   void dispose() {
-    // TODO: implement dispose
-    super.dispose();
     logoController.dispose();
     textController.dispose();
     textOpacityController.dispose();
+    super.dispose();
+
   }
 
   @override
@@ -100,5 +101,10 @@ class _SplashViewBodyState extends State<SplashViewBody>
     await logoController.forward();
     textController.forward();
     textOpacityController.forward();
+  }
+  _navigate() async {
+    await Future.delayed(const Duration(seconds: 2), () {
+      Navigator.pushReplacementNamed(context, RoutesName.onboardingScreen);
+    });
   }
 }
