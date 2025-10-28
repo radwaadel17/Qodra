@@ -1,6 +1,5 @@
 // ignore: file_names
 import 'package:flutter/material.dart';
-import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/screen_size.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/widgets/arrow_icon.dart';
@@ -27,6 +26,9 @@ class _OnBoardingViewBodyState extends State<OnBoardingViewBody> {
 
   @override
   Widget build(BuildContext context) {
+    bool isSmallScreen =
+        context.screenHeight < 600 || context.screenHeight < 350;
+    double screenHeight = context.screenHeight;
     return SafeArea(
       child: Stack(
         children: [
@@ -34,7 +36,8 @@ class _OnBoardingViewBodyState extends State<OnBoardingViewBody> {
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               SizedBox(
-                height: context.screenHeight * 0.5.h,
+                height:
+                    isSmallScreen ? screenHeight * 0.45 : screenHeight * 0.55,
                 child: CustomPageView(
                   pageController: pageController,
                   onPageChanged: (pageNum) {
@@ -48,7 +51,7 @@ class _OnBoardingViewBodyState extends State<OnBoardingViewBody> {
             ],
           ),
           Positioned(
-            bottom: context.screenHeight * 0.12,
+            bottom: isSmallScreen ? screenHeight * 0.04 : screenHeight * 0.06,
             right: 0,
             left: 0,
             child: CustomTextButton(

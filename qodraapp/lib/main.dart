@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -7,9 +8,14 @@ import 'package:qodraapp/core/services/shared_perefrences.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/generated/l10n.dart';
+import 'package:device_preview/device_preview.dart';
+
 
 void main() async {
-  runApp(const QodraApp());
+  runApp(  DevicePreview(
+      enabled: !kReleaseMode,
+      builder: (context) => const QodraApp(), // Wrap your app
+    ),);
   setup();
   await SharedPrefs.init();
 }
@@ -32,6 +38,7 @@ class QodraApp extends StatelessWidget {
           GlobalWidgetsLocalizations.delegate,
           GlobalCupertinoLocalizations.delegate,
         ],
+         builder: DevicePreview.appBuilder,
         locale: const Locale('ar'),
         debugShowCheckedModeBanner: false,
         onGenerateRoute: onGenerateRoute,
