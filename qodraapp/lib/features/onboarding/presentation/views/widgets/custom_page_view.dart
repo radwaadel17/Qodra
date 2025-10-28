@@ -4,11 +4,18 @@ import 'package:qodraapp/features/onboarding/domain/entities/on_boarding_entity.
 import 'package:qodraapp/features/onboarding/presentation/views/widgets/page_view_item.dart';
 
 class CustomPageView extends StatelessWidget {
-  const CustomPageView({super.key});
-
+  const CustomPageView(
+      {super.key,
+      required this.pageController,
+      required this.onPageChanged,
+      });
+  final PageController pageController;
+  final Function(int)? onPageChanged;
   @override
   Widget build(BuildContext context) {
     return PageView(
+      controller: pageController,
+      onPageChanged: onPageChanged,
       reverse: true,
       children: [
         PageViewItem(
