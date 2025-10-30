@@ -77,6 +77,7 @@ class _CustomTextFieldState extends State<CustomTextField> {
           hintStyle: AppTextStyles.text14Regular,
           enabledBorder: styleTextField(),
           focusedBorder: styleTextField(),
+          disabledBorder: styleTextField(),
           errorBorder: styleTextFieldError(),           // ← أضف دي
          
         ),

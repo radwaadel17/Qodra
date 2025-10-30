@@ -81,9 +81,9 @@ class _LoginViewBodyState extends State<LoginViewBody> {
                       globalKey.currentState!.save();
                      }
                      else{
-                      AutovalidateMode.always;
+                      
                       setState(() {
-                        
+                        AutovalidateMode.always;
                       });
                      }
                       })),
