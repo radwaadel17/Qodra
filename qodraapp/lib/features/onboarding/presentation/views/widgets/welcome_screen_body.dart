@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
+import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
 import 'package:qodraapp/core/utlis/screen_size.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
@@ -68,7 +69,9 @@ class WelcomeViewBody extends StatelessWidget {
             ),
             SizedBox(
               width: context.screenWidth,
-              child: CustomTextButton(text: 'استمرار', onPressed: () {}),
+              child: CustomTextButton(text: 'استمرار', onPressed: () {
+                Navigator.pushReplacementNamed(context, RoutesName.signInScreen);
+              }),
             )
           ],
         ),
