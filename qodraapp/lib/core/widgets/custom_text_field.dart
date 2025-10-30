@@ -28,6 +28,7 @@ class _CustomTextFieldState extends State<CustomTextField> {
     return Padding(
       padding: EdgeInsets.symmetric(horizontal: 16.w),
       child: TextFormField(
+        // ignore: body_might_complete_normally_nullable
         validator: (value) {
           if(value == null || value.isEmpty == true){
             return ' هذا الحقل مطلوب' ;
