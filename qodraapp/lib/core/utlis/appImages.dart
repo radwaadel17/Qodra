@@ -25,5 +25,9 @@ class Assets {
   /// Assets for imagesQodraLogoTxt
   /// assets/images/QodraLogoTxt.svg
   static const String imagesQodraLogoTxt = "assets/images/QodraLogoTxt.svg";
+
+  /// Assets for imagesQodraSvg
+  /// assets/images/qodraSvg.svg
+  static const String imagesQodraSvg = "assets/images/qodraSvg.svg";
 }
 

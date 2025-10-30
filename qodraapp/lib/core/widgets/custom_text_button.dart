@@ -8,11 +8,12 @@ class CustomTextButton extends StatelessWidget {
     super.key,
     required this.text,
     required this.onPressed,
-    this.isOutlined,
+    this.isOutlined, this.width,
   });
   final String text;
   final void Function()? onPressed;
   final bool? isOutlined;
+  final double? width ;
   @override
   Widget build(BuildContext context) {
     return Padding(
@@ -32,7 +33,7 @@ class CustomTextButton extends StatelessWidget {
                         borderRadius: BorderRadius.circular(10.r))),
             onPressed: onPressed,
             child: Text(
-              'التالي',
+              text,
               style: AppTextStyles.text20Medium.copyWith(
                   color: isOutlined == true ? AppColors.main : AppColors.white),
             )),
