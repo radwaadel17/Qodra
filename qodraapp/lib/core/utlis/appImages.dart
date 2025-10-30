@@ -6,6 +6,22 @@ class Assets {
   /// assets/images/arrowIcon.svg
   static const String imagesArrowIcon = "assets/images/arrowIcon.svg";
 
+  /// Assets for imagesDeviceIcon
+  /// assets/images/DeviceIcon.svg
+  static const String imagesDeviceIcon = "assets/images/DeviceIcon.svg";
+
+  /// Assets for imagesEyeIcon
+  /// assets/images/eyeIcon.svg
+  static const String imagesEyeIcon = "assets/images/eyeIcon.svg";
+
+  /// Assets for imagesEyeIconDisabled
+  /// assets/images/eyeIconDisabled.png
+  static const String imagesEyeIconDisabled = "assets/images/eyeIconDisabled.png";
+
+  /// Assets for imagesLockIcon
+  /// assets/images/lockIcon.svg
+  static const String imagesLockIcon = "assets/images/lockIcon.svg";
+
   /// Assets for imagesLogoImage
   /// assets/images/LogoImage.png
   static const String imagesLogoImage = "assets/images/LogoImage.png";
@@ -25,9 +41,5 @@ class Assets {
   /// Assets for imagesQodraLogoTxt
   /// assets/images/QodraLogoTxt.svg
   static const String imagesQodraLogoTxt = "assets/images/QodraLogoTxt.svg";
-
-  /// Assets for imagesQodraSvg
-  /// assets/images/qodraSvg.svg
-  static const String imagesQodraSvg = "assets/images/qodraSvg.svg";
 }
 

@@ -16,28 +16,25 @@ class CustomTextButton extends StatelessWidget {
   final double? width ;
   @override
   Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 16),
-      child: SizedBox(
-        height: 46.h,
-        child: TextButton(
-            style: TextButton.styleFrom(
-                backgroundColor:
-                    isOutlined == true ? AppColors.white : AppColors.main,
-                shape: isOutlined == true
-                    ? RoundedRectangleBorder(
-                        side: const BorderSide(color: AppColors.main, width: 1),
-                        borderRadius: BorderRadius.circular(10.r),
-                      )
-                    : RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(10.r))),
-            onPressed: onPressed,
-            child: Text(
-              text,
-              style: AppTextStyles.text20Medium.copyWith(
-                  color: isOutlined == true ? AppColors.main : AppColors.white),
-            )),
-      ),
+    return SizedBox(
+      height: 46.h,
+      child: TextButton(
+          style: TextButton.styleFrom(
+              backgroundColor:
+                  isOutlined == true ? AppColors.white : AppColors.main,
+              shape: isOutlined == true
+                  ? RoundedRectangleBorder(
+                      side: const BorderSide(color: AppColors.main, width: 1),
+                      borderRadius: BorderRadius.circular(10.r),
+                    )
+                  : RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(10.r))),
+          onPressed: onPressed,
+          child: Text(
+            text,
+            style: AppTextStyles.text20Medium.copyWith(
+                color: isOutlined == true ? AppColors.main : AppColors.white),
+          )),
     );
   }
 }

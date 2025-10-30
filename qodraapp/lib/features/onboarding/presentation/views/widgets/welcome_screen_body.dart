@@ -68,7 +68,7 @@ class WelcomeViewBody extends StatelessWidget {
               height: 64.h,
             ),
             SizedBox(
-              width: context.screenWidth,
+              width: context.screenWidth * 0.9,
               child: CustomTextButton(text: 'استمرار', onPressed: () {
                 Navigator.pushReplacementNamed(context, RoutesName.signInScreen);
               }),
