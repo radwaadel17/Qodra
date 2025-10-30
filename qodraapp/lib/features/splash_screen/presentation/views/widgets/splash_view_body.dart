@@ -80,19 +80,19 @@ class _SplashViewBodyState extends State<SplashViewBody>
   _initAnimations() {
     logoController = AnimationController(
       vsync: this,
-      duration: const Duration(milliseconds: 800),
+      duration: const Duration(milliseconds: 1000),
     );
     logoAnimation =
         createSlideAnimation(logoController, const Offset(1, 0), Offset.zero);
     textController = AnimationController(
       vsync: this,
-      duration: const Duration(milliseconds: 800),
+      duration: const Duration(milliseconds: 1000),
     );
     textAnimation =
         createSlideAnimation(textController, const Offset(-1, 0), Offset.zero);
     textOpacityController = AnimationController(
       vsync: this,
-      duration: const Duration(milliseconds: 300),
+      duration: const Duration(milliseconds: 500),
     );
     textOpacity = createFadeAnimation(controller: textOpacityController);
   }
@@ -103,7 +103,7 @@ class _SplashViewBodyState extends State<SplashViewBody>
     textOpacityController.forward();
   }
   _navigate() async {
-    await Future.delayed(const Duration(seconds: 2), () {
+    await Future.delayed(const Duration(seconds: 5), () {
       Navigator.pushReplacementNamed(context, RoutesName.onboardingScreen);
     });
   }
