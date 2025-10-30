@@ -1,5 +1,6 @@
 // ignore: file_names
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/screen_size.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
@@ -55,11 +56,14 @@ class _OnBoardingViewBodyState extends State<OnBoardingViewBody> {
             bottom: isSmallScreen ? screenHeight * 0.04 : screenHeight * 0.06,
             right: 0,
             left: 0,
-            child: CustomTextButton(
-                text: 'التالي',
-                onPressed: () {
-                  _logicOfPageView();
-                }),
+            child: Padding(
+              padding: EdgeInsets.symmetric(horizontal: 16.w),
+              child: CustomTextButton(
+                  text: 'التالي',
+                  onPressed: () {
+                    _logicOfPageView();
+                  }),
+            ),
           ),
           const ArrowIcon(),
           SkipText(

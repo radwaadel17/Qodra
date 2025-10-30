@@ -8,3 +8,10 @@ import 'package:qodraapp/core/utlis/app_colors.dart';
                     borderRadius: BorderRadius.circular(10.r) , 
                   );
   }
+
+   OutlineInputBorder styleTextFieldError() {
+    return OutlineInputBorder(
+                    borderSide: const BorderSide(width: 2 , color: AppColors.main),
+                    borderRadius: BorderRadius.circular(10.r) , 
+                  );
+  }

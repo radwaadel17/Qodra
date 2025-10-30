@@ -17,7 +17,7 @@ class LoginViewBody extends StatefulWidget {
 }
 
 class _LoginViewBodyState extends State<LoginViewBody> {
-  GlobalKey globalKey = GlobalKey();
+  GlobalKey<FormState> globalKey = GlobalKey();
   @override
   Widget build(BuildContext context) {
     return SingleChildScrollView(
@@ -77,7 +77,15 @@ class _LoginViewBodyState extends State<LoginViewBody> {
                   width: context.screenWidth * 0.9,
                   child:
                       CustomTextButton(text: 'تسجيل الدخول', onPressed: () {
+                     if(globalKey.currentState!.validate()){
+                      globalKey.currentState!.save();
+                     }
+                     else{
+                      AutovalidateMode.always;
+                      setState(() {
                         
+                      });
+                     }
                       })),
               SizedBox(
                 height: 10.h,

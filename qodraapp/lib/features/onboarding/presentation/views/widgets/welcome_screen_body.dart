@@ -48,7 +48,7 @@ class WelcomeViewBody extends StatelessWidget {
               height: 16.h,
             ),
             SizedBox(
-                width: context.screenWidth,
+                width: context.screenWidth *0.9,
                 child: CustomTextButton(
                   text: 'العربية',
                   onPressed: () {},
@@ -58,7 +58,7 @@ class WelcomeViewBody extends StatelessWidget {
               height: 16.h,
             ),
             SizedBox(
-                width: context.screenWidth,
+                width: context.screenWidth *0.9,
                 child: CustomTextButton(
                   text: 'English',
                   onPressed: () {},
@@ -70,7 +70,7 @@ class WelcomeViewBody extends StatelessWidget {
             SizedBox(
               width: context.screenWidth * 0.9,
               child: CustomTextButton(text: 'استمرار', onPressed: () {
-                Navigator.pushReplacementNamed(context, RoutesName.signInScreen);
+                Navigator.pushNamed(context, RoutesName.signInScreen);
               }),
             )
           ],
