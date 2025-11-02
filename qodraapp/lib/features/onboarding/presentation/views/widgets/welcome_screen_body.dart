@@ -1,20 +1,32 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:qodraapp/core/cubits/localization_cubit/localization_cubit.dart';
+import 'package:qodraapp/core/functions/error_bar_function.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
 import 'package:qodraapp/core/utlis/screen_size.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
 
-class WelcomeViewBody extends StatelessWidget {
+class WelcomeViewBody extends StatefulWidget {
   const WelcomeViewBody({super.key});
 
+  @override
+  State<WelcomeViewBody> createState() => _WelcomeViewBodyState();
+}
+
+class _WelcomeViewBodyState extends State<WelcomeViewBody> {
+  bool? isArabic ;
   @override
   Widget build(BuildContext context) {
     return SafeArea(
       child: Center(
         child: Column(
           children: [
+            SizedBox(
+              height: 16.h,
+            ),
             SizedBox(
                 height: 100.h,
                 width: 100.w,
@@ -48,30 +60,47 @@ class WelcomeViewBody extends StatelessWidget {
               height: 16.h,
             ),
             SizedBox(
-                width: context.screenWidth *0.9,
+                width: context.screenWidth * 0.9,
                 child: CustomTextButton(
                   text: 'العربية',
-                  onPressed: () {},
+                  onPressed: () {
+                    setState(() {
+                      isArabic = true ;
+                    });
+                  },
                   isOutlined: true,
+                  width: isArabic != null && isArabic == true ? 3 : 1,
                 )),
             SizedBox(
               height: 16.h,
             ),
             SizedBox(
-                width: context.screenWidth *0.9,
+                width: context.screenWidth * 0.9,
                 child: CustomTextButton(
                   text: 'English',
-                  onPressed: () {},
+                  onPressed: () {
+                    isArabic = false;
+                    setState(() {});
+                  },
                   isOutlined: true,
+                  width: isArabic != null && isArabic == false ? 3 : 1,
                 )),
             SizedBox(
-              height: 64.h,
+              height: 32.h,
             ),
             SizedBox(
               width: context.screenWidth * 0.9,
-              child: CustomTextButton(text: 'استمرار', onPressed: () {
-                Navigator.pushNamed(context, RoutesName.signInScreen);
-              }),
+              child: CustomTextButton(
+                  text: 'استمرار',
+                  onPressed: () {
+                    if(isArabic == null ){
+                      buildErrorBar(context, 'يرجى اختيار اللغة أولاً — Please select a language first') ;
+                      return ;
+                    }
+                    String langType = isArabic == true ? 'ar' : 'en' ;
+                    BlocProvider.of<LocalizationCubit>(context).changeLan(Locale(langType));
+                    Navigator.pushNamed(context, RoutesName.signInScreen);
+                  }),
             )
           ],
         ),

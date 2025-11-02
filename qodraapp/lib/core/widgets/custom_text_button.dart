@@ -8,12 +8,12 @@ class CustomTextButton extends StatelessWidget {
     super.key,
     required this.text,
     required this.onPressed,
-    this.isOutlined, this.width,
+    this.isOutlined, this.width, 
   });
   final String text;
   final void Function()? onPressed;
   final bool? isOutlined;
-  final double? width ;
+  final double? width ;  
   @override
   Widget build(BuildContext context) {
     return SizedBox(
@@ -24,7 +24,7 @@ class CustomTextButton extends StatelessWidget {
                   isOutlined == true ? AppColors.white : AppColors.main,
               shape: isOutlined == true
                   ? RoundedRectangleBorder(
-                      side: const BorderSide(color: AppColors.main, width: 1),
+                      side: BorderSide(color: AppColors.main, width: width!=null ? width! : 1 ),
                       borderRadius: BorderRadius.circular(10.r),
                     )
                   : RoundedRectangleBorder(
