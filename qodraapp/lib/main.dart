@@ -14,7 +14,9 @@ import 'package:qodraapp/generated/l10n.dart';
 import 'package:device_preview/device_preview.dart';
 
 void main() async {
-    WidgetsFlutterBinding.ensureInitialized();
+  WidgetsFlutterBinding.ensureInitialized();
+  setup();
+  await SharedPrefs.init();
   runApp(
     DevicePreview(
       enabled: !kReleaseMode,
@@ -24,8 +26,6 @@ void main() async {
       ), // Wrap your app
     ),
   );
-  setup();
-  await SharedPrefs.init();
 }
 
 class QodraApp extends StatelessWidget {
