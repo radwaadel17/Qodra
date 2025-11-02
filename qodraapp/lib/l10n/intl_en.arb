@@ -1,1 +1,11 @@
-{}
+{
+  "AppBarLogin": "Login",
+  "phoneNumber": "Phone Number",
+  "Password": "Password",
+  "forgetPassword": "Forgot your password?",
+  "loginButton": "Login",
+  "noAccountTitle": "Don’t have an account? ",
+  "noAccountAction": "Contact the workshop to register you in the system" , 
+  "requiredField": "This field is required"
+
+}

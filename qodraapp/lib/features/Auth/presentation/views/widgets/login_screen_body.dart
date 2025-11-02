@@ -8,6 +8,7 @@ import 'package:qodraapp/core/widgets/custom_text_button.dart';
 import 'package:qodraapp/core/widgets/custom_text_field.dart';
 import 'package:qodraapp/features/Auth/presentation/views/widgets/sub_title_text.dart';
 import 'package:qodraapp/features/Auth/presentation/views/widgets/text_span_log_in.dart';
+import 'package:qodraapp/generated/l10n.dart';
 
 class LoginViewBody extends StatefulWidget {
   const LoginViewBody({super.key});
@@ -28,7 +29,7 @@ class _LoginViewBodyState extends State<LoginViewBody> {
           autovalidateMode: autovalidateMode,
           child: Column(
             children: [
-              const CustomAppBar(),
+               CustomAppBar(txt: S.of(context).AppBarLogin,),
               SizedBox(
                 height: 32.h,
               ),
@@ -39,26 +40,26 @@ class _LoginViewBodyState extends State<LoginViewBody> {
               SizedBox(
                 height: 32.h,
               ),
-              const SubTitleText(txt: 'رقم الهاتف '),
+             SubTitleText(txt: S.of(context).phoneNumber),
               SizedBox(
                 height: 10.h,
               ),
-              const CustomTextField(
+               CustomTextField(
                 isPassword: false,
-                txt: 'رقم الهاتف',
+                txt:  S.of(context).phoneNumber,
                 prefixImage: Assets.imagesDeviceIcon,
                 textInputType: TextInputType.phone,
               ),
               SizedBox(
                 height: 16.h,
               ),
-              const SubTitleText(txt: 'كلمة السر'),
+              SubTitleText(txt:S.of(context).Password),
               SizedBox(
                 height: 10.h,
               ),
-              const CustomTextField(
+               CustomTextField(
                 isPassword: true,
-                txt: 'كلمة السر',
+                txt: S.of(context).Password,
                 prefixImage: Assets.imagesLockIcon,
                 textInputType: TextInputType.text,
               ),
@@ -66,11 +67,11 @@ class _LoginViewBodyState extends State<LoginViewBody> {
                 height: 5.h,
               ),
               Align(
-                  alignment: Alignment.topLeft,
+                  alignment:  AlignmentDirectional.topEnd,
                   child: Padding(
                     padding: EdgeInsets.symmetric(horizontal: 16.w),
                     child: Text(
-                      'هل نسيت كلمة السر؟',
+                      S.of(context).forgetPassword,
                       style: AppTextStyles.text12Regular,
                     ),
                   )),
@@ -80,7 +81,7 @@ class _LoginViewBodyState extends State<LoginViewBody> {
               SizedBox(
                   width: context.screenWidth * 0.9,
                   child:
-                      CustomTextButton(text: 'تسجيل الدخول', onPressed: () {
+                      CustomTextButton(text: S.of(context).loginButton, onPressed: () {
                      if(globalKey.currentState!.validate()){
                       globalKey.currentState!.save();
                      }

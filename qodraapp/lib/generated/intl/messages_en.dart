@@ -21,5 +21,22 @@ class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'en';
 
   final messages = _notInlinedMessages(_notInlinedMessages);
-  static Map<String, Function> _notInlinedMessages(_) => <String, Function>{};
+  static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
+    "AppBarLogin": MessageLookupByLibrary.simpleMessage("Login"),
+    "Password": MessageLookupByLibrary.simpleMessage("Password"),
+    "forgetPassword": MessageLookupByLibrary.simpleMessage(
+      "Forgot your password?",
+    ),
+    "loginButton": MessageLookupByLibrary.simpleMessage("Login"),
+    "noAccountAction": MessageLookupByLibrary.simpleMessage(
+      "Contact the workshop to register you in the system",
+    ),
+    "noAccountTitle": MessageLookupByLibrary.simpleMessage(
+      "Don’t have an account? ",
+    ),
+    "phoneNumber": MessageLookupByLibrary.simpleMessage("Phone Number"),
+    "requiredField": MessageLookupByLibrary.simpleMessage(
+      "This field is required",
+    ),
+  };
 }

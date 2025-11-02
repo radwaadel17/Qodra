@@ -39,7 +39,7 @@ class QodraApp extends StatelessWidget {
           GlobalCupertinoLocalizations.delegate,
         ],
          builder: DevicePreview.appBuilder,
-        locale: const Locale('ar'),
+        locale: const Locale('en'),
         debugShowCheckedModeBanner: false,
         onGenerateRoute: onGenerateRoute,
         initialRoute: RoutesName.splashScreen,

@@ -6,9 +6,9 @@ import 'package:qodraapp/core/utlis/app_text_styles.dart';
 
 class CustomAppBar extends StatelessWidget {
   const CustomAppBar({
-    super.key,
+    super.key, required this.txt,
   });
-
+  final String txt ; 
   @override
   Widget build(BuildContext context) {
     return SafeArea(
@@ -22,7 +22,7 @@ class CustomAppBar extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.all(8.0),
               child: Text(
-                'تسجيل الدخول',
+                txt , 
                 style: AppTextStyles.text18Medium,
               ),
             ),

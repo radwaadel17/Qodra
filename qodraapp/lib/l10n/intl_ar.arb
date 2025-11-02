@@ -1,1 +1,11 @@
-{}
+{
+  "AppBarLogin": "تسجيل الدخول",
+  "phoneNumber": "رقم الهاتف",
+  "Password": "كلمة السر",
+  "forgetPassword": "هل نسيت كلمة السر؟",
+  "loginButton": "تسجيل الدخول",
+  "noAccountTitle": "ليس لديك حساب؟",
+  "noAccountAction": "  تواصل مع الورشة لتسجيلك في النظام  " , 
+  "requiredField": "هذا الحقل مطلوب"
+
+}

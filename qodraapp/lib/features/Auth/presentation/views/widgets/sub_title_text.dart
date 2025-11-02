@@ -10,7 +10,7 @@ class SubTitleText extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Align(
-        alignment: Alignment.topRight,
+        alignment: AlignmentDirectional.topStart,
         child: Padding(
           padding: EdgeInsets.symmetric(horizontal: 16.w),
           child: Text(

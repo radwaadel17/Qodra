@@ -4,6 +4,7 @@ import 'package:flutter_svg/svg.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
 import 'package:qodraapp/features/Auth/presentation/views/widgets/style_text_field.dart';
+import 'package:qodraapp/generated/l10n.dart';
 
 class CustomTextField extends StatefulWidget {
   const CustomTextField({
@@ -30,9 +31,10 @@ class _CustomTextFieldState extends State<CustomTextField> {
       padding: EdgeInsets.symmetric(horizontal: 16.w),
       child: TextFormField(
         keyboardType: widget.textInputType,
+        // ignore: body_might_complete_normally_nullable
         validator: (value) {
           if(value == null || value.isEmpty == true){
-            return ' هذا الحقل مطلوب' ;
+            return S.of(context).requiredField ;
           }
         },
         obscureText: widget.isPassword ? isObscured : false,
