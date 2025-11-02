@@ -24,6 +24,9 @@ class MessageLookup extends MessageLookupByLibrary {
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "AppBarLogin": MessageLookupByLibrary.simpleMessage("Login"),
     "Password": MessageLookupByLibrary.simpleMessage("Password"),
+    "enterPhoneToSendCode": MessageLookupByLibrary.simpleMessage(
+      "Enter your phone number to send a verification code",
+    ),
     "forgetPassword": MessageLookupByLibrary.simpleMessage(
       "Forgot your password?",
     ),
@@ -32,11 +35,13 @@ class MessageLookup extends MessageLookupByLibrary {
       "Contact the workshop to register you in the system",
     ),
     "noAccountTitle": MessageLookupByLibrary.simpleMessage(
-      "Don’t have an account? ",
+      "Don’t have an account?",
     ),
     "phoneNumber": MessageLookupByLibrary.simpleMessage("Phone Number"),
     "requiredField": MessageLookupByLibrary.simpleMessage(
       "This field is required",
     ),
+    "resetPassword": MessageLookupByLibrary.simpleMessage("Reset Password"),
+    "sendCode": MessageLookupByLibrary.simpleMessage("Send Code"),
   };
 }

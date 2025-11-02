@@ -4,8 +4,10 @@
   "Password": "Password",
   "forgetPassword": "Forgot your password?",
   "loginButton": "Login",
-  "noAccountTitle": "Don’t have an account? ",
-  "noAccountAction": "Contact the workshop to register you in the system" , 
-  "requiredField": "This field is required"
-
+  "noAccountTitle": "Don’t have an account?",
+  "noAccountAction": "Contact the workshop to register you in the system",
+  "requiredField": "This field is required",
+  "resetPassword": "Reset Password",
+  "enterPhoneToSendCode": "Enter your phone number to send a verification code",
+  "sendCode": "Send Code"
 }

@@ -90,10 +90,10 @@ class S {
     return Intl.message('Login', name: 'loginButton', desc: '', args: []);
   }
 
-  /// `Don’t have an account? `
+  /// `Don’t have an account?`
   String get noAccountTitle {
     return Intl.message(
-      'Don’t have an account? ',
+      'Don’t have an account?',
       name: 'noAccountTitle',
       desc: '',
       args: [],
@@ -118,6 +118,31 @@ class S {
       desc: '',
       args: [],
     );
+  }
+
+  /// `Reset Password`
+  String get resetPassword {
+    return Intl.message(
+      'Reset Password',
+      name: 'resetPassword',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Enter your phone number to send a verification code`
+  String get enterPhoneToSendCode {
+    return Intl.message(
+      'Enter your phone number to send a verification code',
+      name: 'enterPhoneToSendCode',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Send Code`
+  String get sendCode {
+    return Intl.message('Send Code', name: 'sendCode', desc: '', args: []);
   }
 }
 

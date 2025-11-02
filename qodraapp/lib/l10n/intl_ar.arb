@@ -5,7 +5,9 @@
   "forgetPassword": "هل نسيت كلمة السر؟",
   "loginButton": "تسجيل الدخول",
   "noAccountTitle": "ليس لديك حساب؟",
-  "noAccountAction": "  تواصل مع الورشة لتسجيلك في النظام  " , 
-  "requiredField": "هذا الحقل مطلوب"
-
+  "noAccountAction": " تواصل مع الورشة لتسجيلك في النظام",
+  "requiredField": "هذا الحقل مطلوب",
+  "resetPassword": "استعادة كلمة السر",
+  "enterPhoneToSendCode": "ادخل رقم الهاتف لإرسال رمز التحقق",
+  "sendCode": "إرسال الرمز"
 }

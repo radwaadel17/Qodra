@@ -14,6 +14,7 @@ import 'package:qodraapp/generated/l10n.dart';
 import 'package:device_preview/device_preview.dart';
 
 void main() async {
+    WidgetsFlutterBinding.ensureInitialized();
   runApp(
     DevicePreview(
       enabled: !kReleaseMode,

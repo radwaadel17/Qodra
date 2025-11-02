@@ -41,5 +41,9 @@ class Assets {
   /// Assets for imagesQodraLogoTxt
   /// assets/images/QodraLogoTxt.svg
   static const String imagesQodraLogoTxt = "assets/images/QodraLogoTxt.svg";
+
+  /// Assets for imagesResetPassword
+  /// assets/images/resetPassword.png
+  static const String imagesResetPassword = "assets/images/resetPassword.png";
 }
 

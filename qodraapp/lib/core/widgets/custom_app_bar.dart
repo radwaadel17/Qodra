@@ -13,7 +13,7 @@ class CustomAppBar extends StatelessWidget {
   Widget build(BuildContext context) {
     return SafeArea(
       child: Padding(
-        padding: EdgeInsets.symmetric(horizontal: 8.w  , vertical: 8.h),
+        padding: EdgeInsets.symmetric(horizontal: 16.w  , vertical: 8.h),
         child: Row(
           children: [
             SvgPicture.asset(

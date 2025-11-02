@@ -24,15 +24,20 @@ class MessageLookup extends MessageLookupByLibrary {
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "AppBarLogin": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
     "Password": MessageLookupByLibrary.simpleMessage("كلمة السر"),
+    "enterPhoneToSendCode": MessageLookupByLibrary.simpleMessage(
+      "ادخل رقم الهاتف لإرسال رمز التحقق",
+    ),
     "forgetPassword": MessageLookupByLibrary.simpleMessage(
       "هل نسيت كلمة السر؟",
     ),
     "loginButton": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
     "noAccountAction": MessageLookupByLibrary.simpleMessage(
-      "  تواصل مع الورشة لتسجيلك في النظام  ",
+      " تواصل مع الورشة لتسجيلك في النظام",
     ),
     "noAccountTitle": MessageLookupByLibrary.simpleMessage("ليس لديك حساب؟"),
     "phoneNumber": MessageLookupByLibrary.simpleMessage("رقم الهاتف"),
     "requiredField": MessageLookupByLibrary.simpleMessage("هذا الحقل مطلوب"),
+    "resetPassword": MessageLookupByLibrary.simpleMessage("استعادة كلمة السر"),
+    "sendCode": MessageLookupByLibrary.simpleMessage("إرسال الرمز"),
   };
 }
