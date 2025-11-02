@@ -18,12 +18,14 @@ class LoginViewBody extends StatefulWidget {
 
 class _LoginViewBodyState extends State<LoginViewBody> {
   GlobalKey<FormState> globalKey = GlobalKey();
+  AutovalidateMode autovalidateMode = AutovalidateMode.disabled ;
   @override
   Widget build(BuildContext context) {
     return SingleChildScrollView(
       child: Center(
         child: Form(
           key: globalKey,
+          autovalidateMode: autovalidateMode,
           child: Column(
             children: [
               const CustomAppBar(),
@@ -45,6 +47,7 @@ class _LoginViewBodyState extends State<LoginViewBody> {
                 isPassword: false,
                 txt: 'رقم الهاتف',
                 prefixImage: Assets.imagesDeviceIcon,
+                textInputType: TextInputType.phone,
               ),
               SizedBox(
                 height: 16.h,
@@ -57,6 +60,7 @@ class _LoginViewBodyState extends State<LoginViewBody> {
                 isPassword: true,
                 txt: 'كلمة السر',
                 prefixImage: Assets.imagesLockIcon,
+                textInputType: TextInputType.text,
               ),
               SizedBox(
                 height: 5.h,
@@ -83,7 +87,7 @@ class _LoginViewBodyState extends State<LoginViewBody> {
                      else{
                       
                       setState(() {
-                        AutovalidateMode.always;
+                      autovalidateMode = AutovalidateMode.always;
                       });
                      }
                       })),

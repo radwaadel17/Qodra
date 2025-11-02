@@ -10,11 +10,12 @@ class CustomTextField extends StatefulWidget {
     super.key,
     required this.txt,
     required this.prefixImage,
-    required this.isPassword,
+    required this.isPassword, this.textInputType,
   });
   final String txt;
   final String prefixImage;
   final bool isPassword;
+  final TextInputType? textInputType ;
 
   @override
   State<CustomTextField> createState() => _CustomTextFieldState();
@@ -28,7 +29,7 @@ class _CustomTextFieldState extends State<CustomTextField> {
     return Padding(
       padding: EdgeInsets.symmetric(horizontal: 16.w),
       child: TextFormField(
-        // ignore: body_might_complete_normally_nullable
+        keyboardType: widget.textInputType,
         validator: (value) {
           if(value == null || value.isEmpty == true){
             return ' هذا الحقل مطلوب' ;
@@ -78,8 +79,9 @@ class _CustomTextFieldState extends State<CustomTextField> {
           enabledBorder: styleTextField(),
           focusedBorder: styleTextField(),
           disabledBorder: styleTextField(),
-          errorBorder: styleTextFieldError(),           // ← أضف دي
-         
+          errorBorder: styleTextFieldError(), 
+          focusedErrorBorder: styleTextFieldError(),
+                 //
         ),
       ),
     );
