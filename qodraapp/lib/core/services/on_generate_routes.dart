@@ -4,6 +4,7 @@ import 'package:qodraapp/features/Auth/presentation/views/login_screen.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/onboarding_view.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/welcome_screen.dart';
 import 'package:qodraapp/features/splash_screen/presentation/views/splash_view.dart';
+
 /// Centralized route names
 
 Route<dynamic> onGenerateRoute(RouteSettings settings) {
@@ -13,22 +14,43 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
         builder: (_) => const SplashView(),
         settings: settings,
       );
-      case RoutesName.onboardingScreen:
-      return MaterialPageRoute(
-        builder: (_) => const OnboardingView(),
+    case RoutesName.onboardingScreen:
+      return PageRouteBuilder(
         settings: settings,
+        transitionDuration: const Duration(milliseconds: 400),
+        pageBuilder: (_, __, ___) => const OnboardingView(),
+        transitionsBuilder: (_, animation, __, child) {
+          return FadeTransition(
+            opacity: animation,
+            child: child,
+          );
+        },
       );
-      case RoutesName.welcomeScreen:
-      return MaterialPageRoute(
-        builder: (_) => const WelcomeView(),
+    case RoutesName.welcomeScreen:
+      return PageRouteBuilder(
         settings: settings,
+        transitionDuration: const Duration(milliseconds: 400),
+        pageBuilder: (_, __, ___) => const WelcomeView(),
+        transitionsBuilder: (_, animation, __, child) {
+          return FadeTransition(
+            opacity: animation,
+            child: child,
+          );
+        },
       );
-      case RoutesName.signInScreen:
-      return MaterialPageRoute(
-        builder: (_) => const LoginView(),
+    case RoutesName.signInScreen:
+      return PageRouteBuilder(
         settings: settings,
+        transitionDuration: const Duration(milliseconds: 400),
+        pageBuilder: (_, __, ___) => const LoginView(),
+        transitionsBuilder: (_, animation, __, child) {
+          return FadeTransition(
+            opacity: animation,
+            child: child,
+          );
+        },
       );
-    
+
     default:
       return MaterialPageRoute(
         builder: (_) => const Scaffold(
@@ -38,7 +60,3 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
       );
   }
 }
-
-
-
-
