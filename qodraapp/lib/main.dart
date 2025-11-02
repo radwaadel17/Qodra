@@ -1,7 +1,10 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:qodraapp/core/cubits/localization_cubit/localization_cubit.dart';
+import 'package:qodraapp/core/cubits/localization_cubit/localization_cubit_states.dart';
 import 'package:qodraapp/core/services/on_generate_routes.dart';
 import 'package:qodraapp/core/services/service_locator.dart';
 import 'package:qodraapp/core/services/shared_perefrences.dart';
@@ -10,12 +13,16 @@ import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/generated/l10n.dart';
 import 'package:device_preview/device_preview.dart';
 
-
 void main() async {
-  runApp(DevicePreview(
+  runApp(
+    DevicePreview(
       enabled: !kReleaseMode,
-      builder: (context) => const QodraApp(), // Wrap your app
-    ),);
+      builder: (context) => BlocProvider(
+        create: (context) => LocalizationCubit(),
+        child: const QodraApp(),
+      ), // Wrap your app
+    ),
+  );
   setup();
   await SharedPrefs.init();
 }
@@ -25,26 +32,30 @@ class QodraApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return ScreenUtilInit(
-      designSize: const Size(375, 812),
-      minTextAdapt: true,
-      child: MaterialApp(
-        theme: ThemeData(
-          scaffoldBackgroundColor: AppColors.white,
-        ),
-        localizationsDelegates: const [
-          S.delegate,
-          GlobalMaterialLocalizations.delegate,
-          GlobalWidgetsLocalizations.delegate,
-          GlobalCupertinoLocalizations.delegate,
-        ],
-         builder: DevicePreview.appBuilder,
-        locale: const Locale('en'),
-        debugShowCheckedModeBanner: false,
-        onGenerateRoute: onGenerateRoute,
-        initialRoute: RoutesName.splashScreen,
-        supportedLocales: S.delegate.supportedLocales,
-      ),
+    return BlocBuilder<LocalizationCubit, LocalizationType>(
+      builder: (context, state) {
+        return ScreenUtilInit(
+          designSize: const Size(375, 812),
+          minTextAdapt: true,
+          child: MaterialApp(
+            theme: ThemeData(
+              scaffoldBackgroundColor: AppColors.white,
+            ),
+            localizationsDelegates: const [
+              S.delegate,
+              GlobalMaterialLocalizations.delegate,
+              GlobalWidgetsLocalizations.delegate,
+              GlobalCupertinoLocalizations.delegate,
+            ],
+            builder: DevicePreview.appBuilder,
+            locale: state.locale,
+            debugShowCheckedModeBanner: false,
+            onGenerateRoute: onGenerateRoute,
+            initialRoute: RoutesName.splashScreen,
+            supportedLocales: S.delegate.supportedLocales,
+          ),
+        );
+      },
     );
   }
 }
