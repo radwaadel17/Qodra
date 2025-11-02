@@ -90,10 +90,10 @@ class S {
     return Intl.message('Login', name: 'loginButton', desc: '', args: []);
   }
 
-  /// `Don’t have an account?`
+  /// `Don’t have an account? `
   String get noAccountTitle {
     return Intl.message(
-      'Don’t have an account?',
+      'Don’t have an account? ',
       name: 'noAccountTitle',
       desc: '',
       args: [],

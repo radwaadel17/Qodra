@@ -35,7 +35,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Contact the workshop to register you in the system",
     ),
     "noAccountTitle": MessageLookupByLibrary.simpleMessage(
-      "Don’t have an account?",
+      "Don’t have an account? ",
     ),
     "phoneNumber": MessageLookupByLibrary.simpleMessage("Phone Number"),
     "requiredField": MessageLookupByLibrary.simpleMessage(
