@@ -189,6 +189,86 @@ class S {
       args: [],
     );
   }
+
+  /// `Confirm Password`
+  String get confirmPassword {
+    return Intl.message(
+      'Confirm Password',
+      name: 'confirmPassword',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Password Rules`
+  String get passwordRules {
+    return Intl.message(
+      'Password Rules',
+      name: 'passwordRules',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `At least 8 characters`
+  String get atLeast8Characters {
+    return Intl.message(
+      'At least 8 characters',
+      name: 'atLeast8Characters',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `At least one uppercase letter`
+  String get atLeastOneUppercase {
+    return Intl.message(
+      'At least one uppercase letter',
+      name: 'atLeastOneUppercase',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `At least one number`
+  String get atLeastOneNumber {
+    return Intl.message(
+      'At least one number',
+      name: 'atLeastOneNumber',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `At least one special character`
+  String get atLeastOneSpecialCharacter {
+    return Intl.message(
+      'At least one special character',
+      name: 'atLeastOneSpecialCharacter',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Change Password`
+  String get changePassword {
+    return Intl.message(
+      'Change Password',
+      name: 'changePassword',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Passwords do not match`
+  String get passwordsDoNotMatch {
+    return Intl.message(
+      'Passwords do not match',
+      name: 'passwordsDoNotMatch',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

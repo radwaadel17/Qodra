@@ -26,6 +26,20 @@ class MessageLookup extends MessageLookupByLibrary {
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "AppBarLogin": MessageLookupByLibrary.simpleMessage("Login"),
     "Password": MessageLookupByLibrary.simpleMessage("Password"),
+    "atLeast8Characters": MessageLookupByLibrary.simpleMessage(
+      "At least 8 characters",
+    ),
+    "atLeastOneNumber": MessageLookupByLibrary.simpleMessage(
+      "At least one number",
+    ),
+    "atLeastOneSpecialCharacter": MessageLookupByLibrary.simpleMessage(
+      "At least one special character",
+    ),
+    "atLeastOneUppercase": MessageLookupByLibrary.simpleMessage(
+      "At least one uppercase letter",
+    ),
+    "changePassword": MessageLookupByLibrary.simpleMessage("Change Password"),
+    "confirmPassword": MessageLookupByLibrary.simpleMessage("Confirm Password"),
     "enterCode": MessageLookupByLibrary.simpleMessage("Enter Code"),
     "enterPhoneToSendCode": MessageLookupByLibrary.simpleMessage(
       "Enter your phone number to send a verification code",
@@ -42,6 +56,10 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "noAccountTitle": MessageLookupByLibrary.simpleMessage(
       "Don’t have an account? ",
+    ),
+    "passwordRules": MessageLookupByLibrary.simpleMessage("Password Rules"),
+    "passwordsDoNotMatch": MessageLookupByLibrary.simpleMessage(
+      "Passwords do not match",
     ),
     "phoneNumber": MessageLookupByLibrary.simpleMessage("Phone Number"),
     "reenterCode": MessageLookupByLibrary.simpleMessage("Re-Send Code"),

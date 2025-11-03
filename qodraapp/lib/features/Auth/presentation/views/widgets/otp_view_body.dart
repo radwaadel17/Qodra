@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/functions/error_bar_function.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
+import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/screen_size.dart';
 import 'package:qodraapp/core/widgets/custom_app_bar.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
@@ -30,7 +31,7 @@ class _OtpVerificationBodyState extends State<OtpVerificationBody> {
     textEditingControllerList =
         List.generate(5, (_) => TextEditingController());
   }
-    //----------------------------------------------------------------
+  //----------------------------------------------------------------
 
   @override
   Widget build(BuildContext context) {
@@ -54,6 +55,7 @@ class _OtpVerificationBodyState extends State<OtpVerificationBody> {
             child: CustomTextButton(
                 text: S.of(context).sendCode,
                 onPressed: () {
+                  Navigator.pushNamed(context, RoutesName.resetPasswordScreen);
                 })),
         SizedBox(
           height: 16.h,
@@ -76,6 +78,7 @@ class _OtpVerificationBodyState extends State<OtpVerificationBody> {
       ],
     ));
   }
+
   //--------------------------------------------------------------
   startTimer() {
     timer?.cancel();
@@ -108,6 +111,3 @@ class _OtpVerificationBodyState extends State<OtpVerificationBody> {
     }
   }
 }
-
-
-

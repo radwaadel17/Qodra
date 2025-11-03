@@ -27,6 +27,20 @@ class MessageLookup extends MessageLookupByLibrary {
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "AppBarLogin": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
     "Password": MessageLookupByLibrary.simpleMessage("كلمة السر"),
+    "atLeast8Characters": MessageLookupByLibrary.simpleMessage(
+      "على الأقل 8 أحرف",
+    ),
+    "atLeastOneNumber": MessageLookupByLibrary.simpleMessage(
+      "رقم واحد على الأقل",
+    ),
+    "atLeastOneSpecialCharacter": MessageLookupByLibrary.simpleMessage(
+      "رمز مميز واحد على الأقل",
+    ),
+    "atLeastOneUppercase": MessageLookupByLibrary.simpleMessage(
+      "حرف كبير واحد على الأقل",
+    ),
+    "changePassword": MessageLookupByLibrary.simpleMessage("تغيير كلمة السر"),
+    "confirmPassword": MessageLookupByLibrary.simpleMessage("تأكيد كلمة السر"),
     "enterCode": MessageLookupByLibrary.simpleMessage("إدخال الرمز"),
     "enterPhoneToSendCode": MessageLookupByLibrary.simpleMessage(
       "ادخل رقم الهاتف لإرسال رمز التحقق",
@@ -42,6 +56,10 @@ class MessageLookup extends MessageLookupByLibrary {
       " تواصل مع الورشة لتسجيلك في النظام",
     ),
     "noAccountTitle": MessageLookupByLibrary.simpleMessage("ليس لديك حساب؟"),
+    "passwordRules": MessageLookupByLibrary.simpleMessage("قواعد كلمة السر"),
+    "passwordsDoNotMatch": MessageLookupByLibrary.simpleMessage(
+      "كلمتا السر غير متطابقتين",
+    ),
     "phoneNumber": MessageLookupByLibrary.simpleMessage("رقم الهاتف"),
     "reenterCode": MessageLookupByLibrary.simpleMessage("إعادة إرسال الرمز"),
     "requiredField": MessageLookupByLibrary.simpleMessage("هذا الحقل مطلوب"),

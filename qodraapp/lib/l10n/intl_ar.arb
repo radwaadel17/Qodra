@@ -12,8 +12,17 @@
   "sendCode": "إرسال الرمز",
   "enterVerificationCode": "ادخل رمز التحقق",
   "enterCode": "إدخال الرمز",
-  "reenterCode": "إعادة إرسال الرمز" ,
-  "resendCodeAfter40Seconds": "قم بالضغط على إعادة إرسال الرمز بعد {seconds} ثانية" ,
-  "waitUntilTimerEnds": "برجاء الانتظار حتى انتهاء العد التنازلي"
+  "reenterCode": "إعادة إرسال الرمز",
+  "resendCodeAfter40Seconds": "قم بالضغط على إعادة إرسال الرمز بعد {seconds} ثانية",
+  "waitUntilTimerEnds": "برجاء الانتظار حتى انتهاء العد التنازلي",
+  
+  "confirmPassword": "تأكيد كلمة السر",
+  "passwordRules": "قواعد كلمة السر",
+  "atLeast8Characters": "على الأقل 8 أحرف",
+  "atLeastOneUppercase": "حرف كبير واحد على الأقل",
+  "atLeastOneNumber": "رقم واحد على الأقل",
+  "atLeastOneSpecialCharacter": "رمز مميز واحد على الأقل" , 
+  "changePassword" : "تغيير كلمة السر" , 
+  "passwordsDoNotMatch": "كلمتا السر غير متطابقتين"
 
 }

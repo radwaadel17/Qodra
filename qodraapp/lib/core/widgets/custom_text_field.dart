@@ -11,13 +11,14 @@ class CustomTextField extends StatefulWidget {
     super.key,
     required this.txt,
     required this.prefixImage,
-    required this.isPassword, this.textInputType,
+    required this.isPassword, this.textInputType, this.textEditingController, this.onChanged,
   });
   final String txt;
   final String prefixImage;
   final bool isPassword;
   final TextInputType? textInputType ;
-
+  final TextEditingController? textEditingController ; 
+  final void Function(String)? onChanged ; 
   @override
   State<CustomTextField> createState() => _CustomTextFieldState();
 }
@@ -30,6 +31,7 @@ class _CustomTextFieldState extends State<CustomTextField> {
     return Padding(
       padding: EdgeInsets.symmetric(horizontal: 16.w),
       child: TextFormField(
+        controller: widget.textEditingController,
         keyboardType: widget.textInputType,
         // ignore: body_might_complete_normally_nullable
         validator: (value) {
@@ -37,6 +39,7 @@ class _CustomTextFieldState extends State<CustomTextField> {
             return S.of(context).requiredField ;
           }
         },
+        onChanged: widget.onChanged,
         obscureText: widget.isPassword ? isObscured : false,
         decoration: InputDecoration(
           contentPadding: EdgeInsets.all(8.r),

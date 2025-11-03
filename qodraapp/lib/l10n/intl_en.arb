@@ -12,8 +12,17 @@
   "sendCode": "Send Code",
   "enterVerificationCode": "Enter the verification code",
   "enterCode": "Enter Code",
-  "reenterCode": "Re-Send Code" ,
-  "resendCodeAfter40Seconds": "Press resend code after {seconds} seconds" , 
-   "waitUntilTimerEnds": "Please wait until the timer ends"
+  "reenterCode": "Re-Send Code",
+  "resendCodeAfter40Seconds": "Press resend code after {seconds} seconds",
+  "waitUntilTimerEnds": "Please wait until the timer ends",
+  
+  "confirmPassword": "Confirm Password",
+  "passwordRules": "Password Rules",
+  "atLeast8Characters": "At least 8 characters",
+  "atLeastOneUppercase": "At least one uppercase letter",
+  "atLeastOneNumber": "At least one number",
+  "atLeastOneSpecialCharacter": "At least one special character",
+  "changePassword" : "Change Password" ,
+  "passwordsDoNotMatch": "Passwords do not match"
 
 }
