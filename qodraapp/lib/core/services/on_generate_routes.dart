@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:qodraapp/core/functions/fade_transition.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/features/Auth/presentation/views/forget_password.dart';
 import 'package:qodraapp/features/Auth/presentation/views/login_screen.dart';
+import 'package:qodraapp/features/Auth/presentation/views/otp_view.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/onboarding_view.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/welcome_screen.dart';
 import 'package:qodraapp/features/splash_screen/presentation/views/splash_view.dart';
-
-/// Centralized route names
 
 Route<dynamic> onGenerateRoute(RouteSettings settings) {
   switch (settings.name) {
@@ -15,53 +15,34 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
         builder: (_) => const SplashView(),
         settings: settings,
       );
+
     case RoutesName.onboardingScreen:
-      return PageRouteBuilder(
+      return buildFadeRoute(
+        page: const OnboardingView(),
         settings: settings,
-        transitionDuration: const Duration(milliseconds: 400),
-        pageBuilder: (_, __, ___) => const OnboardingView(),
-        transitionsBuilder: (_, animation, __, child) {
-          return FadeTransition(
-            opacity: animation,
-            child: child,
-          );
-        },
       );
+
     case RoutesName.welcomeScreen:
-      return PageRouteBuilder(
+      return buildFadeRoute(
+        page: const WelcomeView(),
         settings: settings,
-        transitionDuration: const Duration(milliseconds: 400),
-        pageBuilder: (_, __, ___) => const WelcomeView(),
-        transitionsBuilder: (_, animation, __, child) {
-          return FadeTransition(
-            opacity: animation,
-            child: child,
-          );
-        },
       );
+
     case RoutesName.signInScreen:
-      return PageRouteBuilder(
+      return buildFadeRoute(
+        page: const LoginView(),
         settings: settings,
-        transitionDuration: const Duration(milliseconds: 400),
-        pageBuilder: (_, __, ___) => const LoginView(),
-        transitionsBuilder: (_, animation, __, child) {
-          return FadeTransition(
-            opacity: animation,
-            child: child,
-          );
-        },
       );
-      case RoutesName.forgotPasswordScreen:
-      return PageRouteBuilder(
+
+    case RoutesName.forgotPasswordScreen:
+      return buildFadeRoute(
+        page: const ForgetPasswordView(),
         settings: settings,
-        transitionDuration: const Duration(milliseconds: 400),
-        pageBuilder: (_, __, ___) => const ForgetPasswordView(),
-        transitionsBuilder: (_, animation, __, child) {
-          return FadeTransition(
-            opacity: animation,
-            child: child,
-          );
-        },
+      );
+    case RoutesName.otpVerfication:
+      return buildFadeRoute(
+        page: const OtpView(),
+        settings: settings,
       );
 
     default:

@@ -9,7 +9,8 @@ class RoutesName {
   static const String signUpScreen = '/signUpScreen';
   static const String forgotPasswordScreen = '/forgotPasswordScreen';
   static const String resetPasswordScreen = '/resetPasswordScreen';
-  
+  static const String otpVerfication = '/otp';
+
 
   // Home & Profile
   static const String homeScreen = '/homeScreen';

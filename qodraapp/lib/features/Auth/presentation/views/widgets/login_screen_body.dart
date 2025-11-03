@@ -20,7 +20,7 @@ class LoginViewBody extends StatefulWidget {
 
 class _LoginViewBodyState extends State<LoginViewBody> {
   GlobalKey<FormState> globalKey = GlobalKey();
-  AutovalidateMode autovalidateMode = AutovalidateMode.disabled ;
+  AutovalidateMode autovalidateMode = AutovalidateMode.disabled;
   @override
   Widget build(BuildContext context) {
     return SingleChildScrollView(
@@ -30,7 +30,9 @@ class _LoginViewBodyState extends State<LoginViewBody> {
           autovalidateMode: autovalidateMode,
           child: Column(
             children: [
-               CustomAppBar(txt: S.of(context).AppBarLogin,),
+              CustomAppBar(
+                txt: S.of(context).AppBarLogin,
+              ),
               SizedBox(
                 height: 32.h,
               ),
@@ -41,24 +43,24 @@ class _LoginViewBodyState extends State<LoginViewBody> {
               SizedBox(
                 height: 32.h,
               ),
-             SubTitleText(txt: S.of(context).phoneNumber),
+              SubTitleText(txt: S.of(context).phoneNumber),
               SizedBox(
                 height: 10.h,
               ),
-               CustomTextField(
+              CustomTextField(
                 isPassword: false,
-                txt:  S.of(context).phoneNumber,
+                txt: S.of(context).phoneNumber,
                 prefixImage: Assets.imagesDeviceIcon,
                 textInputType: TextInputType.phone,
               ),
               SizedBox(
                 height: 16.h,
               ),
-              SubTitleText(txt:S.of(context).Password),
+              SubTitleText(txt: S.of(context).Password),
               SizedBox(
                 height: 10.h,
               ),
-               CustomTextField(
+              CustomTextField(
                 isPassword: true,
                 txt: S.of(context).Password,
                 prefixImage: Assets.imagesLockIcon,
@@ -68,12 +70,13 @@ class _LoginViewBodyState extends State<LoginViewBody> {
                 height: 5.h,
               ),
               Align(
-                  alignment:  AlignmentDirectional.topEnd,
+                  alignment: AlignmentDirectional.topEnd,
                   child: Padding(
                     padding: EdgeInsets.symmetric(horizontal: 16.w),
                     child: GestureDetector(
-                      onTap: (){
-                        Navigator.pushNamed(context, RoutesName.forgotPasswordScreen);
+                      onTap: () {
+                        Navigator.pushNamed(
+                            context, RoutesName.forgotPasswordScreen);
                       },
                       child: Text(
                         S.of(context).forgetPassword,
@@ -86,17 +89,16 @@ class _LoginViewBodyState extends State<LoginViewBody> {
               ),
               SizedBox(
                   width: context.screenWidth * 0.9,
-                  child:
-                      CustomTextButton(text: S.of(context).loginButton, onPressed: () {
-                     if(globalKey.currentState!.validate()){
-                      globalKey.currentState!.save();
-                     }
-                     else{
-                      
-                      setState(() {
-                      autovalidateMode = AutovalidateMode.always;
-                      });
-                     }
+                  child: CustomTextButton(
+                      text: S.of(context).loginButton,
+                      onPressed: () {
+                        if (globalKey.currentState!.validate()) {
+                          globalKey.currentState!.save();
+                        } else {
+                          setState(() {
+                            autovalidateMode = AutovalidateMode.always;
+                          });
+                        }
                       })),
               SizedBox(
                 height: 10.h,
