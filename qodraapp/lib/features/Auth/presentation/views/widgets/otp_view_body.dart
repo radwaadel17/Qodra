@@ -54,7 +54,6 @@ class _OtpVerificationBodyState extends State<OtpVerificationBody> {
             child: CustomTextButton(
                 text: S.of(context).sendCode,
                 onPressed: () {
-                  startTimer();
                 })),
         SizedBox(
           height: 16.h,
