@@ -32,7 +32,7 @@ class _ResetPasswordViewBodyState extends State<ResetPasswordViewBody> {
   @override
   Widget build(BuildContext context) {
     return SingleChildScrollView(
-      child: Column(
+         child: Column(
         children: [
           CustomAppBar(txt: S.of(context).resetPassword),
           SizedBox(height: 32.h),
