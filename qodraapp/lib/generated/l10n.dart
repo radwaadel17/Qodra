@@ -144,6 +144,51 @@ class S {
   String get sendCode {
     return Intl.message('Send Code', name: 'sendCode', desc: '', args: []);
   }
+
+  /// `Enter the verification code`
+  String get enterVerificationCode {
+    return Intl.message(
+      'Enter the verification code',
+      name: 'enterVerificationCode',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Enter Code`
+  String get enterCode {
+    return Intl.message('Enter Code', name: 'enterCode', desc: '', args: []);
+  }
+
+  /// `Re-Send Code`
+  String get reenterCode {
+    return Intl.message(
+      'Re-Send Code',
+      name: 'reenterCode',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Press resend code after {seconds} seconds`
+  String resendCodeAfter40Seconds(Object seconds) {
+    return Intl.message(
+      'Press resend code after $seconds seconds',
+      name: 'resendCodeAfter40Seconds',
+      desc: '',
+      args: [seconds],
+    );
+  }
+
+  /// `Please wait until the timer ends`
+  String get waitUntilTimerEnds {
+    return Intl.message(
+      'Please wait until the timer ends',
+      name: 'waitUntilTimerEnds',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

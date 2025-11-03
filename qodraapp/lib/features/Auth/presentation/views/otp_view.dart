@@ -7,7 +7,7 @@ class OtpView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const Scaffold(
-      body: OtpViewBody() ,
+      body: OtpVerificationBody() ,
     );
   }
 }

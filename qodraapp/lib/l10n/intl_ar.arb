@@ -9,5 +9,11 @@
   "requiredField": "هذا الحقل مطلوب",
   "resetPassword": "استعادة كلمة السر",
   "enterPhoneToSendCode": "ادخل رقم الهاتف لإرسال رمز التحقق",
-  "sendCode": "إرسال الرمز"
+  "sendCode": "إرسال الرمز",
+  "enterVerificationCode": "ادخل رمز التحقق",
+  "enterCode": "إدخال الرمز",
+  "reenterCode": "إعادة إرسال الرمز" ,
+  "resendCodeAfter40Seconds": "قم بالضغط على إعادة إرسال الرمز بعد {seconds} ثانية" ,
+  "waitUntilTimerEnds": "برجاء الانتظار حتى انتهاء العد التنازلي"
+
 }

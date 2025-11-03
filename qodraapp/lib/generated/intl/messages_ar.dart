@@ -20,12 +20,19 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'ar';
 
+  static String m0(seconds) =>
+      "قم بالضغط على إعادة إرسال الرمز بعد ${seconds} ثانية";
+
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "AppBarLogin": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
     "Password": MessageLookupByLibrary.simpleMessage("كلمة السر"),
+    "enterCode": MessageLookupByLibrary.simpleMessage("إدخال الرمز"),
     "enterPhoneToSendCode": MessageLookupByLibrary.simpleMessage(
       "ادخل رقم الهاتف لإرسال رمز التحقق",
+    ),
+    "enterVerificationCode": MessageLookupByLibrary.simpleMessage(
+      "ادخل رمز التحقق",
     ),
     "forgetPassword": MessageLookupByLibrary.simpleMessage(
       "هل نسيت كلمة السر؟",
@@ -36,8 +43,13 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "noAccountTitle": MessageLookupByLibrary.simpleMessage("ليس لديك حساب؟"),
     "phoneNumber": MessageLookupByLibrary.simpleMessage("رقم الهاتف"),
+    "reenterCode": MessageLookupByLibrary.simpleMessage("إعادة إرسال الرمز"),
     "requiredField": MessageLookupByLibrary.simpleMessage("هذا الحقل مطلوب"),
+    "resendCodeAfter40Seconds": m0,
     "resetPassword": MessageLookupByLibrary.simpleMessage("استعادة كلمة السر"),
     "sendCode": MessageLookupByLibrary.simpleMessage("إرسال الرمز"),
+    "waitUntilTimerEnds": MessageLookupByLibrary.simpleMessage(
+      "برجاء الانتظار حتى انتهاء العد التنازلي",
+    ),
   };
 }

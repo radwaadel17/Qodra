@@ -9,5 +9,11 @@
   "requiredField": "This field is required",
   "resetPassword": "Reset Password",
   "enterPhoneToSendCode": "Enter your phone number to send a verification code",
-  "sendCode": "Send Code"
+  "sendCode": "Send Code",
+  "enterVerificationCode": "Enter the verification code",
+  "enterCode": "Enter Code",
+  "reenterCode": "Re-Send Code" ,
+  "resendCodeAfter40Seconds": "Press resend code after {seconds} seconds" , 
+   "waitUntilTimerEnds": "Please wait until the timer ends"
+
 }

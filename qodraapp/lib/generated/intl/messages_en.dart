@@ -20,12 +20,18 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'en';
 
+  static String m0(seconds) => "Press resend code after ${seconds} seconds";
+
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "AppBarLogin": MessageLookupByLibrary.simpleMessage("Login"),
     "Password": MessageLookupByLibrary.simpleMessage("Password"),
+    "enterCode": MessageLookupByLibrary.simpleMessage("Enter Code"),
     "enterPhoneToSendCode": MessageLookupByLibrary.simpleMessage(
       "Enter your phone number to send a verification code",
+    ),
+    "enterVerificationCode": MessageLookupByLibrary.simpleMessage(
+      "Enter the verification code",
     ),
     "forgetPassword": MessageLookupByLibrary.simpleMessage(
       "Forgot your password?",
@@ -38,10 +44,15 @@ class MessageLookup extends MessageLookupByLibrary {
       "Don’t have an account? ",
     ),
     "phoneNumber": MessageLookupByLibrary.simpleMessage("Phone Number"),
+    "reenterCode": MessageLookupByLibrary.simpleMessage("Re-Send Code"),
     "requiredField": MessageLookupByLibrary.simpleMessage(
       "This field is required",
     ),
+    "resendCodeAfter40Seconds": m0,
     "resetPassword": MessageLookupByLibrary.simpleMessage("Reset Password"),
     "sendCode": MessageLookupByLibrary.simpleMessage("Send Code"),
+    "waitUntilTimerEnds": MessageLookupByLibrary.simpleMessage(
+      "Please wait until the timer ends",
+    ),
   };
 }
