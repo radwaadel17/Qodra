@@ -5,6 +5,7 @@ import 'package:qodraapp/features/Auth/presentation/views/forget_password.dart';
 import 'package:qodraapp/features/Auth/presentation/views/login_screen.dart';
 import 'package:qodraapp/features/Auth/presentation/views/otp_view.dart';
 import 'package:qodraapp/features/Auth/presentation/views/reset_password_view.dart';
+import 'package:qodraapp/features/home/presentation/views/home_view.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/onboarding_view.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/welcome_screen.dart';
 import 'package:qodraapp/features/splash_screen/presentation/views/splash_view.dart';
@@ -50,7 +51,11 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
         page: const ResetPasswordView(),
         settings: settings,
       );
-
+      case RoutesName.homeScreen:
+      return buildFadeRoute(
+        page: const HomeView(),
+        settings: settings,
+      );
     default:
       return MaterialPageRoute(
         builder: (_) => const Scaffold(

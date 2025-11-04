@@ -89,8 +89,10 @@ class _LoginViewBodyState extends State<LoginViewBody> {
               CustomTextButton(
                   text: S.of(context).loginButton,
                   onPressed: () {
+                    Navigator.pushNamed(context, RoutesName.homeScreen);
                     if (globalKey.currentState!.validate()) {
                       globalKey.currentState!.save();
+
                     } else {
                       setState(() {
                         autovalidateMode = AutovalidateMode.always;
