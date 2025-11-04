@@ -6,6 +6,14 @@ class Assets {
   /// assets/images/arrowIcon.svg
   static const String imagesArrowIcon = "assets/images/arrowIcon.svg";
 
+  /// Assets for imagesChatActive
+  /// assets/images/chatActive.svg
+  static const String imagesChatActive = "assets/images/chatActive.svg";
+
+  /// Assets for imagesChatInactive
+  /// assets/images/chatInactive.svg
+  static const String imagesChatInactive = "assets/images/chatInactive.svg";
+
   /// Assets for imagesDeviceIcon
   /// assets/images/DeviceIcon.svg
   static const String imagesDeviceIcon = "assets/images/DeviceIcon.svg";
@@ -18,6 +26,14 @@ class Assets {
   /// assets/images/eyeIconDisabled.png
   static const String imagesEyeIconDisabled = "assets/images/eyeIconDisabled.png";
 
+  /// Assets for imagesHomeActive
+  /// assets/images/homeActive.svg
+  static const String imagesHomeActive = "assets/images/homeActive.svg";
+
+  /// Assets for imagesHomeInactive
+  /// assets/images/HomeInactive.svg
+  static const String imagesHomeInactive = "assets/images/HomeInactive.svg";
+
   /// Assets for imagesLockIcon
   /// assets/images/lockIcon.svg
   static const String imagesLockIcon = "assets/images/lockIcon.svg";
@@ -25,6 +41,14 @@ class Assets {
   /// Assets for imagesLogoImage
   /// assets/images/LogoImage.png
   static const String imagesLogoImage = "assets/images/LogoImage.png";
+
+  /// Assets for imagesNotificationsActive
+  /// assets/images/notificationsActive.svg
+  static const String imagesNotificationsActive = "assets/images/notificationsActive.svg";
+
+  /// Assets for imagesNotificationsInactive
+  /// assets/images/notificationsInactive.svg
+  static const String imagesNotificationsInactive = "assets/images/notificationsInactive.svg";
 
   /// Assets for imagesOnboardingImageOne
   /// assets/images/OnboardingImageOne.svg
@@ -45,5 +69,13 @@ class Assets {
   /// Assets for imagesResetPassword
   /// assets/images/resetPassword.png
   static const String imagesResetPassword = "assets/images/resetPassword.png";
+
+  /// Assets for imagesSettingsActive
+  /// assets/images/settingsActive.svg
+  static const String imagesSettingsActive = "assets/images/settingsActive.svg";
+
+  /// Assets for imagesSettingsInactive
+  /// assets/images/SettingsInactive.svg
+  static const String imagesSettingsInactive = "assets/images/SettingsInactive.svg";
 }
 
