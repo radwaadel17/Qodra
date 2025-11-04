@@ -21,10 +21,13 @@
   "atLeast8Characters": "على الأقل 8 أحرف",
   "atLeastOneUppercase": "حرف كبير واحد على الأقل",
   "atLeastOneNumber": "رقم واحد على الأقل",
-  "atLeastOneSpecialCharacter": "رمز مميز واحد على الأقل" , 
-  "changePassword" : "تغيير كلمة السر" , 
+  "atLeastOneSpecialCharacter": "رمز مميز واحد على الأقل",
+  "changePassword" : "تغيير كلمة السر",
   "passwordsDoNotMatch": "كلمتا السر غير متطابقتين",
-  "confirm" : "تأكيد رمز التحقق"
+  "confirm" : "تأكيد رمز التحقق",
 
-
+  "home": "الرئيسية",
+  "notifications": "الإشعارات",
+  "smartAssistant": "المساعد الذكي",
+  "settings": "الإعدادات"
 }

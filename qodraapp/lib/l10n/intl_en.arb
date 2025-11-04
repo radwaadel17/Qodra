@@ -22,8 +22,12 @@
   "atLeastOneUppercase": "At least one uppercase letter",
   "atLeastOneNumber": "At least one number",
   "atLeastOneSpecialCharacter": "At least one special character",
-  "changePassword" : "Change Password" ,
-  "passwordsDoNotMatch": "Passwords do not match" ,
-  "confirm" : "Confirm verification code"
+  "changePassword" : "Change Password",
+  "passwordsDoNotMatch": "Passwords do not match",
+  "confirm" : "Confirm verification code",
 
+  "home": "Home",
+  "notifications": "Notifications",
+  "smartAssistant": "Smart Assistant",
+  "settings": "Settings"
 }

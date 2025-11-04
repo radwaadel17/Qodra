@@ -53,6 +53,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "forgetPassword": MessageLookupByLibrary.simpleMessage(
       "Forgot your password?",
     ),
+    "home": MessageLookupByLibrary.simpleMessage("Home"),
     "loginButton": MessageLookupByLibrary.simpleMessage("Login"),
     "noAccountAction": MessageLookupByLibrary.simpleMessage(
       "Contact the workshop to register you in the system",
@@ -60,6 +61,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "noAccountTitle": MessageLookupByLibrary.simpleMessage(
       "Don’t have an account? ",
     ),
+    "notifications": MessageLookupByLibrary.simpleMessage("Notifications"),
     "passwordRules": MessageLookupByLibrary.simpleMessage("Password Rules"),
     "passwordsDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "Passwords do not match",
@@ -72,6 +74,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "resendCodeAfter40Seconds": m0,
     "resetPassword": MessageLookupByLibrary.simpleMessage("Reset Password"),
     "sendCode": MessageLookupByLibrary.simpleMessage("Send Code"),
+    "settings": MessageLookupByLibrary.simpleMessage("Settings"),
+    "smartAssistant": MessageLookupByLibrary.simpleMessage("Smart Assistant"),
     "waitUntilTimerEnds": MessageLookupByLibrary.simpleMessage(
       "Please wait until the timer ends",
     ),

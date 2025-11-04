@@ -52,11 +52,13 @@ class MessageLookup extends MessageLookupByLibrary {
     "forgetPassword": MessageLookupByLibrary.simpleMessage(
       "هل نسيت كلمة السر؟",
     ),
+    "home": MessageLookupByLibrary.simpleMessage("الرئيسية"),
     "loginButton": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
     "noAccountAction": MessageLookupByLibrary.simpleMessage(
       " تواصل مع الورشة لتسجيلك في النظام",
     ),
     "noAccountTitle": MessageLookupByLibrary.simpleMessage("ليس لديك حساب؟"),
+    "notifications": MessageLookupByLibrary.simpleMessage("الإشعارات"),
     "passwordRules": MessageLookupByLibrary.simpleMessage("قواعد كلمة السر"),
     "passwordsDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "كلمتا السر غير متطابقتين",
@@ -67,6 +69,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "resendCodeAfter40Seconds": m0,
     "resetPassword": MessageLookupByLibrary.simpleMessage("استعادة كلمة السر"),
     "sendCode": MessageLookupByLibrary.simpleMessage("إرسال الرمز"),
+    "settings": MessageLookupByLibrary.simpleMessage("الإعدادات"),
+    "smartAssistant": MessageLookupByLibrary.simpleMessage("المساعد الذكي"),
     "waitUntilTimerEnds": MessageLookupByLibrary.simpleMessage(
       "برجاء الانتظار حتى انتهاء العد التنازلي",
     ),
