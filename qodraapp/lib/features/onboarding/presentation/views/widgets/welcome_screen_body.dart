@@ -88,20 +88,17 @@ class _WelcomeViewBodyState extends State<WelcomeViewBody> {
             SizedBox(
               height: 32.h,
             ),
-            SizedBox(
-              width: context.screenWidth * 0.9,
-              child: CustomTextButton(
-                  text: 'استمرار',
-                  onPressed: () {
-                    if(isArabic == null ){
-                      buildErrorBar(context, 'يرجى اختيار اللغة أولاً — Please select a language first') ;
-                      return ;
-                    }
-                    String langType = isArabic == true ? 'ar' : 'en' ;
-                    BlocProvider.of<LocalizationCubit>(context).changeLan(Locale(langType));
-                    Navigator.pushNamed(context, RoutesName.signInScreen);
-                  }),
-            )
+            CustomTextButton(
+                text: 'استمرار',
+                onPressed: () {
+                  if(isArabic == null ){
+                    buildErrorBar(context, 'يرجى اختيار اللغة أولاً — Please select a language first') ;
+                    return ;
+                  }
+                  String langType = isArabic == true ? 'ar' : 'en' ;
+                  BlocProvider.of<LocalizationCubit>(context).changeLan(Locale(langType));
+                  Navigator.pushNamed(context, RoutesName.signInScreen);
+                })
           ],
         ),
       ),

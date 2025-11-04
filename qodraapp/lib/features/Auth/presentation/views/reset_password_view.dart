@@ -8,7 +8,6 @@ class ResetPasswordView extends StatelessWidget {
   Widget build(BuildContext context) {
     return const Scaffold(
       resizeToAvoidBottomInset: true,
-
     body: ResetPasswordViewBody(),
     );
   }

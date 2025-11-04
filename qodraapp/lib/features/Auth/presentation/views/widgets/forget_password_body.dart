@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
-import 'package:qodraapp/core/utlis/screen_size.dart';
 import 'package:qodraapp/core/widgets/custom_app_bar.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
 import 'package:qodraapp/core/widgets/custom_text_field.dart';
@@ -39,14 +38,11 @@ class ForgetPasswordBody extends StatelessWidget {
           SizedBox(
             height: 40.h,
           ),
-          SizedBox(
-            width: context.screenWidth * 0.9,
-            child: CustomTextButton(
-                text: S.of(context).sendCode,
-                onPressed: () {
-                  Navigator.pushNamed(context, RoutesName.otpVerfication);
-                }),
-          )
+          CustomTextButton(
+              text: S.of(context).sendCode,
+              onPressed: () {
+                Navigator.pushNamed(context, RoutesName.otpVerfication);
+              })
         ],
       ),
     );

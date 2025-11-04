@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
+import 'package:qodraapp/core/utlis/screen_size.dart';
 
 class CustomTextButton extends StatelessWidget {
   const CustomTextButton({
@@ -18,6 +19,7 @@ class CustomTextButton extends StatelessWidget {
   Widget build(BuildContext context) {
     return SizedBox(
       height: 46.h,
+      width : context.screenWidth * 0.9 , 
       child: TextButton(
           style: TextButton.styleFrom(
               backgroundColor:

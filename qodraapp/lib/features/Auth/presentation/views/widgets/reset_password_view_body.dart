@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/functions/error_bar_function.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
-import 'package:qodraapp/core/utlis/screen_size.dart';
 import 'package:qodraapp/core/widgets/custom_app_bar.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
 import 'package:qodraapp/core/widgets/custom_text_field.dart';
@@ -64,17 +63,14 @@ class _ResetPasswordViewBodyState extends State<ResetPasswordViewBody> {
             ch4: ch4,
           ),
           SizedBox( height: 32.h,),
-          SizedBox(
-            width: context.screenWidth * 0.9,
-            child: CustomTextButton(
-                text: S.of(context).changePassword,
-                onPressed: () {
-                  if (textEditingControllerList[0].text !=
-                      textEditingControllerList[1].text) {
-                    buildErrorBar(context, S.of(context).passwordsDoNotMatch);
-                  }
-                }),
-          )
+          CustomTextButton(
+              text: S.of(context).changePassword,
+              onPressed: () {
+                if (textEditingControllerList[0].text !=
+                    textEditingControllerList[1].text) {
+                  buildErrorBar(context, S.of(context).passwordsDoNotMatch);
+                }
+              })
         ],
       ),
     );
@@ -88,7 +84,6 @@ class _ResetPasswordViewBodyState extends State<ResetPasswordViewBody> {
     });
   }
 }
-
 
 
 

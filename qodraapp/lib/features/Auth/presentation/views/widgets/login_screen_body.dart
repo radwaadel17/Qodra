@@ -3,7 +3,6 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
-import 'package:qodraapp/core/utlis/screen_size.dart';
 import 'package:qodraapp/core/widgets/custom_app_bar.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
 import 'package:qodraapp/core/widgets/custom_text_field.dart';
@@ -87,19 +86,17 @@ class _LoginViewBodyState extends State<LoginViewBody> {
               SizedBox(
                 height: 32.h,
               ),
-              SizedBox(
-                  width: context.screenWidth * 0.9,
-                  child: CustomTextButton(
-                      text: S.of(context).loginButton,
-                      onPressed: () {
-                        if (globalKey.currentState!.validate()) {
-                          globalKey.currentState!.save();
-                        } else {
-                          setState(() {
-                            autovalidateMode = AutovalidateMode.always;
-                          });
-                        }
-                      })),
+              CustomTextButton(
+                  text: S.of(context).loginButton,
+                  onPressed: () {
+                    if (globalKey.currentState!.validate()) {
+                      globalKey.currentState!.save();
+                    } else {
+                      setState(() {
+                        autovalidateMode = AutovalidateMode.always;
+                      });
+                    }
+                  }),
               SizedBox(
                 height: 10.h,
               ),
