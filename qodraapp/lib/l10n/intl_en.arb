@@ -23,6 +23,7 @@
   "atLeastOneNumber": "At least one number",
   "atLeastOneSpecialCharacter": "At least one special character",
   "changePassword" : "Change Password" ,
-  "passwordsDoNotMatch": "Passwords do not match"
+  "passwordsDoNotMatch": "Passwords do not match" ,
+  "confirm" : "Confirm verification code"
 
 }

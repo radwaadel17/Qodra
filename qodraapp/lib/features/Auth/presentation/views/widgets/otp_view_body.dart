@@ -6,6 +6,8 @@ import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/widgets/custom_app_bar.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
+import 'package:qodraapp/features/Auth/presentation/views/widgets/clear_code_function.dart';
+import 'package:qodraapp/features/Auth/presentation/views/widgets/code_calc_function.dart';
 import 'package:qodraapp/features/Auth/presentation/views/widgets/otp_row_codes.dart';
 import 'package:qodraapp/features/Auth/presentation/views/widgets/resend_code_text.dart';
 import 'package:qodraapp/features/Auth/presentation/views/widgets/sub_title_text.dart';
@@ -44,32 +46,25 @@ class _OtpVerificationBodyState extends State<OtpVerificationBody> {
         SubTitleText(txt: S.of(context).enterVerificationCode),
         SizedBox(height: 16.h),
         OtpRowCodes(textEditingControllerList: textEditingControllerList),
-        SizedBox(
-          height: 16.h,
-        ),
+        SizedBox( height: 16.h,),
         ResendCodeText(seconds: seconds),
         SizedBox(height: 32.h),
         CustomTextButton(
-            text: S.of(context).sendCode,
+            text: S.of(context).reenterCode  ,
             onPressed: () {
-              Navigator.pushNamed(context, RoutesName.resetPasswordScreen);
+              if(seconds != 0 ){
+               buildErrorBar(context, S.of(context).waitUntilTimerEnds);
+              }
+              else {
+                clearData(textEditingControllerList);
+              }
             }),
-        SizedBox(
-          height: 16.h,
-        ),
-        CustomTextButton(
-          text: S.of(context).reenterCode,
-          onPressed: () {
-            if (seconds > 0) {
-              buildErrorBar(context, S.of(context).waitUntilTimerEnds);
-            } else {
-              clearData();
-              startTimer();
-              setState(() {});
-            }
-          },
-          isOutlined: true,
-        ),
+         const SizedBox(height: 16,) ,
+         CustomTextButton(text: S.of(context).confirm, onPressed: (){
+            String code =  codeCalc(textEditingControllerList);
+            debugPrint(code);
+            Navigator.pushNamed(context, RoutesName.resetPasswordScreen);
+         } , isOutlined:  true,) 
       ],
     ));
   }
@@ -90,7 +85,6 @@ class _OtpVerificationBodyState extends State<OtpVerificationBody> {
       }
     });
   }
-
   @override
   void dispose() {
     for (final controller in textEditingControllerList) {
@@ -98,11 +92,5 @@ class _OtpVerificationBodyState extends State<OtpVerificationBody> {
     }
     timer?.cancel();
     super.dispose();
-  }
-
-  void clearData() {
-    for (final controller in textEditingControllerList) {
-      controller.clear();
-    }
   }
 }

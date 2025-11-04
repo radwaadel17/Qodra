@@ -269,6 +269,16 @@ class S {
       args: [],
     );
   }
+
+  /// `Confirm verification code`
+  String get confirm {
+    return Intl.message(
+      'Confirm verification code',
+      name: 'confirm',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

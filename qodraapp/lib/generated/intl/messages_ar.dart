@@ -40,6 +40,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "حرف كبير واحد على الأقل",
     ),
     "changePassword": MessageLookupByLibrary.simpleMessage("تغيير كلمة السر"),
+    "confirm": MessageLookupByLibrary.simpleMessage("تأكيد رمز التحقق"),
     "confirmPassword": MessageLookupByLibrary.simpleMessage("تأكيد كلمة السر"),
     "enterCode": MessageLookupByLibrary.simpleMessage("إدخال الرمز"),
     "enterPhoneToSendCode": MessageLookupByLibrary.simpleMessage(

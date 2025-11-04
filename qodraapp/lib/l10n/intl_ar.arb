@@ -23,6 +23,8 @@
   "atLeastOneNumber": "رقم واحد على الأقل",
   "atLeastOneSpecialCharacter": "رمز مميز واحد على الأقل" , 
   "changePassword" : "تغيير كلمة السر" , 
-  "passwordsDoNotMatch": "كلمتا السر غير متطابقتين"
+  "passwordsDoNotMatch": "كلمتا السر غير متطابقتين",
+  "confirm" : "تأكيد رمز التحقق"
+
 
 }

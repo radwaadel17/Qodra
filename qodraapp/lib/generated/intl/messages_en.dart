@@ -39,6 +39,9 @@ class MessageLookup extends MessageLookupByLibrary {
       "At least one uppercase letter",
     ),
     "changePassword": MessageLookupByLibrary.simpleMessage("Change Password"),
+    "confirm": MessageLookupByLibrary.simpleMessage(
+      "Confirm verification code",
+    ),
     "confirmPassword": MessageLookupByLibrary.simpleMessage("Confirm Password"),
     "enterCode": MessageLookupByLibrary.simpleMessage("Enter Code"),
     "enterPhoneToSendCode": MessageLookupByLibrary.simpleMessage(
