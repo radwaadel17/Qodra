@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:qodraapp/core/functions/splash_animation.dart';
+import 'package:qodraapp/features/splash_screen/presentation/helpers/splash_animation.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
 
