@@ -5,8 +5,14 @@ class HomeViewBody extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const CustomScrollView(
-
+    return const SafeArea(
+      child:  CustomScrollView(
+      slivers: [
+        SliverToBoxAdapter(
+          child: Text('hi lklkdlkslkls'),
+        )
+      ],
+      ),
     );
   }
 }
