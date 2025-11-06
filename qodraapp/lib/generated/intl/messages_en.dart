@@ -22,6 +22,8 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m0(seconds) => "Press resend code after ${seconds} seconds";
 
+  static String m1(name) => "Welcome ${name}";
+
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "AppBarLogin": MessageLookupByLibrary.simpleMessage("Login"),
@@ -39,10 +41,12 @@ class MessageLookup extends MessageLookupByLibrary {
       "At least one uppercase letter",
     ),
     "changePassword": MessageLookupByLibrary.simpleMessage("Change Password"),
+    "closedNow": MessageLookupByLibrary.simpleMessage("Closed Now"),
     "confirm": MessageLookupByLibrary.simpleMessage(
       "Confirm verification code",
     ),
     "confirmPassword": MessageLookupByLibrary.simpleMessage("Confirm Password"),
+    "details": MessageLookupByLibrary.simpleMessage("Details"),
     "enterCode": MessageLookupByLibrary.simpleMessage("Enter Code"),
     "enterPhoneToSendCode": MessageLookupByLibrary.simpleMessage(
       "Enter your phone number to send a verification code",
@@ -54,6 +58,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Forgot your password?",
     ),
     "home": MessageLookupByLibrary.simpleMessage("Home"),
+    "location": MessageLookupByLibrary.simpleMessage("Nasr City, Cairo"),
     "loginButton": MessageLookupByLibrary.simpleMessage("Login"),
     "noAccountAction": MessageLookupByLibrary.simpleMessage(
       "Contact the workshop to register you in the system",
@@ -62,6 +67,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Don’t have an account? ",
     ),
     "notifications": MessageLookupByLibrary.simpleMessage("Notifications"),
+    "openNow": MessageLookupByLibrary.simpleMessage("Open Now"),
     "passwordRules": MessageLookupByLibrary.simpleMessage("Password Rules"),
     "passwordsDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "Passwords do not match",
@@ -78,6 +84,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "smartAssistant": MessageLookupByLibrary.simpleMessage("Smart Assistant"),
     "waitUntilTimerEnds": MessageLookupByLibrary.simpleMessage(
       "Please wait until the timer ends",
+    ),
+    "welcomeHomeAppBar": m1,
+    "workshopName": MessageLookupByLibrary.simpleMessage(
+      "Auto Fix Workshop for Services",
     ),
   };
 }

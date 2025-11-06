@@ -23,6 +23,8 @@ class MessageLookup extends MessageLookupByLibrary {
   static String m0(seconds) =>
       "قم بالضغط على إعادة إرسال الرمز بعد ${seconds} ثانية";
 
+  static String m1(name) => "مرحبا بك ${name}";
+
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "AppBarLogin": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
@@ -40,8 +42,10 @@ class MessageLookup extends MessageLookupByLibrary {
       "حرف كبير واحد على الأقل",
     ),
     "changePassword": MessageLookupByLibrary.simpleMessage("تغيير كلمة السر"),
+    "closedNow": MessageLookupByLibrary.simpleMessage("مغلق الآن"),
     "confirm": MessageLookupByLibrary.simpleMessage("تأكيد رمز التحقق"),
     "confirmPassword": MessageLookupByLibrary.simpleMessage("تأكيد كلمة السر"),
+    "details": MessageLookupByLibrary.simpleMessage("تفاصيل"),
     "enterCode": MessageLookupByLibrary.simpleMessage("إدخال الرمز"),
     "enterPhoneToSendCode": MessageLookupByLibrary.simpleMessage(
       "ادخل رقم الهاتف لإرسال رمز التحقق",
@@ -53,12 +57,14 @@ class MessageLookup extends MessageLookupByLibrary {
       "هل نسيت كلمة السر؟",
     ),
     "home": MessageLookupByLibrary.simpleMessage("الرئيسية"),
+    "location": MessageLookupByLibrary.simpleMessage("مدينة نصر، القاهرة"),
     "loginButton": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
     "noAccountAction": MessageLookupByLibrary.simpleMessage(
       " تواصل مع الورشة لتسجيلك في النظام",
     ),
     "noAccountTitle": MessageLookupByLibrary.simpleMessage("ليس لديك حساب؟"),
     "notifications": MessageLookupByLibrary.simpleMessage("الإشعارات"),
+    "openNow": MessageLookupByLibrary.simpleMessage("مفتوح الآن"),
     "passwordRules": MessageLookupByLibrary.simpleMessage("قواعد كلمة السر"),
     "passwordsDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "كلمتا السر غير متطابقتين",
@@ -73,6 +79,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "smartAssistant": MessageLookupByLibrary.simpleMessage("المساعد الذكي"),
     "waitUntilTimerEnds": MessageLookupByLibrary.simpleMessage(
       "برجاء الانتظار حتى انتهاء العد التنازلي",
+    ),
+    "welcomeHomeAppBar": m1,
+    "workshopName": MessageLookupByLibrary.simpleMessage(
+      "ورشة أوتو فيكس للخدمات",
     ),
   };
 }

@@ -29,5 +29,13 @@
   "home": "Home",
   "notifications": "Notifications",
   "smartAssistant": "Smart Assistant",
-  "settings": "Settings"
+  "settings": "Settings" , 
+  "welcomeHomeAppBar" : "Welcome {name}",
+
+  "workshopName": "Auto Fix Workshop for Services",
+  "openNow": "Open Now",
+  "details": "Details",
+  "location": "Nasr City, Cairo" ,
+  "closedNow": "Closed Now"
+
 }

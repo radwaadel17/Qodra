@@ -29,5 +29,13 @@
   "home": "الرئيسية",
   "notifications": "الإشعارات",
   "smartAssistant": "المساعد الذكي",
-  "settings": "الإعدادات"
+  "settings": "الإعدادات" ,
+  "welcomeHomeAppBar" : "مرحبا بك {name}",
+
+  "workshopName": "ورشة أوتو فيكس للخدمات",
+  "openNow": "مفتوح الآن",
+  "details": "تفاصيل",
+  "location": "مدينة نصر، القاهرة",
+  "closedNow": "مغلق الآن"
+
 }

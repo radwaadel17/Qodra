@@ -309,6 +309,51 @@ class S {
   String get settings {
     return Intl.message('Settings', name: 'settings', desc: '', args: []);
   }
+
+  /// `Welcome {name}`
+  String welcomeHomeAppBar(Object name) {
+    return Intl.message(
+      'Welcome $name',
+      name: 'welcomeHomeAppBar',
+      desc: '',
+      args: [name],
+    );
+  }
+
+  /// `Auto Fix Workshop for Services`
+  String get workshopName {
+    return Intl.message(
+      'Auto Fix Workshop for Services',
+      name: 'workshopName',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Open Now`
+  String get openNow {
+    return Intl.message('Open Now', name: 'openNow', desc: '', args: []);
+  }
+
+  /// `Details`
+  String get details {
+    return Intl.message('Details', name: 'details', desc: '', args: []);
+  }
+
+  /// `Nasr City, Cairo`
+  String get location {
+    return Intl.message(
+      'Nasr City, Cairo',
+      name: 'location',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Closed Now`
+  String get closedNow {
+    return Intl.message('Closed Now', name: 'closedNow', desc: '', args: []);
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {
