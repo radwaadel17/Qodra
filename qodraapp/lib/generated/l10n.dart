@@ -364,6 +364,21 @@ class S {
       args: [date],
     );
   }
+
+  /// `Latest Services`
+  String get LatestServices {
+    return Intl.message(
+      'Latest Services',
+      name: 'LatestServices',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `View All`
+  String get ViewAll {
+    return Intl.message('View All', name: 'ViewAll', desc: '', args: []);
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

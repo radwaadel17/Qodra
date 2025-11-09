@@ -39,6 +39,8 @@
   "plateNumber": "Plate Number",
   "oilStatus": "Oil Status" , 
 
-  "oilReminderDate" : "Oil change due in {date}"
+  "oilReminderDate" : "Oil change due in {date}" ,
+  "LatestServices" :  "Latest Services" ,
+  "ViewAll" : "View All"
 
 }

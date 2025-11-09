@@ -30,7 +30,9 @@ class MessageLookup extends MessageLookupByLibrary {
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "AppBarLogin": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
+    "LatestServices": MessageLookupByLibrary.simpleMessage("آخر الخدمات"),
     "Password": MessageLookupByLibrary.simpleMessage("كلمة السر"),
+    "ViewAll": MessageLookupByLibrary.simpleMessage("عرض الكل"),
     "atLeast8Characters": MessageLookupByLibrary.simpleMessage(
       "على الأقل 8 أحرف",
     ),

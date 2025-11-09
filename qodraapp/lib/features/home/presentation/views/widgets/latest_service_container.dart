@@ -4,6 +4,7 @@ import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_shadow.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/last_visits_summary_container.dart';
+import 'package:qodraapp/generated/l10n.dart';
 
 class LatestServices extends StatelessWidget {
   const LatestServices({super.key});
@@ -26,9 +27,9 @@ class LatestServices extends StatelessWidget {
               padding:  EdgeInsets.symmetric(horizontal: 16.w , vertical: 16.h),
               child: Row(
                 children: [
-                  Text('آخر الخدمات' , style: AppTextStyles.text16Medium,) , 
+                  Text(S.of(context).LatestServices ,  style: AppTextStyles.text16Medium,) , 
                   const Spacer() , 
-                  Text('عرض الكل' , style: AppTextStyles.text14Medium.copyWith(color: AppColors.main),) , 
+                  Text(S.of(context).ViewAll , style: AppTextStyles.text14Medium.copyWith(color: AppColors.main),) , 
                  
                
                  ],

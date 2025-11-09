@@ -38,7 +38,11 @@
   "model": "الموديل",
   "plateNumber": "رقم اللوحة",
   "oilStatus": "حالة الزيت" , 
-  "oilReminderDate": "اقترب موعد تغيير الزيت خلال {date}"
+  "oilReminderDate": "اقترب موعد تغيير الزيت خلال {date}" , 
+  "LatestServices" :  "آخر الخدمات" , 
+  "ViewAll" : "عرض الكل"
+
+
 
 }
 
