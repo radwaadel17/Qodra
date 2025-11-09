@@ -5,7 +5,6 @@ import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_shadow.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/details_opening_of_workshop.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/name_address_workshop.dart';
-import 'package:qodraapp/generated/l10n.dart';
 
 class WorkShopContainer extends StatelessWidget {
   const WorkShopContainer({super.key});
@@ -30,7 +29,7 @@ class WorkShopContainer extends StatelessWidget {
               width: 40.w,
               child: Image.asset(Assets.imagesWorkshop , fit: BoxFit.contain,)),
             SizedBox(width: 5.w,),
-            NameAndAdressOfWorkShop(name: S.of(context).workshopName , address: S.of(context).workshopName,) , 
+            const NameAndAdressOfWorkShop(name:'ورشة أوتو فيكس للخدمات' , address: 'مدينة نصر، القاهرة',) , 
             SizedBox(width: 5.w,),
             const DetailsAndOpeninigOfWorkshop(isOpen: true,)
           ],

@@ -32,10 +32,11 @@
   "settings": "الإعدادات" ,
   "welcomeHomeAppBar" : "مرحبا بك {name}",
 
-  "workshopName": "ورشة أوتو فيكس للخدمات",
   "openNow": "مفتوح الآن",
   "details": "تفاصيل",
-  "location": "مدينة نصر، القاهرة",
-  "closedNow": "مغلق الآن"
+  "closedNow": "مغلق الآن" , 
+  "model": "الموديل",
+  "plateNumber": "رقم اللوحة",
+  "oilStatus": "حالة الزيت"
 
 }

@@ -5,16 +5,16 @@ import 'package:qodraapp/core/utlis/app_colors.dart';
 
 class CustomDotsIndicator extends StatelessWidget {
   const CustomDotsIndicator({
-    super.key, required this.currentPage,
+    super.key, required this.currentPage, required this.dotsCount,
   });
  final int currentPage ;
+ final int dotsCount ; 
   @override
   Widget build(BuildContext context) {
     return Directionality(
       textDirection: TextDirection.ltr,
       child: DotsIndicator(
-        
-        dotsCount: 3,
+        dotsCount: dotsCount,
         position: currentPage.toDouble(),
         decorator: DotsDecorator(
           spacing: EdgeInsets.only(left: 2.w),

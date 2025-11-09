@@ -320,16 +320,6 @@ class S {
     );
   }
 
-  /// `Auto Fix Workshop for Services`
-  String get workshopName {
-    return Intl.message(
-      'Auto Fix Workshop for Services',
-      name: 'workshopName',
-      desc: '',
-      args: [],
-    );
-  }
-
   /// `Open Now`
   String get openNow {
     return Intl.message('Open Now', name: 'openNow', desc: '', args: []);
@@ -340,19 +330,29 @@ class S {
     return Intl.message('Details', name: 'details', desc: '', args: []);
   }
 
-  /// `Nasr City, Cairo`
-  String get location {
+  /// `Closed Now`
+  String get closedNow {
+    return Intl.message('Closed Now', name: 'closedNow', desc: '', args: []);
+  }
+
+  /// `Model`
+  String get model {
+    return Intl.message('Model', name: 'model', desc: '', args: []);
+  }
+
+  /// `Plate Number`
+  String get plateNumber {
     return Intl.message(
-      'Nasr City, Cairo',
-      name: 'location',
+      'Plate Number',
+      name: 'plateNumber',
       desc: '',
       args: [],
     );
   }
 
-  /// `Closed Now`
-  String get closedNow {
-    return Intl.message('Closed Now', name: 'closedNow', desc: '', args: []);
+  /// `Oil Status`
+  String get oilStatus {
+    return Intl.message('Oil Status', name: 'oilStatus', desc: '', args: []);
   }
 }
 

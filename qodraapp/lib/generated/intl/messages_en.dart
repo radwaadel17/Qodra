@@ -58,8 +58,8 @@ class MessageLookup extends MessageLookupByLibrary {
       "Forgot your password?",
     ),
     "home": MessageLookupByLibrary.simpleMessage("Home"),
-    "location": MessageLookupByLibrary.simpleMessage("Nasr City, Cairo"),
     "loginButton": MessageLookupByLibrary.simpleMessage("Login"),
+    "model": MessageLookupByLibrary.simpleMessage("Model"),
     "noAccountAction": MessageLookupByLibrary.simpleMessage(
       "Contact the workshop to register you in the system",
     ),
@@ -67,12 +67,14 @@ class MessageLookup extends MessageLookupByLibrary {
       "Don’t have an account? ",
     ),
     "notifications": MessageLookupByLibrary.simpleMessage("Notifications"),
+    "oilStatus": MessageLookupByLibrary.simpleMessage("Oil Status"),
     "openNow": MessageLookupByLibrary.simpleMessage("Open Now"),
     "passwordRules": MessageLookupByLibrary.simpleMessage("Password Rules"),
     "passwordsDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "Passwords do not match",
     ),
     "phoneNumber": MessageLookupByLibrary.simpleMessage("Phone Number"),
+    "plateNumber": MessageLookupByLibrary.simpleMessage("Plate Number"),
     "reenterCode": MessageLookupByLibrary.simpleMessage("Re-Send Code"),
     "requiredField": MessageLookupByLibrary.simpleMessage(
       "This field is required",
@@ -86,8 +88,5 @@ class MessageLookup extends MessageLookupByLibrary {
       "Please wait until the timer ends",
     ),
     "welcomeHomeAppBar": m1,
-    "workshopName": MessageLookupByLibrary.simpleMessage(
-      "Auto Fix Workshop for Services",
-    ),
   };
 }

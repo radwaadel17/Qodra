@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
-import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/details_text.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 class DetailsAndOpeninigOfWorkshop extends StatelessWidget {
@@ -26,10 +26,8 @@ final bool isOpen ;
              ],
            ),
          SizedBox(height: 16.h,),
-           Text(
-             overflow: TextOverflow.ellipsis,
-             maxLines: 1,
-             S.of(context).details , style: AppTextStyles.text12Regular.copyWith(color: AppColors.main),),
+         const DetalisText(mainAxisAlignment: MainAxisAlignment.start,),
+           
          ],
         ),
     );

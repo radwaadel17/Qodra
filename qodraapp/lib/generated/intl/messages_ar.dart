@@ -57,19 +57,21 @@ class MessageLookup extends MessageLookupByLibrary {
       "هل نسيت كلمة السر؟",
     ),
     "home": MessageLookupByLibrary.simpleMessage("الرئيسية"),
-    "location": MessageLookupByLibrary.simpleMessage("مدينة نصر، القاهرة"),
     "loginButton": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
+    "model": MessageLookupByLibrary.simpleMessage("الموديل"),
     "noAccountAction": MessageLookupByLibrary.simpleMessage(
       " تواصل مع الورشة لتسجيلك في النظام",
     ),
     "noAccountTitle": MessageLookupByLibrary.simpleMessage("ليس لديك حساب؟"),
     "notifications": MessageLookupByLibrary.simpleMessage("الإشعارات"),
+    "oilStatus": MessageLookupByLibrary.simpleMessage("حالة الزيت"),
     "openNow": MessageLookupByLibrary.simpleMessage("مفتوح الآن"),
     "passwordRules": MessageLookupByLibrary.simpleMessage("قواعد كلمة السر"),
     "passwordsDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "كلمتا السر غير متطابقتين",
     ),
     "phoneNumber": MessageLookupByLibrary.simpleMessage("رقم الهاتف"),
+    "plateNumber": MessageLookupByLibrary.simpleMessage("رقم اللوحة"),
     "reenterCode": MessageLookupByLibrary.simpleMessage("إعادة إرسال الرمز"),
     "requiredField": MessageLookupByLibrary.simpleMessage("هذا الحقل مطلوب"),
     "resendCodeAfter40Seconds": m0,
@@ -81,8 +83,5 @@ class MessageLookup extends MessageLookupByLibrary {
       "برجاء الانتظار حتى انتهاء العد التنازلي",
     ),
     "welcomeHomeAppBar": m1,
-    "workshopName": MessageLookupByLibrary.simpleMessage(
-      "ورشة أوتو فيكس للخدمات",
-    ),
   };
 }

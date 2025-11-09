@@ -5,7 +5,7 @@ import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/screen_size.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/widgets/arrow_icon.dart';
-import 'package:qodraapp/features/onboarding/presentation/views/widgets/custom_dots_indicator.dart';
+import 'package:qodraapp/core/widgets/custom_dots_indicator.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/widgets/custom_page_view.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/widgets/skip_text.dart';
 
@@ -49,7 +49,7 @@ class _OnBoardingViewBodyState extends State<OnBoardingViewBody> {
                   },
                 ),
               ),
-              CustomDotsIndicator(currentPage: currentPage),
+              CustomDotsIndicator(currentPage: currentPage  , dotsCount: 3,),
             ],
           ),
           Positioned(
