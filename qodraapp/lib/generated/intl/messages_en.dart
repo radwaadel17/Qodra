@@ -24,7 +24,9 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m1(seconds) => "Press resend code after ${seconds} seconds";
 
-  static String m2(name) => "Welcome ${name}";
+  static String m2(num) => "Number of visits ${num}";
+
+  static String m3(name) => "Welcome ${name}";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -62,6 +64,11 @@ class MessageLookup extends MessageLookupByLibrary {
       "Forgot your password?",
     ),
     "home": MessageLookupByLibrary.simpleMessage("Home"),
+    "levelBronze": MessageLookupByLibrary.simpleMessage("Bronze"),
+    "levelCopper": MessageLookupByLibrary.simpleMessage("Copper"),
+    "levelGold": MessageLookupByLibrary.simpleMessage("Gold"),
+    "levelNormal": MessageLookupByLibrary.simpleMessage("Normal Level"),
+    "levelSilver": MessageLookupByLibrary.simpleMessage("Silver"),
     "loginButton": MessageLookupByLibrary.simpleMessage("Login"),
     "model": MessageLookupByLibrary.simpleMessage("Model"),
     "noAccountAction": MessageLookupByLibrary.simpleMessage(
@@ -89,9 +96,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "sendCode": MessageLookupByLibrary.simpleMessage("Send Code"),
     "settings": MessageLookupByLibrary.simpleMessage("Settings"),
     "smartAssistant": MessageLookupByLibrary.simpleMessage("Smart Assistant"),
+    "visitCount": m2,
     "waitUntilTimerEnds": MessageLookupByLibrary.simpleMessage(
       "Please wait until the timer ends",
     ),
-    "welcomeHomeAppBar": m2,
+    "welcomeHomeAppBar": m3,
   };
 }

@@ -38,9 +38,14 @@
   "model": "Model",
   "plateNumber": "Plate Number",
   "oilStatus": "Oil Status" , 
-
   "oilReminderDate" : "Oil change due in {date}" ,
   "LatestServices" :  "Latest Services" ,
-  "ViewAll" : "View All"
+  "ViewAll" : "View All",
 
+  "levelNormal": "Normal Level",
+  "levelBronze": "Bronze",
+  "levelSilver": "Silver",
+  "levelCopper": "Copper",
+  "levelGold": "Gold",
+  "visitCount": "Number of visits {num}"
 }

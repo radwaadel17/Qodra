@@ -379,6 +379,46 @@ class S {
   String get ViewAll {
     return Intl.message('View All', name: 'ViewAll', desc: '', args: []);
   }
+
+  /// `Normal Level`
+  String get levelNormal {
+    return Intl.message(
+      'Normal Level',
+      name: 'levelNormal',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Bronze`
+  String get levelBronze {
+    return Intl.message('Bronze', name: 'levelBronze', desc: '', args: []);
+  }
+
+  /// `Silver`
+  String get levelSilver {
+    return Intl.message('Silver', name: 'levelSilver', desc: '', args: []);
+  }
+
+  /// `Copper`
+  String get levelCopper {
+    return Intl.message('Copper', name: 'levelCopper', desc: '', args: []);
+  }
+
+  /// `Gold`
+  String get levelGold {
+    return Intl.message('Gold', name: 'levelGold', desc: '', args: []);
+  }
+
+  /// `Number of visits {num}`
+  String visitCount(Object num) {
+    return Intl.message(
+      'Number of visits $num',
+      name: 'visitCount',
+      desc: '',
+      args: [num],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

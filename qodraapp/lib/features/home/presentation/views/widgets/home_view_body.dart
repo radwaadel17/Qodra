@@ -5,6 +5,7 @@ import 'package:qodraapp/features/home/presentation/views/widgets/custom_home_ba
 import 'package:qodraapp/features/home/presentation/views/widgets/latest_service_container.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/oil_change_reminder.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/page_view_car_container.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/rank_container.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/workShop_container.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
@@ -88,13 +89,18 @@ class _HomeViewBodyState extends State<HomeViewBody> {
               height: 16.h,
             ),
           ),
+          const SliverToBoxAdapter(
+            child:  RankContainer(noOfVisits: '5',),
+          ) ,
+           SliverToBoxAdapter(
+            child: SizedBox(
+              height: 16.h,
+            ),
+          ),
         ],
       ),
     );
   }
 }
-
-
-
 
 

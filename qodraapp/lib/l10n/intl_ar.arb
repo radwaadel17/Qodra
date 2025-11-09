@@ -40,9 +40,12 @@
   "oilStatus": "حالة الزيت" , 
   "oilReminderDate": "اقترب موعد تغيير الزيت خلال {date}" , 
   "LatestServices" :  "آخر الخدمات" , 
-  "ViewAll" : "عرض الكل"
+  "ViewAll" : "عرض الكل",
 
-
-
+  "levelNormal": "المستوى العادي",
+  "levelBronze": "برونز",
+  "levelSilver": "فضي",
+  "levelCopper": "نحاسي",
+  "levelGold": "جولد",
+  "visitCount": " عدد الزيارات {num}"
 }
-

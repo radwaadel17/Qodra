@@ -25,7 +25,9 @@ class MessageLookup extends MessageLookupByLibrary {
   static String m1(seconds) =>
       "قم بالضغط على إعادة إرسال الرمز بعد ${seconds} ثانية";
 
-  static String m2(name) => "مرحبا بك ${name}";
+  static String m2(num) => " عدد الزيارات ${num}";
+
+  static String m3(name) => "مرحبا بك ${name}";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -61,6 +63,11 @@ class MessageLookup extends MessageLookupByLibrary {
       "هل نسيت كلمة السر؟",
     ),
     "home": MessageLookupByLibrary.simpleMessage("الرئيسية"),
+    "levelBronze": MessageLookupByLibrary.simpleMessage("برونز"),
+    "levelCopper": MessageLookupByLibrary.simpleMessage("نحاسي"),
+    "levelGold": MessageLookupByLibrary.simpleMessage("جولد"),
+    "levelNormal": MessageLookupByLibrary.simpleMessage("المستوى العادي"),
+    "levelSilver": MessageLookupByLibrary.simpleMessage("فضي"),
     "loginButton": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
     "model": MessageLookupByLibrary.simpleMessage("الموديل"),
     "noAccountAction": MessageLookupByLibrary.simpleMessage(
@@ -84,9 +91,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "sendCode": MessageLookupByLibrary.simpleMessage("إرسال الرمز"),
     "settings": MessageLookupByLibrary.simpleMessage("الإعدادات"),
     "smartAssistant": MessageLookupByLibrary.simpleMessage("المساعد الذكي"),
+    "visitCount": m2,
     "waitUntilTimerEnds": MessageLookupByLibrary.simpleMessage(
       "برجاء الانتظار حتى انتهاء العد التنازلي",
     ),
-    "welcomeHomeAppBar": m2,
+    "welcomeHomeAppBar": m3,
   };
 }
