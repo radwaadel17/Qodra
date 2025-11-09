@@ -29,7 +29,9 @@ class OilChangeReminderContainer extends StatelessWidget {
                SizedBox(
                 height: 18.h,
                 width: 18.w,
-                child: Image.asset(Assets.imagesWarning)) , 
+                child: Image.asset(Assets.imagesWarning) , 
+                ) ,
+               SizedBox(width: 10.w,), 
                Text(S.of(context).oilReminderDate(txt), style: AppTextStyles.text14Medium,)
             ],
           )

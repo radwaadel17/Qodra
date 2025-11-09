@@ -1,0 +1,47 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:qodraapp/core/utlis/app_colors.dart';
+import 'package:qodraapp/core/utlis/app_shadow.dart';
+import 'package:qodraapp/core/utlis/app_text_styles.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/last_visits_summary_container.dart';
+
+class LatestServices extends StatelessWidget {
+  const LatestServices({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: EdgeInsets.symmetric(horizontal: 16.w),
+      child: Container(
+        decoration: BoxDecoration(
+          color: AppColors.white,
+          boxShadow: const [AppShadows.dropShadow] , 
+          borderRadius: BorderRadius.circular(10.r) , 
+      
+        ),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Padding(
+              padding:  EdgeInsets.symmetric(horizontal: 16.w , vertical: 16.h),
+              child: Row(
+                children: [
+                  Text('آخر الخدمات' , style: AppTextStyles.text16Medium,) , 
+                  const Spacer() , 
+                  Text('عرض الكل' , style: AppTextStyles.text14Medium.copyWith(color: AppColors.main),) , 
+                 
+               
+                 ],
+              ),
+            ),
+               SizedBox(height: 16.h,) ,
+               const LastVisitSummaryContainer(serviceInfo: 'تغيير زيت كامل + فلتر' , price: '150 ر.س' , dateOfService: '10/10/2022') , 
+               SizedBox(height: 16.h,) ,
+               const LastVisitSummaryContainer(serviceInfo: 'تغيير زيت كامل + فلتر' , price: '150 ر.س' , dateOfService: '10/10/2022')  ,
+               SizedBox(height: 16.h,) ,
+          ],
+        ),
+      ),
+    );
+  }
+}
