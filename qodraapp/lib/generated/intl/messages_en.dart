@@ -20,9 +20,11 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'en';
 
-  static String m0(seconds) => "Press resend code after ${seconds} seconds";
+  static String m0(date) => "Oil change due in ${date}";
 
-  static String m1(name) => "Welcome ${name}";
+  static String m1(seconds) => "Press resend code after ${seconds} seconds";
+
+  static String m2(name) => "Welcome ${name}";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -67,6 +69,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Don’t have an account? ",
     ),
     "notifications": MessageLookupByLibrary.simpleMessage("Notifications"),
+    "oilReminderDate": m0,
     "oilStatus": MessageLookupByLibrary.simpleMessage("Oil Status"),
     "openNow": MessageLookupByLibrary.simpleMessage("Open Now"),
     "passwordRules": MessageLookupByLibrary.simpleMessage("Password Rules"),
@@ -79,7 +82,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "requiredField": MessageLookupByLibrary.simpleMessage(
       "This field is required",
     ),
-    "resendCodeAfter40Seconds": m0,
+    "resendCodeAfter40Seconds": m1,
     "resetPassword": MessageLookupByLibrary.simpleMessage("Reset Password"),
     "sendCode": MessageLookupByLibrary.simpleMessage("Send Code"),
     "settings": MessageLookupByLibrary.simpleMessage("Settings"),
@@ -87,6 +90,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "waitUntilTimerEnds": MessageLookupByLibrary.simpleMessage(
       "Please wait until the timer ends",
     ),
-    "welcomeHomeAppBar": m1,
+    "welcomeHomeAppBar": m2,
   };
 }

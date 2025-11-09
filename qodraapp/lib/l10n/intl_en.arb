@@ -37,6 +37,8 @@
   "closedNow": "Closed Now" ,
   "model": "Model",
   "plateNumber": "Plate Number",
-  "oilStatus": "Oil Status"
+  "oilStatus": "Oil Status" , 
+
+  "oilReminderDate" : "Oil change due in {date}"
 
 }

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/widgets/custom_dots_indicator.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/custom_home_bar.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/oil_change_reminder.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/page_view_car_container.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/workShop_container.dart';
 import 'package:qodraapp/generated/l10n.dart';
@@ -63,6 +64,19 @@ class _HomeViewBodyState extends State<HomeViewBody> {
             child: CustomDotsIndicator(
               currentPage: currentPage,
               dotsCount: 3,
+            ),
+          ),
+          SliverToBoxAdapter(
+            child: SizedBox(
+              height: 16.h,
+            ),
+          ),
+          const SliverToBoxAdapter(
+            child:  OilChangeReminderContainer(txt : 'يومين'),
+          ) , 
+           SliverToBoxAdapter(
+            child: SizedBox(
+              height: 16.h,
             ),
           ),
         ],

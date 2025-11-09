@@ -354,6 +354,16 @@ class S {
   String get oilStatus {
     return Intl.message('Oil Status', name: 'oilStatus', desc: '', args: []);
   }
+
+  /// `Oil change due in {date}`
+  String oilReminderDate(Object date) {
+    return Intl.message(
+      'Oil change due in $date',
+      name: 'oilReminderDate',
+      desc: '',
+      args: [date],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

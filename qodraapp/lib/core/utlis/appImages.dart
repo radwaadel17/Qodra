@@ -94,6 +94,10 @@ class Assets {
   /// assets/images/SettingsInactive.svg
   static const String imagesSettingsInactive = "assets/images/SettingsInactive.svg";
 
+  /// Assets for imagesWarning
+  /// assets/images/warning.png
+  static const String imagesWarning = "assets/images/warning.png";
+
   /// Assets for imagesWorkshop
   /// assets/images/workshop.png
   static const String imagesWorkshop = "assets/images/workshop.png";

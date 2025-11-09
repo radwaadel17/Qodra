@@ -20,10 +20,12 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'ar';
 
-  static String m0(seconds) =>
+  static String m0(date) => "اقترب موعد تغيير الزيت خلال ${date}";
+
+  static String m1(seconds) =>
       "قم بالضغط على إعادة إرسال الرمز بعد ${seconds} ثانية";
 
-  static String m1(name) => "مرحبا بك ${name}";
+  static String m2(name) => "مرحبا بك ${name}";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -64,6 +66,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "noAccountTitle": MessageLookupByLibrary.simpleMessage("ليس لديك حساب؟"),
     "notifications": MessageLookupByLibrary.simpleMessage("الإشعارات"),
+    "oilReminderDate": m0,
     "oilStatus": MessageLookupByLibrary.simpleMessage("حالة الزيت"),
     "openNow": MessageLookupByLibrary.simpleMessage("مفتوح الآن"),
     "passwordRules": MessageLookupByLibrary.simpleMessage("قواعد كلمة السر"),
@@ -74,7 +77,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "plateNumber": MessageLookupByLibrary.simpleMessage("رقم اللوحة"),
     "reenterCode": MessageLookupByLibrary.simpleMessage("إعادة إرسال الرمز"),
     "requiredField": MessageLookupByLibrary.simpleMessage("هذا الحقل مطلوب"),
-    "resendCodeAfter40Seconds": m0,
+    "resendCodeAfter40Seconds": m1,
     "resetPassword": MessageLookupByLibrary.simpleMessage("استعادة كلمة السر"),
     "sendCode": MessageLookupByLibrary.simpleMessage("إرسال الرمز"),
     "settings": MessageLookupByLibrary.simpleMessage("الإعدادات"),
@@ -82,6 +85,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "waitUntilTimerEnds": MessageLookupByLibrary.simpleMessage(
       "برجاء الانتظار حتى انتهاء العد التنازلي",
     ),
-    "welcomeHomeAppBar": m1,
+    "welcomeHomeAppBar": m2,
   };
 }

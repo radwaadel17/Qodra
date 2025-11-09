@@ -37,6 +37,8 @@
   "closedNow": "مغلق الآن" , 
   "model": "الموديل",
   "plateNumber": "رقم اللوحة",
-  "oilStatus": "حالة الزيت"
+  "oilStatus": "حالة الزيت" , 
+  "oilReminderDate": "اقترب موعد تغيير الزيت خلال {date}"
 
 }
+
