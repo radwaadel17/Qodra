@@ -6,6 +6,10 @@ class Assets {
   /// assets/images/arrowIcon.svg
   static const String imagesArrowIcon = "assets/images/arrowIcon.svg";
 
+  /// Assets for imagesBronze
+  /// assets/images/bronze.svg
+  static const String imagesBronze = "assets/images/bronze.svg";
+
   /// Assets for imagesCarIcon
   /// assets/images/carIcon.png
   static const String imagesCarIcon = "assets/images/carIcon.png";
@@ -33,6 +37,10 @@ class Assets {
   /// Assets for imagesEyeIconDisabled
   /// assets/images/eyeIconDisabled.png
   static const String imagesEyeIconDisabled = "assets/images/eyeIconDisabled.png";
+
+  /// Assets for imagesGold
+  /// assets/images/gold.svg
+  static const String imagesGold = "assets/images/gold.svg";
 
   /// Assets for imagesHomeActive
   /// assets/images/homeActive.svg
@@ -78,6 +86,10 @@ class Assets {
   /// assets/images/online.svg
   static const String imagesOnline = "assets/images/online.svg";
 
+  /// Assets for imagesPlatinum
+  /// assets/images/platinum.svg
+  static const String imagesPlatinum = "assets/images/platinum.svg";
+
   /// Assets for imagesQodraLogoTxt
   /// assets/images/QodraLogoTxt.svg
   static const String imagesQodraLogoTxt = "assets/images/QodraLogoTxt.svg";
@@ -93,6 +105,10 @@ class Assets {
   /// Assets for imagesSettingsInactive
   /// assets/images/SettingsInactive.svg
   static const String imagesSettingsInactive = "assets/images/SettingsInactive.svg";
+
+  /// Assets for imagesSilver
+  /// assets/images/silver.svg
+  static const String imagesSilver = "assets/images/silver.svg";
 
   /// Assets for imagesWarning
   /// assets/images/warning.png
