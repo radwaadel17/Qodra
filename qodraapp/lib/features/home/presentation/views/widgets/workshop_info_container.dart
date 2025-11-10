@@ -36,7 +36,7 @@ class WorkShopInfoContainer extends StatelessWidget {
               photo: Assets.imagesLocationBlack,
             ),
             WorkShopInfoListTile(
-              txt1: S.of(context).whatsapp,
+              txt1: S.of(context).phoneNumber,
               txt2: '+20123456789',
               photo: Assets.imagesDeviceBlack,
             ),
