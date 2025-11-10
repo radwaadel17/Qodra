@@ -48,5 +48,11 @@
   "levelCopper": "نحاسي",
   "levelGold": "جولد",
   "visitCount": " عدد الزيارات {num}" ,
-  "workshopDetails": "تفاصيل الورشة"
+  "workshopDetails": "تفاصيل الورشة" ,
+  "address": "العنوان",
+  "whatsapp": "واتساب",
+  "workingHours": "ساعات العمل",
+  "availableServices": "الخدمات المتوفرة" , 
+  "call" : "اتصال"
+   
 }

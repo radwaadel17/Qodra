@@ -35,6 +35,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "LatestServices": MessageLookupByLibrary.simpleMessage("آخر الخدمات"),
     "Password": MessageLookupByLibrary.simpleMessage("كلمة السر"),
     "ViewAll": MessageLookupByLibrary.simpleMessage("عرض الكل"),
+    "address": MessageLookupByLibrary.simpleMessage("العنوان"),
     "atLeast8Characters": MessageLookupByLibrary.simpleMessage(
       "على الأقل 8 أحرف",
     ),
@@ -47,6 +48,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "atLeastOneUppercase": MessageLookupByLibrary.simpleMessage(
       "حرف كبير واحد على الأقل",
     ),
+    "availableServices": MessageLookupByLibrary.simpleMessage(
+      "الخدمات المتوفرة",
+    ),
+    "call": MessageLookupByLibrary.simpleMessage("اتصال"),
     "changePassword": MessageLookupByLibrary.simpleMessage("تغيير كلمة السر"),
     "closedNow": MessageLookupByLibrary.simpleMessage("مغلق الآن"),
     "confirm": MessageLookupByLibrary.simpleMessage("تأكيد رمز التحقق"),
@@ -96,6 +101,8 @@ class MessageLookup extends MessageLookupByLibrary {
       "برجاء الانتظار حتى انتهاء العد التنازلي",
     ),
     "welcomeHomeAppBar": m3,
+    "whatsapp": MessageLookupByLibrary.simpleMessage("واتساب"),
+    "workingHours": MessageLookupByLibrary.simpleMessage("ساعات العمل"),
     "workshopDetails": MessageLookupByLibrary.simpleMessage("تفاصيل الورشة"),
   };
 }

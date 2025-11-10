@@ -18,6 +18,10 @@ class Assets {
   /// assets/images/chatActive.svg
   static const String imagesChatActive = "assets/images/chatActive.svg";
 
+  /// Assets for imagesChatBlack
+  /// assets/images/chatBlack.svg
+  static const String imagesChatBlack = "assets/images/chatBlack.svg";
+
   /// Assets for imagesChatInactive
   /// assets/images/chatInactive.svg
   static const String imagesChatInactive = "assets/images/chatInactive.svg";
@@ -25,6 +29,10 @@ class Assets {
   /// Assets for imagesClosed
   /// assets/images/Closed.svg
   static const String imagesClosed = "assets/images/Closed.svg";
+
+  /// Assets for imagesDeviceBlack
+  /// assets/images/deviceBlack.svg
+  static const String imagesDeviceBlack = "assets/images/deviceBlack.svg";
 
   /// Assets for imagesDeviceIcon
   /// assets/images/DeviceIcon.svg
@@ -49,6 +57,10 @@ class Assets {
   /// Assets for imagesHomeInactive
   /// assets/images/HomeInactive.svg
   static const String imagesHomeInactive = "assets/images/HomeInactive.svg";
+
+  /// Assets for imagesLocationBlack
+  /// assets/images/locationBlack.svg
+  static const String imagesLocationBlack = "assets/images/locationBlack.svg";
 
   /// Assets for imagesLocationIcon
   /// assets/images/locationIcon.svg
@@ -98,6 +110,10 @@ class Assets {
   /// assets/images/resetPassword.png
   static const String imagesResetPassword = "assets/images/resetPassword.png";
 
+  /// Assets for imagesServicesBlack
+  /// assets/images/ServicesBlack.svg
+  static const String imagesServicesBlack = "assets/images/ServicesBlack.svg";
+
   /// Assets for imagesSettingsActive
   /// assets/images/settingsActive.svg
   static const String imagesSettingsActive = "assets/images/settingsActive.svg";
@@ -109,6 +125,10 @@ class Assets {
   /// Assets for imagesSilver
   /// assets/images/silver.png
   static const String imagesSilver = "assets/images/silver.png";
+
+  /// Assets for imagesTimeBlack
+  /// assets/images/timeBlack.svg
+  static const String imagesTimeBlack = "assets/images/timeBlack.svg";
 
   /// Assets for imagesWarning
   /// assets/images/warning.png

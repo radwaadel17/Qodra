@@ -34,6 +34,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "LatestServices": MessageLookupByLibrary.simpleMessage("Latest Services"),
     "Password": MessageLookupByLibrary.simpleMessage("Password"),
     "ViewAll": MessageLookupByLibrary.simpleMessage("View All"),
+    "address": MessageLookupByLibrary.simpleMessage("Address"),
     "atLeast8Characters": MessageLookupByLibrary.simpleMessage(
       "At least 8 characters",
     ),
@@ -46,6 +47,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "atLeastOneUppercase": MessageLookupByLibrary.simpleMessage(
       "At least one uppercase letter",
     ),
+    "availableServices": MessageLookupByLibrary.simpleMessage(
+      "Available Services",
+    ),
+    "call": MessageLookupByLibrary.simpleMessage("Call"),
     "changePassword": MessageLookupByLibrary.simpleMessage("Change Password"),
     "closedNow": MessageLookupByLibrary.simpleMessage("Closed Now"),
     "confirm": MessageLookupByLibrary.simpleMessage(
@@ -101,6 +106,8 @@ class MessageLookup extends MessageLookupByLibrary {
       "Please wait until the timer ends",
     ),
     "welcomeHomeAppBar": m3,
+    "whatsapp": MessageLookupByLibrary.simpleMessage("WhatsApp"),
+    "workingHours": MessageLookupByLibrary.simpleMessage("Working Hours"),
     "workshopDetails": MessageLookupByLibrary.simpleMessage("Workshop Details"),
   };
 }

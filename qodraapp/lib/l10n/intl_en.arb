@@ -48,5 +48,13 @@
   "levelCopper": "Copper",
   "levelGold": "Gold",
   "visitCount": "Number of visits {num}" , 
-  "workshopDetails": "Workshop Details"
+  "workshopDetails": "Workshop Details" ,
+  "address": "Address",
+  "whatsapp": "WhatsApp",
+  "workingHours": "Working Hours",
+  "availableServices": "Available Services" ,
+  "call" : "Call"
+
+
+
 }

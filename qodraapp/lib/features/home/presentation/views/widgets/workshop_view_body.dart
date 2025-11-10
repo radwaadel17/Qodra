@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/widgets/custom_app_bar.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/workshop_info_container.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 class WorkShopViewBody extends StatelessWidget {
@@ -7,10 +9,18 @@ class WorkShopViewBody extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return   Column(
-      children: [
-      CustomAppBar(txt: S.of(context).workshopDetails), 
-      ],
+    return SingleChildScrollView(
+      child: Column(
+        children: [
+          CustomAppBar(txt: S.of(context).workshopDetails),
+          const WorkShopInfoContainer(),
+          SizedBox(
+            height: 32.h,
+          ),
+        ],
+      ),
     );
   }
 }
+
+
