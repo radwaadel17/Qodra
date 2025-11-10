@@ -15,7 +15,7 @@ class DetalisText extends StatelessWidget {
       mainAxisAlignment: mainAxisAlignment,
       children: [
         GestureDetector(
-          onTap:onTap ,
+          onTap: onTap ,
           child: Text(
             S.of(context).details,
             style: AppTextStyles.text12Regular

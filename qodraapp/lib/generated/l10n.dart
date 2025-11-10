@@ -419,6 +419,16 @@ class S {
       args: [num],
     );
   }
+
+  /// `Workshop Details`
+  String get workshopDetails {
+    return Intl.message(
+      'Workshop Details',
+      name: 'workshopDetails',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

@@ -96,5 +96,6 @@ class MessageLookup extends MessageLookupByLibrary {
       "برجاء الانتظار حتى انتهاء العد التنازلي",
     ),
     "welcomeHomeAppBar": m3,
+    "workshopDetails": MessageLookupByLibrary.simpleMessage("تفاصيل الورشة"),
   };
 }

@@ -47,5 +47,6 @@
   "levelSilver": "Silver",
   "levelCopper": "Copper",
   "levelGold": "Gold",
-  "visitCount": "Number of visits {num}"
+  "visitCount": "Number of visits {num}" , 
+  "workshopDetails": "Workshop Details"
 }

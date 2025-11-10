@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
+import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/app_shadow.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/details_opening_of_workshop.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/name_address_workshop.dart';
@@ -31,7 +32,9 @@ class WorkShopContainer extends StatelessWidget {
             SizedBox(width: 5.w,),
             const NameAndAdressOfWorkShop(name:'ورشة أوتو فيكس للخدمات' , address: 'مدينة نصر، القاهرة',) , 
             SizedBox(width: 5.w,),
-            const DetailsAndOpeninigOfWorkshop(isOpen: true,)
+            DetailsAndOpeninigOfWorkshop(isOpen: true, onTap: (){
+             Navigator.pushNamed(context, RoutesName.workshopDetailsScreen );
+            } ,)
           ],
          ),
        ),

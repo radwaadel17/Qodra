@@ -47,5 +47,6 @@
   "levelSilver": "فضي",
   "levelCopper": "نحاسي",
   "levelGold": "جولد",
-  "visitCount": " عدد الزيارات {num}"
+  "visitCount": " عدد الزيارات {num}" ,
+  "workshopDetails": "تفاصيل الورشة"
 }

@@ -8,9 +8,11 @@ import 'package:qodraapp/generated/l10n.dart';
 
 class DetailsAndOpeninigOfWorkshop extends StatelessWidget {
   const DetailsAndOpeninigOfWorkshop({
-    super.key, required this.isOpen,
+    super.key, required this.isOpen, this.onTap,
   });
 final bool isOpen ; 
+final void Function()? onTap ; 
+
   @override
   Widget build(BuildContext context) {
     return Expanded(
@@ -26,7 +28,7 @@ final bool isOpen ;
              ],
            ),
          SizedBox(height: 16.h,),
-         const DetalisText(mainAxisAlignment: MainAxisAlignment.start,),
+         DetalisText(mainAxisAlignment: MainAxisAlignment.start, onTap: onTap ,),
            
          ],
         ),

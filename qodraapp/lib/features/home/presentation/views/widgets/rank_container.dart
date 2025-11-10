@@ -46,7 +46,7 @@ class RankContainer extends StatelessWidget {
                 ],
               ),
               SizedBox(height: 16.h,) , 
-              const WisdomText(txt: 'البداية القوية دائمًا هي أهم خطوة.',),
+              const WisdomText(txt: ' البداية القوية دائمًا هي أهم خطوة',),
               SizedBox(height: 16.h,) ,
             ],
           ),

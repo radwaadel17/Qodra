@@ -101,5 +101,6 @@ class MessageLookup extends MessageLookupByLibrary {
       "Please wait until the timer ends",
     ),
     "welcomeHomeAppBar": m3,
+    "workshopDetails": MessageLookupByLibrary.simpleMessage("Workshop Details"),
   };
 }
