@@ -16,7 +16,12 @@ class WisdomText extends StatelessWidget {
       ),
       child: Padding(
         padding:  EdgeInsets.symmetric(horizontal: 16.w  , vertical: 16.h),
-        child: Center(child: Text(txt, style: AppTextStyles.text14Medium,))
+        child: Center(child: Row(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Flexible(child: Text(txt, style: AppTextStyles.text14Medium,)),
+          ],
+        ))
       ),
     );
   }
