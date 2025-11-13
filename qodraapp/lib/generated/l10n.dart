@@ -464,6 +464,51 @@ class S {
   String get call {
     return Intl.message('Call', name: 'call', desc: '', args: []);
   }
+
+  /// `Car Details`
+  String get CarDetailsScreenTitle {
+    return Intl.message(
+      'Car Details',
+      name: 'CarDetailsScreenTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Current Kilometers`
+  String get currentKilometers {
+    return Intl.message(
+      'Current Kilometers',
+      name: 'currentKilometers',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Oil Type`
+  String get oilType {
+    return Intl.message('Oil Type', name: 'oilType', desc: '', args: []);
+  }
+
+  /// `Last Oil Change`
+  String get lastOilChange {
+    return Intl.message(
+      'Last Oil Change',
+      name: 'lastOilChange',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Next Change After`
+  String get nextChangeAfter {
+    return Intl.message(
+      'Next Change After',
+      name: 'nextChangeAfter',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

@@ -53,8 +53,12 @@
   "whatsapp": "WhatsApp",
   "workingHours": "Working Hours",
   "availableServices": "Available Services" ,
-  "call" : "Call"
-
-
+  "call" : "Call" ,
+  "CarDetailsScreenTitle" : "Car Details" ,
+   
+  "currentKilometers": "Current Kilometers",
+  "oilType": "Oil Type",
+  "lastOilChange": "Last Oil Change",
+  "nextChangeAfter": "Next Change After"
 
 }

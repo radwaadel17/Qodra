@@ -53,6 +53,11 @@
   "whatsapp": "واتساب",
   "workingHours": "ساعات العمل",
   "availableServices": "الخدمات المتوفرة" , 
-  "call" : "اتصال"
+  "call" : "اتصال" , 
+  "CarDetailsScreenTitle" : "تفاصيل السيارة" ,
+  "currentKilometers": "عدد الكيلومترات الحالي",
+  "oilType": "نوع الزيت",
+  "lastOilChange": "آخر تغيير زيت",
+  "nextChangeAfter": "التغيير القادم بعد"
    
 }

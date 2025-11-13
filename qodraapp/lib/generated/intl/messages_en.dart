@@ -31,6 +31,9 @@ class MessageLookup extends MessageLookupByLibrary {
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "AppBarLogin": MessageLookupByLibrary.simpleMessage("Login"),
+    "CarDetailsScreenTitle": MessageLookupByLibrary.simpleMessage(
+      "Car Details",
+    ),
     "LatestServices": MessageLookupByLibrary.simpleMessage("Latest Services"),
     "Password": MessageLookupByLibrary.simpleMessage("Password"),
     "ViewAll": MessageLookupByLibrary.simpleMessage("View All"),
@@ -57,6 +60,9 @@ class MessageLookup extends MessageLookupByLibrary {
       "Confirm verification code",
     ),
     "confirmPassword": MessageLookupByLibrary.simpleMessage("Confirm Password"),
+    "currentKilometers": MessageLookupByLibrary.simpleMessage(
+      "Current Kilometers",
+    ),
     "details": MessageLookupByLibrary.simpleMessage("Details"),
     "enterCode": MessageLookupByLibrary.simpleMessage("Enter Code"),
     "enterPhoneToSendCode": MessageLookupByLibrary.simpleMessage(
@@ -69,6 +75,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Forgot your password?",
     ),
     "home": MessageLookupByLibrary.simpleMessage("Home"),
+    "lastOilChange": MessageLookupByLibrary.simpleMessage("Last Oil Change"),
     "levelBronze": MessageLookupByLibrary.simpleMessage("Bronze"),
     "levelCopper": MessageLookupByLibrary.simpleMessage("Copper"),
     "levelGold": MessageLookupByLibrary.simpleMessage("Gold"),
@@ -76,6 +83,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "levelSilver": MessageLookupByLibrary.simpleMessage("Silver"),
     "loginButton": MessageLookupByLibrary.simpleMessage("Login"),
     "model": MessageLookupByLibrary.simpleMessage("Model"),
+    "nextChangeAfter": MessageLookupByLibrary.simpleMessage(
+      "Next Change After",
+    ),
     "noAccountAction": MessageLookupByLibrary.simpleMessage(
       "Contact the workshop to register you in the system",
     ),
@@ -85,6 +95,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "notifications": MessageLookupByLibrary.simpleMessage("Notifications"),
     "oilReminderDate": m0,
     "oilStatus": MessageLookupByLibrary.simpleMessage("Oil Status"),
+    "oilType": MessageLookupByLibrary.simpleMessage("Oil Type"),
     "openNow": MessageLookupByLibrary.simpleMessage("Open Now"),
     "passwordRules": MessageLookupByLibrary.simpleMessage("Password Rules"),
     "passwordsDoNotMatch": MessageLookupByLibrary.simpleMessage(

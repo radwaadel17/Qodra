@@ -32,6 +32,9 @@ class MessageLookup extends MessageLookupByLibrary {
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "AppBarLogin": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
+    "CarDetailsScreenTitle": MessageLookupByLibrary.simpleMessage(
+      "تفاصيل السيارة",
+    ),
     "LatestServices": MessageLookupByLibrary.simpleMessage("آخر الخدمات"),
     "Password": MessageLookupByLibrary.simpleMessage("كلمة السر"),
     "ViewAll": MessageLookupByLibrary.simpleMessage("عرض الكل"),
@@ -56,6 +59,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "closedNow": MessageLookupByLibrary.simpleMessage("مغلق الآن"),
     "confirm": MessageLookupByLibrary.simpleMessage("تأكيد رمز التحقق"),
     "confirmPassword": MessageLookupByLibrary.simpleMessage("تأكيد كلمة السر"),
+    "currentKilometers": MessageLookupByLibrary.simpleMessage(
+      "عدد الكيلومترات الحالي",
+    ),
     "details": MessageLookupByLibrary.simpleMessage("تفاصيل"),
     "enterCode": MessageLookupByLibrary.simpleMessage("إدخال الرمز"),
     "enterPhoneToSendCode": MessageLookupByLibrary.simpleMessage(
@@ -68,6 +74,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "هل نسيت كلمة السر؟",
     ),
     "home": MessageLookupByLibrary.simpleMessage("الرئيسية"),
+    "lastOilChange": MessageLookupByLibrary.simpleMessage("آخر تغيير زيت"),
     "levelBronze": MessageLookupByLibrary.simpleMessage("برونز"),
     "levelCopper": MessageLookupByLibrary.simpleMessage("نحاسي"),
     "levelGold": MessageLookupByLibrary.simpleMessage("جولد"),
@@ -75,6 +82,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "levelSilver": MessageLookupByLibrary.simpleMessage("فضي"),
     "loginButton": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
     "model": MessageLookupByLibrary.simpleMessage("الموديل"),
+    "nextChangeAfter": MessageLookupByLibrary.simpleMessage(
+      "التغيير القادم بعد",
+    ),
     "noAccountAction": MessageLookupByLibrary.simpleMessage(
       " تواصل مع الورشة لتسجيلك في النظام",
     ),
@@ -82,6 +92,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "notifications": MessageLookupByLibrary.simpleMessage("الإشعارات"),
     "oilReminderDate": m0,
     "oilStatus": MessageLookupByLibrary.simpleMessage("حالة الزيت"),
+    "oilType": MessageLookupByLibrary.simpleMessage("نوع الزيت"),
     "openNow": MessageLookupByLibrary.simpleMessage("مفتوح الآن"),
     "passwordRules": MessageLookupByLibrary.simpleMessage("قواعد كلمة السر"),
     "passwordsDoNotMatch": MessageLookupByLibrary.simpleMessage(
