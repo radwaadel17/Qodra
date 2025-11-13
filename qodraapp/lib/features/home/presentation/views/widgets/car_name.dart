@@ -12,11 +12,12 @@ class CarName extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Row(
-      mainAxisAlignment: MainAxisAlignment.spaceBetween,
       children: [
-        Text(
-         txt,
-          style: AppTextStyles.text16Medium,
+        Expanded(
+          child: Text(
+           txt,
+            style: AppTextStyles.text16Medium,
+          ),
         ),
         SizedBox(
             height: 40.h,

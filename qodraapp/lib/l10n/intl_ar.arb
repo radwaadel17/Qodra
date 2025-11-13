@@ -58,6 +58,7 @@
   "currentKilometers": "عدد الكيلومترات الحالي",
   "oilType": "نوع الزيت",
   "lastOilChange": "آخر تغيير زيت",
-  "nextChangeAfter": "التغيير القادم بعد"
-   
+  "nextChangeAfter": "التغيير القادم بعد" ,
+  "viewMaintenanceHistory": "عرض سجل الصيانة"
+
 }

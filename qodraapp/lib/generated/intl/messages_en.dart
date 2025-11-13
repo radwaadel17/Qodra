@@ -112,6 +112,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "sendCode": MessageLookupByLibrary.simpleMessage("Send Code"),
     "settings": MessageLookupByLibrary.simpleMessage("Settings"),
     "smartAssistant": MessageLookupByLibrary.simpleMessage("Smart Assistant"),
+    "viewMaintenanceHistory": MessageLookupByLibrary.simpleMessage(
+      "عرض سجل الصيانة",
+    ),
     "visitCount": m2,
     "waitUntilTimerEnds": MessageLookupByLibrary.simpleMessage(
       "Please wait until the timer ends",

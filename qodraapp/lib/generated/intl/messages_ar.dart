@@ -107,6 +107,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "sendCode": MessageLookupByLibrary.simpleMessage("إرسال الرمز"),
     "settings": MessageLookupByLibrary.simpleMessage("الإعدادات"),
     "smartAssistant": MessageLookupByLibrary.simpleMessage("المساعد الذكي"),
+    "viewMaintenanceHistory": MessageLookupByLibrary.simpleMessage(
+      "عرض سجل الصيانة",
+    ),
     "visitCount": m2,
     "waitUntilTimerEnds": MessageLookupByLibrary.simpleMessage(
       "برجاء الانتظار حتى انتهاء العد التنازلي",

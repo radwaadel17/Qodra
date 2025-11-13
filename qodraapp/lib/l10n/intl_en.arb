@@ -59,6 +59,8 @@
   "currentKilometers": "Current Kilometers",
   "oilType": "Oil Type",
   "lastOilChange": "Last Oil Change",
-  "nextChangeAfter": "Next Change After"
+  "nextChangeAfter": "Next Change After" , 
+  "viewMaintenanceHistory": "عرض سجل الصيانة"
+
 
 }

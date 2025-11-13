@@ -509,6 +509,16 @@ class S {
       args: [],
     );
   }
+
+  /// `عرض سجل الصيانة`
+  String get viewMaintenanceHistory {
+    return Intl.message(
+      'عرض سجل الصيانة',
+      name: 'viewMaintenanceHistory',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {
