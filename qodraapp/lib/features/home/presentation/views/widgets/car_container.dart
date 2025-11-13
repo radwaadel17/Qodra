@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
+import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/app_shadow.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/car_name.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/car_row_details.dart';
@@ -46,7 +47,9 @@ class CarContainer extends StatelessWidget {
               ),
                 CarRowDatails(txt1: S.of(context).oilStatus, txt2: 'جيدة' ) , 
               const Spacer(),
-              DetalisText(onTap: (){}, mainAxisAlignment: MainAxisAlignment.end,)
+              DetalisText(onTap: (){
+                Navigator.pushNamed(context,  RoutesName.carDetailsScreen);
+              }, mainAxisAlignment: MainAxisAlignment.end,)
             ],
           ),
         ),

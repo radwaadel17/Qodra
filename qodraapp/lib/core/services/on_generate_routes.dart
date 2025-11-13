@@ -5,6 +5,7 @@ import 'package:qodraapp/features/Auth/presentation/views/forget_password.dart';
 import 'package:qodraapp/features/Auth/presentation/views/login_screen.dart';
 import 'package:qodraapp/features/Auth/presentation/views/otp_view.dart';
 import 'package:qodraapp/features/Auth/presentation/views/reset_password_view.dart';
+import 'package:qodraapp/features/home/presentation/views/car_detailes_view.dart';
 import 'package:qodraapp/features/home/presentation/views/home_view.dart';
 import 'package:qodraapp/features/home/presentation/views/workshop_view.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/onboarding_view.dart';
@@ -60,6 +61,11 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
       case RoutesName.workshopDetailsScreen:
       return buildFadeRoute(
         page: const WorkShopView(),
+        settings: settings,
+      );
+      case RoutesName.carDetailsScreen:
+      return buildFadeRoute(
+        page: const CarDetailsView(),
         settings: settings,
       );
     default:
