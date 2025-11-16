@@ -2,8 +2,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
-import 'package:qodraapp/features/home/presentation/views/widgets/latest%20services%20container%20widgets/price_of_services.dart';
-import 'package:qodraapp/features/home/presentation/views/widgets/latest%20services%20container%20widgets/service_info.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/latest%20services%20container/price_of_services.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/latest%20services%20container/service_info.dart';
 
 class LastVisitSummaryContainer extends StatelessWidget {
   const LastVisitSummaryContainer({super.key, required this.serviceInfo, required this.price, required this.dateOfService});

@@ -3,9 +3,9 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_shadow.dart';
-import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20view%20body%20widgets/custom_text_button_workshop.dart';
-import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20view%20body%20widgets/name_opening_workshop%20row.dart';
-import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20view%20body%20widgets/workshop_info_listTile.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20view%20body/custom_text_button_workshop.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20view%20body/name_opening_workshop%20row.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20view%20body/workshop_info_listTile.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 class WorkShopInfoContainer extends StatelessWidget {

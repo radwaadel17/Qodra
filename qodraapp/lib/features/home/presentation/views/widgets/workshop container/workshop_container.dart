@@ -4,8 +4,8 @@ import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/app_shadow.dart';
-import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20container%20widgets/details_opening_of_workshop.dart';
-import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20container%20widgets/name_address_workshop.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20container/details_opening_of_workshop.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20container/name_address_workshop.dart';
 
 class WorkShopContainer extends StatelessWidget {
   const WorkShopContainer({super.key});

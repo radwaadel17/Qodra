@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:qodraapp/features/home/presentation/views/widgets/car%20details%20container%20widgets/car_container.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/car%20details%20container/car_container.dart';
 
 class PageViewOfCarDetails extends StatelessWidget {
   const PageViewOfCarDetails({super.key, required this.pageController, this.onPageChanged});
