@@ -2,11 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/widgets/custom_dots_indicator.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/custom_home_bar.dart';
-import 'package:qodraapp/features/home/presentation/views/widgets/latest_service_container.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/latest%20services%20container%20widgets/latest_service_container.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/oil_change_reminder.dart';
-import 'package:qodraapp/features/home/presentation/views/widgets/page_view_car_container.dart';
-import 'package:qodraapp/features/home/presentation/views/widgets/rank_container.dart';
-import 'package:qodraapp/features/home/presentation/views/widgets/workShop_container.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/car%20details%20container%20widgets/page_view_car_container.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/rank%20container%20widgets/rank_container.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20container%20widgets/workshop_container.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 class HomeViewBody extends StatefulWidget {

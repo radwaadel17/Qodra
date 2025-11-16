@@ -3,7 +3,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_shadow.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
-import 'package:qodraapp/features/home/presentation/views/widgets/last_visits_summary_container.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/latest%20services%20container%20widgets/last_visits_summary_container.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 class LatestServices extends StatelessWidget {
