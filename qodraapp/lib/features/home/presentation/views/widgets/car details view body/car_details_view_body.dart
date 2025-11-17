@@ -11,6 +11,7 @@ class CarDetailsViewBody extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return SingleChildScrollView(
+      physics: const BouncingScrollPhysics(),
       child: Column(
         children: [
           CustomAppBar(txt: S.of(context).CarDetailsScreenTitle),

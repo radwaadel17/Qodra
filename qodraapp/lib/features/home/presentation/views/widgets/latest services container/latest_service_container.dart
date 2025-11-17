@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
+import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/app_shadow.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/latest%20services%20container/last_visits_summary_container.dart';
@@ -29,7 +30,9 @@ class LatestServices extends StatelessWidget {
                 children: [
                   Text(S.of(context).LatestServices ,  style: AppTextStyles.text16Medium,) , 
                   const Spacer() , 
-                  Text(S.of(context).ViewAll , style: AppTextStyles.text14Medium.copyWith(color: AppColors.main),) , 
+                  GestureDetector(
+                    onTap: () => Navigator.pushNamed(context, RoutesName.servicesHistoryScreen),
+                    child: Text(S.of(context).ViewAll , style: AppTextStyles.text14Medium.copyWith(color: AppColors.main),)) , 
                  
                
                  ],
