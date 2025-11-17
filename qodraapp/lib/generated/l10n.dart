@@ -519,6 +519,46 @@ class S {
       args: [],
     );
   }
+
+  /// `Service History`
+  String get ServiceHistory {
+    return Intl.message(
+      'Service History',
+      name: 'ServiceHistory',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Visit Number {num}`
+  String visitNumber(Object num) {
+    return Intl.message(
+      'Visit Number $num',
+      name: 'visitNumber',
+      desc: '',
+      args: [num],
+    );
+  }
+
+  /// `Used Oil`
+  String get usedOil {
+    return Intl.message('Used Oil', name: 'usedOil', desc: '', args: []);
+  }
+
+  /// `Kilometers Count`
+  String get kilometersCount {
+    return Intl.message(
+      'Kilometers Count',
+      name: 'kilometersCount',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// ` EGP`
+  String get EGP {
+    return Intl.message(' EGP', name: 'EGP', desc: '', args: []);
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

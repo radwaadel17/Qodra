@@ -26,7 +26,9 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m2(num) => "Number of visits ${num}";
 
-  static String m3(name) => "Welcome ${name}";
+  static String m3(num) => "Visit Number ${num}";
+
+  static String m4(name) => "Welcome ${name}";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -34,8 +36,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "CarDetailsScreenTitle": MessageLookupByLibrary.simpleMessage(
       "Car Details",
     ),
+    "EGP": MessageLookupByLibrary.simpleMessage(" EGP"),
     "LatestServices": MessageLookupByLibrary.simpleMessage("Latest Services"),
     "Password": MessageLookupByLibrary.simpleMessage("Password"),
+    "ServiceHistory": MessageLookupByLibrary.simpleMessage("Service History"),
     "ViewAll": MessageLookupByLibrary.simpleMessage("View All"),
     "address": MessageLookupByLibrary.simpleMessage("Address"),
     "atLeast8Characters": MessageLookupByLibrary.simpleMessage(
@@ -75,6 +79,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Forgot your password?",
     ),
     "home": MessageLookupByLibrary.simpleMessage("Home"),
+    "kilometersCount": MessageLookupByLibrary.simpleMessage("Kilometers Count"),
     "lastOilChange": MessageLookupByLibrary.simpleMessage("Last Oil Change"),
     "levelBronze": MessageLookupByLibrary.simpleMessage("Bronze"),
     "levelCopper": MessageLookupByLibrary.simpleMessage("Copper"),
@@ -112,14 +117,16 @@ class MessageLookup extends MessageLookupByLibrary {
     "sendCode": MessageLookupByLibrary.simpleMessage("Send Code"),
     "settings": MessageLookupByLibrary.simpleMessage("Settings"),
     "smartAssistant": MessageLookupByLibrary.simpleMessage("Smart Assistant"),
+    "usedOil": MessageLookupByLibrary.simpleMessage("Used Oil"),
     "viewMaintenanceHistory": MessageLookupByLibrary.simpleMessage(
       "عرض سجل الصيانة",
     ),
     "visitCount": m2,
+    "visitNumber": m3,
     "waitUntilTimerEnds": MessageLookupByLibrary.simpleMessage(
       "Please wait until the timer ends",
     ),
-    "welcomeHomeAppBar": m3,
+    "welcomeHomeAppBar": m4,
     "whatsapp": MessageLookupByLibrary.simpleMessage("WhatsApp"),
     "workingHours": MessageLookupByLibrary.simpleMessage("Working Hours"),
     "workshopDetails": MessageLookupByLibrary.simpleMessage("Workshop Details"),

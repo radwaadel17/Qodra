@@ -59,6 +59,12 @@
   "oilType": "نوع الزيت",
   "lastOilChange": "آخر تغيير زيت",
   "nextChangeAfter": "التغيير القادم بعد" ,
-  "viewMaintenanceHistory": "عرض سجل الصيانة"
+  "viewMaintenanceHistory": "عرض سجل الصيانة" ,
+  "ServiceHistory"  : "سجل الخدمات" , 
+  
+  "visitNumber": "رقم الزيارة {num}",
+  "usedOil": "الزيت المستخدم",  
+  "kilometersCount": "عدد الكيلومترات" , 
+  "EGP" : " ج.م"
 
 }

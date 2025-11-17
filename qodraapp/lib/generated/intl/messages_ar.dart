@@ -27,7 +27,9 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m2(num) => " عدد الزيارات ${num}";
 
-  static String m3(name) => "مرحبا بك ${name}";
+  static String m3(num) => "رقم الزيارة ${num}";
+
+  static String m4(name) => "مرحبا بك ${name}";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -35,8 +37,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "CarDetailsScreenTitle": MessageLookupByLibrary.simpleMessage(
       "تفاصيل السيارة",
     ),
+    "EGP": MessageLookupByLibrary.simpleMessage(" ج.م"),
     "LatestServices": MessageLookupByLibrary.simpleMessage("آخر الخدمات"),
     "Password": MessageLookupByLibrary.simpleMessage("كلمة السر"),
+    "ServiceHistory": MessageLookupByLibrary.simpleMessage("سجل الخدمات"),
     "ViewAll": MessageLookupByLibrary.simpleMessage("عرض الكل"),
     "address": MessageLookupByLibrary.simpleMessage("العنوان"),
     "atLeast8Characters": MessageLookupByLibrary.simpleMessage(
@@ -74,6 +78,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "هل نسيت كلمة السر؟",
     ),
     "home": MessageLookupByLibrary.simpleMessage("الرئيسية"),
+    "kilometersCount": MessageLookupByLibrary.simpleMessage("عدد الكيلومترات"),
     "lastOilChange": MessageLookupByLibrary.simpleMessage("آخر تغيير زيت"),
     "levelBronze": MessageLookupByLibrary.simpleMessage("برونز"),
     "levelCopper": MessageLookupByLibrary.simpleMessage("نحاسي"),
@@ -107,14 +112,16 @@ class MessageLookup extends MessageLookupByLibrary {
     "sendCode": MessageLookupByLibrary.simpleMessage("إرسال الرمز"),
     "settings": MessageLookupByLibrary.simpleMessage("الإعدادات"),
     "smartAssistant": MessageLookupByLibrary.simpleMessage("المساعد الذكي"),
+    "usedOil": MessageLookupByLibrary.simpleMessage("الزيت المستخدم"),
     "viewMaintenanceHistory": MessageLookupByLibrary.simpleMessage(
       "عرض سجل الصيانة",
     ),
     "visitCount": m2,
+    "visitNumber": m3,
     "waitUntilTimerEnds": MessageLookupByLibrary.simpleMessage(
       "برجاء الانتظار حتى انتهاء العد التنازلي",
     ),
-    "welcomeHomeAppBar": m3,
+    "welcomeHomeAppBar": m4,
     "whatsapp": MessageLookupByLibrary.simpleMessage("واتساب"),
     "workingHours": MessageLookupByLibrary.simpleMessage("ساعات العمل"),
     "workshopDetails": MessageLookupByLibrary.simpleMessage("تفاصيل الورشة"),
