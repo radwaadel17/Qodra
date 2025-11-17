@@ -33,9 +33,11 @@ class ServiceHistoryItem extends StatelessWidget {
                   SizedBox(
                     height: 24.h,
                   ),
-                  Text(
-                    serviceEntity.title,
-                    style: AppTextStyles.text16Medium,
+                  Flexible(
+                    child: Text(
+                      serviceEntity.title,
+                      style: AppTextStyles.text16Medium,
+                    ),
                   ),
                   SizedBox(
                     height: 16.h,

@@ -24,28 +24,37 @@ class OilTypeAndKMColumn extends StatelessWidget {
         Column(
           children: [
             Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
                 Text(S.of(context).usedOil,
                     style: AppTextStyles.text14Regular
                         .copyWith(color: AppColors.darkGray)),
-                const Spacer(),
-                Text(serviceEntity.oilType,
-                    style: AppTextStyles.text14Regular
-                        .copyWith(color: AppColors.darkGray)),
+                
+                Flexible(
+                  
+                  child: Text(
+                    textAlign: TextAlign.end , 
+                    serviceEntity.oilType,
+                      style: AppTextStyles.text14Regular
+                          .copyWith(color: AppColors.darkGray)),
+                ),
               ],
             ),
             SizedBox(
               height: 10.h,
             ),
             Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
                 Text(S.of(context).kilometersCount,
                     style: AppTextStyles.text14Regular
                         .copyWith(color: AppColors.darkGray)),
-                const Spacer(),
-                Text(serviceEntity.kilometers,
-                    style: AppTextStyles.text14Regular
-                        .copyWith(color: AppColors.darkGray)),
+                
+                Flexible(
+                  child: Text(serviceEntity.kilometers,
+                      style: AppTextStyles.text14Regular
+                          .copyWith(color: AppColors.darkGray)),
+                ),
               ],
             ),
           ],
