@@ -43,6 +43,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "ServiceHistory": MessageLookupByLibrary.simpleMessage("سجل الخدمات"),
     "ViewAll": MessageLookupByLibrary.simpleMessage("عرض الكل"),
     "address": MessageLookupByLibrary.simpleMessage("العنوان"),
+    "alerts": MessageLookupByLibrary.simpleMessage("تنبيهات"),
+    "all": MessageLookupByLibrary.simpleMessage("الكل"),
     "atLeast8Characters": MessageLookupByLibrary.simpleMessage(
       "على الأقل 8 أحرف",
     ),
@@ -95,6 +97,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "noAccountTitle": MessageLookupByLibrary.simpleMessage("ليس لديك حساب؟"),
     "notifications": MessageLookupByLibrary.simpleMessage("الإشعارات"),
+    "offers": MessageLookupByLibrary.simpleMessage("عروض"),
     "oilReminderDate": m0,
     "oilStatus": MessageLookupByLibrary.simpleMessage("حالة الزيت"),
     "oilType": MessageLookupByLibrary.simpleMessage("نوع الزيت"),
@@ -112,6 +115,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "sendCode": MessageLookupByLibrary.simpleMessage("إرسال الرمز"),
     "settings": MessageLookupByLibrary.simpleMessage("الإعدادات"),
     "smartAssistant": MessageLookupByLibrary.simpleMessage("المساعد الذكي"),
+    "tips": MessageLookupByLibrary.simpleMessage("النصائح"),
     "usedOil": MessageLookupByLibrary.simpleMessage("الزيت المستخدم"),
     "viewMaintenanceHistory": MessageLookupByLibrary.simpleMessage(
       "عرض سجل الصيانة",

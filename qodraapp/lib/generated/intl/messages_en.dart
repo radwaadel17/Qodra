@@ -42,6 +42,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "ServiceHistory": MessageLookupByLibrary.simpleMessage("Service History"),
     "ViewAll": MessageLookupByLibrary.simpleMessage("View All"),
     "address": MessageLookupByLibrary.simpleMessage("Address"),
+    "alerts": MessageLookupByLibrary.simpleMessage("Alerts"),
+    "all": MessageLookupByLibrary.simpleMessage("All"),
     "atLeast8Characters": MessageLookupByLibrary.simpleMessage(
       "At least 8 characters",
     ),
@@ -98,6 +100,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Don’t have an account? ",
     ),
     "notifications": MessageLookupByLibrary.simpleMessage("Notifications"),
+    "offers": MessageLookupByLibrary.simpleMessage("Offers"),
     "oilReminderDate": m0,
     "oilStatus": MessageLookupByLibrary.simpleMessage("Oil Status"),
     "oilType": MessageLookupByLibrary.simpleMessage("Oil Type"),
@@ -117,6 +120,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "sendCode": MessageLookupByLibrary.simpleMessage("Send Code"),
     "settings": MessageLookupByLibrary.simpleMessage("Settings"),
     "smartAssistant": MessageLookupByLibrary.simpleMessage("Smart Assistant"),
+    "tips": MessageLookupByLibrary.simpleMessage("Tips"),
     "usedOil": MessageLookupByLibrary.simpleMessage("Used Oil"),
     "viewMaintenanceHistory": MessageLookupByLibrary.simpleMessage(
       "عرض سجل الصيانة",

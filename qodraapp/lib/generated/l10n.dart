@@ -559,6 +559,26 @@ class S {
   String get EGP {
     return Intl.message(' EGP', name: 'EGP', desc: '', args: []);
   }
+
+  /// `Tips`
+  String get tips {
+    return Intl.message('Tips', name: 'tips', desc: '', args: []);
+  }
+
+  /// `Offers`
+  String get offers {
+    return Intl.message('Offers', name: 'offers', desc: '', args: []);
+  }
+
+  /// `Alerts`
+  String get alerts {
+    return Intl.message('Alerts', name: 'alerts', desc: '', args: []);
+  }
+
+  /// `All`
+  String get all {
+    return Intl.message('All', name: 'all', desc: '', args: []);
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

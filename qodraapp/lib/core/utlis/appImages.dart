@@ -2,6 +2,10 @@
 class Assets {
   Assets._();
   
+  /// Assets for imagesAlert
+  /// assets/images/alert.svg
+  static const String imagesAlert = "assets/images/alert.svg";
+
   /// Assets for imagesArrowIcon
   /// assets/images/arrowIcon.svg
   static const String imagesArrowIcon = "assets/images/arrowIcon.svg";
@@ -82,6 +86,10 @@ class Assets {
   /// assets/images/notificationsInactive.svg
   static const String imagesNotificationsInactive = "assets/images/notificationsInactive.svg";
 
+  /// Assets for imagesOffers
+  /// assets/images/offers.svg
+  static const String imagesOffers = "assets/images/offers.svg";
+
   /// Assets for imagesOnboardingImageOne
   /// assets/images/OnboardingImageOne.svg
   static const String imagesOnboardingImageOne = "assets/images/OnboardingImageOne.svg";
@@ -129,6 +137,10 @@ class Assets {
   /// Assets for imagesTimeBlack
   /// assets/images/timeBlack.svg
   static const String imagesTimeBlack = "assets/images/timeBlack.svg";
+
+  /// Assets for imagesTips
+  /// assets/images/Tips.svg
+  static const String imagesTips = "assets/images/Tips.svg";
 
   /// Assets for imagesWarning
   /// assets/images/warning.png

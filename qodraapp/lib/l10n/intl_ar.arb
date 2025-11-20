@@ -65,6 +65,10 @@
   "visitNumber": "رقم الزيارة {num}",
   "usedOil": "الزيت المستخدم",  
   "kilometersCount": "عدد الكيلومترات" , 
-  "EGP" : " ج.م"
+  "EGP" : " ج.م" ,
+  "tips": "النصائح",
+  "offers": "عروض",
+  "alerts": "تنبيهات",
+  "all": "الكل"
 
 }

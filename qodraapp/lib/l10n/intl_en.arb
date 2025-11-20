@@ -66,6 +66,11 @@
   "visitNumber": "Visit Number {num}",
   "usedOil": "Used Oil",
   "kilometersCount": "Kilometers Count" ,
-  "EGP" : " EGP"
+  "EGP" : " EGP" ,
+  "tips": "Tips",
+  "offers": "Offers",
+  "alerts": "Alerts",
+  "all": "All"
+
 
 }

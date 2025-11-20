@@ -20,15 +20,10 @@ class _HomeViewState extends State<HomeView> {
 
   Widget build(BuildContext context) {
     return Scaffold(
-      body: AnimatedSwitcher(
-        transitionBuilder: (child, animation) {
-          return FadeTransition(
-            opacity: animation,
-            child: child,
-          );
-        },
-        duration: const Duration(milliseconds: 300),
-        child: screenPage[isSelected]),
+      body: IndexedStack(
+        index: isSelected,
+        children: screenPage,
+      ),
       bottomNavigationBar: CustomNavBar(
         changePage: (idx) {
           isSelected = idx;
