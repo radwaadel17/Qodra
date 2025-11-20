@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:qodraapp/core/widgets/custom_nav_bar.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/home_view_body.dart';
+import 'package:qodraapp/features/notifications/presentation/views/widgets/notification_view_body.dart';
 
 class HomeView extends StatefulWidget {
   const HomeView({super.key});
@@ -11,13 +12,23 @@ class HomeView extends StatefulWidget {
 
 class _HomeViewState extends State<HomeView> {
   final List<Widget> screenPage = const [
-    HomeViewBody()
+    HomeViewBody() , 
+    NotificationViewBody(),
   ]; // settings / notifications / chatbot
   int isSelected = 0;
   @override
+
   Widget build(BuildContext context) {
     return Scaffold(
-      body: screenPage[isSelected],
+      body: AnimatedSwitcher(
+        transitionBuilder: (child, animation) {
+          return FadeTransition(
+            opacity: animation,
+            child: child,
+          );
+        },
+        duration: const Duration(milliseconds: 300),
+        child: screenPage[isSelected]),
       bottomNavigationBar: CustomNavBar(
         changePage: (idx) {
           isSelected = idx;
