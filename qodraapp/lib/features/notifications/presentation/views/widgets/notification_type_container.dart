@@ -7,10 +7,13 @@ import 'package:qodraapp/core/utlis/app_text_styles.dart';
 
 class NotificationTypeContainer extends StatelessWidget {
   const NotificationTypeContainer(
-      {super.key, required this.text, required this.icon, required this.isChecked});
+      {super.key,
+      required this.text,
+      required this.icon,
+      required this.isChecked});
   final String text;
   final String? icon;
-  final bool isChecked ; 
+  final bool isChecked;
   @override
   Widget build(BuildContext context) {
     return SafeArea(
@@ -20,20 +23,20 @@ class NotificationTypeContainer extends StatelessWidget {
           height: 32.h,
           padding: EdgeInsets.symmetric(horizontal: 16.w),
           decoration: BoxDecoration(
-            color: isChecked ?  AppColors.mainLighter : AppColors.white ,
+            color: isChecked ? AppColors.mainLighter : AppColors.white,
             boxShadow: const [AppShadows.dropShadow],
             borderRadius: BorderRadius.circular(10.r),
           ),
           child: icon == null
               ? Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Text(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Text(
                       text,
                       style: AppTextStyles.text14Medium,
                     ),
-                ],
-              )
+                  ],
+                )
               : Row(
                   mainAxisSize: MainAxisSize.min,
                   children: [
