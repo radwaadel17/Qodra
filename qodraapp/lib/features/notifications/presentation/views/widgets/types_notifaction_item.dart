@@ -23,7 +23,7 @@ class _TypesNotificationRowState extends State<TypesNotificationRow> {
       clipBehavior: Clip.none,
       scrollDirection: Axis.horizontal,
       child: Padding(
-        padding: EdgeInsets.symmetric(horizontal: 16.w),
+        padding: EdgeInsets.symmetric(horizontal: 16.w , vertical: 8.h),
         child: Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: getNotifactionItems(context).asMap().entries.map((entry) {

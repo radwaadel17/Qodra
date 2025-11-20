@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:qodraapp/features/notifications/presentation/views/widgets/notification_item.dart';
 import 'package:qodraapp/features/notifications/presentation/views/widgets/types_notifaction_item.dart';
 
 class NotificationViewBody extends StatefulWidget {
@@ -12,18 +13,26 @@ class _NotificationViewBodyState extends State<NotificationViewBody> {
   int isSelected = 0;
   @override
   Widget build(BuildContext context) {
-    return SingleChildScrollView(
-      physics: const BouncingScrollPhysics(),
-      child: Column(
-        children: [
-          TypesNotificationRow(
-              isSelected: isSelected,
-              onTap: (idx) {
-                isSelected = idx;
-                setState(() {});
+    return Column(
+      children: [
+        TypesNotificationRow(
+            isSelected: isSelected,
+            onTap: (idx) {
+              isSelected = idx;
+              setState(() {});
+            }),
+          Expanded(
+            child: ListView.builder(
+              physics: const BouncingScrollPhysics(),
+              padding: EdgeInsets .zero,
+              itemCount: 10,
+              itemBuilder: (context , index){
+                return const NotificationItem(txt: 'حان وقت تغيير الزيت! حافظ على أداء محركك المثالي.');
               }),
-        ],
-      ),
+          )
+      ],
     );
   }
 }
+
+
