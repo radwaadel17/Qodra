@@ -1,4 +1,3 @@
-
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -44,7 +43,7 @@ class _CustomPopUpMenuState extends State<CustomPopUpMenu> {
         child: Column(
           children: [
             FirstItemMenu(
-              visible: (){
+              visible: () {
                 setState(() {
                   isSelected = !isSelected;
                 });
@@ -59,12 +58,13 @@ class _CustomPopUpMenuState extends State<CustomPopUpMenu> {
                 lang: txt2,
                 onTap: () {
                   String tmp = txt2;
-                  String type  = txt2 == "العربية"  ? "ar" : "en" ;
+                  String type = txt2 == "العربية" ? "ar" : "en";
                   SharedPrefs.setBool(ArabicPrefsKey, type == "ar");
                   txt2 = txt1;
                   txt1 = tmp;
-                  BlocProvider.of<LocalizationCubit>(context).changeLan(Locale(type));
-                  isSelected = false; 
+                  BlocProvider.of<LocalizationCubit>(context)
+                      .changeLan(Locale(type));
+                  isSelected = false;
                   setState(() {});
                 },
               ),
@@ -75,4 +75,3 @@ class _CustomPopUpMenuState extends State<CustomPopUpMenu> {
     );
   }
 }
-
