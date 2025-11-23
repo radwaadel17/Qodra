@@ -25,7 +25,7 @@ class _NotificationViewBodyState extends State<NotificationViewBody> {
             child: ListView.builder(
               physics: const BouncingScrollPhysics(),
               padding: EdgeInsets .zero,
-              itemCount: 10,
+              itemCount: 5,
               itemBuilder: (context , index){
                 return const NotificationItem(txt: 'حان وقت تغيير الزيت! حافظ على أداء محركك المثالي.');
               }),

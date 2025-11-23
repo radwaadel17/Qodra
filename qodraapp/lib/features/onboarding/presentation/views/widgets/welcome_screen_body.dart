@@ -3,9 +3,11 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/cubits/localization_cubit/localization_cubit.dart';
 import 'package:qodraapp/core/functions/error_bar_function.dart';
+import 'package:qodraapp/core/services/shared_perefrences.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
+import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/core/utlis/screen_size.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
 
@@ -66,6 +68,7 @@ class _WelcomeViewBodyState extends State<WelcomeViewBody> {
                   onPressed: () {
                     setState(() {
                       isArabic = true ;
+                      SharedPrefs.setBool(ArabicPrefsKey, true);
                     });
                   },
                   isOutlined: true,
@@ -80,7 +83,10 @@ class _WelcomeViewBodyState extends State<WelcomeViewBody> {
                   text: 'English',
                   onPressed: () {
                     isArabic = false;
+                    SharedPrefs.setBool(ArabicPrefsKey, false);
                     setState(() {});
+                    
+
                   },
                   isOutlined: true,
                   width: isArabic != null && isArabic == false ? 3 : 1,

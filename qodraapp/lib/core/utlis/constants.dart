@@ -1,0 +1,1 @@
+const String ArabicPrefsKey = 'lang' ; 
