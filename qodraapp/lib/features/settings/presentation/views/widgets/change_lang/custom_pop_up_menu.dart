@@ -22,6 +22,7 @@ class _CustomPopUpMenuState extends State<CustomPopUpMenu> {
   late String txt1;
   late String txt2;
   late bool isArabic;
+  late String type;
   @override
   void initState() {
     isArabic = SharedPrefs.getBool(ArabicPrefsKey);
@@ -29,7 +30,7 @@ class _CustomPopUpMenuState extends State<CustomPopUpMenu> {
     txt2 = isArabic ? "English" : "العربية";
     super.initState();
   }
-
+ 
   @override
   Widget build(BuildContext context) {
     return Container(
@@ -57,13 +58,8 @@ class _CustomPopUpMenuState extends State<CustomPopUpMenu> {
               child: SecondItemMenu(
                 lang: txt2,
                 onTap: () {
-                  String tmp = txt2;
-                  String type = txt2 == "العربية" ? "ar" : "en";
-                  SharedPrefs.setBool(ArabicPrefsKey, type == "ar");
-                  txt2 = txt1;
-                  txt1 = tmp;
-                  BlocProvider.of<LocalizationCubit>(context)
-                      .changeLan(Locale(type));
+                  changeText();
+                  changeLang();
                   isSelected = false;
                   setState(() {});
                 },
@@ -73,5 +69,16 @@ class _CustomPopUpMenuState extends State<CustomPopUpMenu> {
         ),
       ),
     );
+  }
+   void changeText() {
+   String tmp = txt2;
+   type = txt2 == "العربية" ? "ar" : "en" ;
+   txt2 = txt1;
+   txt1 = tmp;
+  }
+  void changeLang() {
+    SharedPrefs.setBool(ArabicPrefsKey, type == "ar");
+     BlocProvider.of<LocalizationCubit>(context)
+                      .changeLan(Locale(type));
   }
 }
