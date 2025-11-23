@@ -70,7 +70,16 @@
   "tips": "Tips",
   "offers": "Offers",
   "alerts": "Alerts",
-  "all": "All"
-
+  "all": "All" , 
+  
+  "NotificationSettings": "Notification Settings" , 
+  "app_notifications": "App Notifications",
+  "notification_sound": "Maintenance Reminders",
+  "maintenance_reminder_desc": "Notifications reminding you of oil change appointments",
+  "special_offers": "Special Offers & Discounts",
+  "special_offers_desc": "Notifications about special offers",
+  "news": "News",
+  "news_desc": "Receive daily news"
+   
 
 }

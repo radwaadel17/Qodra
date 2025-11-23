@@ -10,6 +10,10 @@ class Assets {
   /// assets/images/arrowIcon.svg
   static const String imagesArrowIcon = "assets/images/arrowIcon.svg";
 
+  /// Assets for imagesBell
+  /// assets/images/Bell.svg
+  static const String imagesBell = "assets/images/Bell.svg";
+
   /// Assets for imagesBronze
   /// assets/images/bronze.png
   static const String imagesBronze = "assets/images/bronze.png";

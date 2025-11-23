@@ -39,12 +39,18 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "EGP": MessageLookupByLibrary.simpleMessage(" ج.م"),
     "LatestServices": MessageLookupByLibrary.simpleMessage("آخر الخدمات"),
+    "NotificationSettings": MessageLookupByLibrary.simpleMessage(
+      "إعدادات الإشعارات",
+    ),
     "Password": MessageLookupByLibrary.simpleMessage("كلمة السر"),
     "ServiceHistory": MessageLookupByLibrary.simpleMessage("سجل الخدمات"),
     "ViewAll": MessageLookupByLibrary.simpleMessage("عرض الكل"),
     "address": MessageLookupByLibrary.simpleMessage("العنوان"),
     "alerts": MessageLookupByLibrary.simpleMessage("تنبيهات"),
     "all": MessageLookupByLibrary.simpleMessage("الكل"),
+    "app_notifications": MessageLookupByLibrary.simpleMessage(
+      "إعدادات الإشعارات",
+    ),
     "atLeast8Characters": MessageLookupByLibrary.simpleMessage(
       "على الأقل 8 أحرف",
     ),
@@ -88,7 +94,14 @@ class MessageLookup extends MessageLookupByLibrary {
     "levelNormal": MessageLookupByLibrary.simpleMessage("المستوى العادي"),
     "levelSilver": MessageLookupByLibrary.simpleMessage("فضي"),
     "loginButton": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
+    "maintenance_reminder_desc": MessageLookupByLibrary.simpleMessage(
+      "إشعارات تذكير بمواعيد تغيير الزيت",
+    ),
     "model": MessageLookupByLibrary.simpleMessage("الموديل"),
+    "news": MessageLookupByLibrary.simpleMessage("الأخبار"),
+    "news_desc": MessageLookupByLibrary.simpleMessage(
+      "استقبال الأخبار اليومية",
+    ),
     "nextChangeAfter": MessageLookupByLibrary.simpleMessage(
       "التغيير القادم بعد",
     ),
@@ -96,6 +109,9 @@ class MessageLookup extends MessageLookupByLibrary {
       " تواصل مع الورشة لتسجيلك في النظام",
     ),
     "noAccountTitle": MessageLookupByLibrary.simpleMessage("ليس لديك حساب؟"),
+    "notification_sound": MessageLookupByLibrary.simpleMessage(
+      "تذكيرات الصيانة",
+    ),
     "notifications": MessageLookupByLibrary.simpleMessage("الإشعارات"),
     "offers": MessageLookupByLibrary.simpleMessage("عروض"),
     "oilReminderDate": m0,
@@ -115,6 +131,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "sendCode": MessageLookupByLibrary.simpleMessage("إرسال الرمز"),
     "settings": MessageLookupByLibrary.simpleMessage("الإعدادات"),
     "smartAssistant": MessageLookupByLibrary.simpleMessage("المساعد الذكي"),
+    "special_offers": MessageLookupByLibrary.simpleMessage("العروض والخصومات"),
+    "special_offers_desc": MessageLookupByLibrary.simpleMessage(
+      "إشعارات بالعروض الخاصة",
+    ),
     "tips": MessageLookupByLibrary.simpleMessage("النصائح"),
     "usedOil": MessageLookupByLibrary.simpleMessage("الزيت المستخدم"),
     "viewMaintenanceHistory": MessageLookupByLibrary.simpleMessage(

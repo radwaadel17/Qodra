@@ -69,6 +69,15 @@
   "tips": "النصائح",
   "offers": "عروض",
   "alerts": "تنبيهات",
-  "all": "الكل"
+  "all": "الكل" , 
+  "NotificationSettings": "إعدادات الإشعارات" ,
+
+  "app_notifications": "إعدادات الإشعارات",
+  "notification_sound": "تذكيرات الصيانة",
+  "maintenance_reminder_desc": "إشعارات تذكير بمواعيد تغيير الزيت",
+  "special_offers": "العروض والخصومات",
+  "special_offers_desc": "إشعارات بالعروض الخاصة",
+  "news": "الأخبار",
+  "news_desc": "استقبال الأخبار اليومية"
 
 }

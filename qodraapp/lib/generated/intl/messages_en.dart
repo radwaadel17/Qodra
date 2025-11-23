@@ -38,12 +38,18 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "EGP": MessageLookupByLibrary.simpleMessage(" EGP"),
     "LatestServices": MessageLookupByLibrary.simpleMessage("Latest Services"),
+    "NotificationSettings": MessageLookupByLibrary.simpleMessage(
+      "Notification Settings",
+    ),
     "Password": MessageLookupByLibrary.simpleMessage("Password"),
     "ServiceHistory": MessageLookupByLibrary.simpleMessage("Service History"),
     "ViewAll": MessageLookupByLibrary.simpleMessage("View All"),
     "address": MessageLookupByLibrary.simpleMessage("Address"),
     "alerts": MessageLookupByLibrary.simpleMessage("Alerts"),
     "all": MessageLookupByLibrary.simpleMessage("All"),
+    "app_notifications": MessageLookupByLibrary.simpleMessage(
+      "App Notifications",
+    ),
     "atLeast8Characters": MessageLookupByLibrary.simpleMessage(
       "At least 8 characters",
     ),
@@ -89,7 +95,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "levelNormal": MessageLookupByLibrary.simpleMessage("Normal Level"),
     "levelSilver": MessageLookupByLibrary.simpleMessage("Silver"),
     "loginButton": MessageLookupByLibrary.simpleMessage("Login"),
+    "maintenance_reminder_desc": MessageLookupByLibrary.simpleMessage(
+      "Notifications reminding you of oil change appointments",
+    ),
     "model": MessageLookupByLibrary.simpleMessage("Model"),
+    "news": MessageLookupByLibrary.simpleMessage("News"),
+    "news_desc": MessageLookupByLibrary.simpleMessage("Receive daily news"),
     "nextChangeAfter": MessageLookupByLibrary.simpleMessage(
       "Next Change After",
     ),
@@ -98,6 +109,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "noAccountTitle": MessageLookupByLibrary.simpleMessage(
       "Don’t have an account? ",
+    ),
+    "notification_sound": MessageLookupByLibrary.simpleMessage(
+      "Maintenance Reminders",
     ),
     "notifications": MessageLookupByLibrary.simpleMessage("Notifications"),
     "offers": MessageLookupByLibrary.simpleMessage("Offers"),
@@ -120,6 +134,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "sendCode": MessageLookupByLibrary.simpleMessage("Send Code"),
     "settings": MessageLookupByLibrary.simpleMessage("Settings"),
     "smartAssistant": MessageLookupByLibrary.simpleMessage("Smart Assistant"),
+    "special_offers": MessageLookupByLibrary.simpleMessage(
+      "Special Offers & Discounts",
+    ),
+    "special_offers_desc": MessageLookupByLibrary.simpleMessage(
+      "Notifications about special offers",
+    ),
     "tips": MessageLookupByLibrary.simpleMessage("Tips"),
     "usedOil": MessageLookupByLibrary.simpleMessage("Used Oil"),
     "viewMaintenanceHistory": MessageLookupByLibrary.simpleMessage(

@@ -579,6 +579,81 @@ class S {
   String get all {
     return Intl.message('All', name: 'all', desc: '', args: []);
   }
+
+  /// `Notification Settings`
+  String get NotificationSettings {
+    return Intl.message(
+      'Notification Settings',
+      name: 'NotificationSettings',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `App Notifications`
+  String get app_notifications {
+    return Intl.message(
+      'App Notifications',
+      name: 'app_notifications',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Maintenance Reminders`
+  String get notification_sound {
+    return Intl.message(
+      'Maintenance Reminders',
+      name: 'notification_sound',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Notifications reminding you of oil change appointments`
+  String get maintenance_reminder_desc {
+    return Intl.message(
+      'Notifications reminding you of oil change appointments',
+      name: 'maintenance_reminder_desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Special Offers & Discounts`
+  String get special_offers {
+    return Intl.message(
+      'Special Offers & Discounts',
+      name: 'special_offers',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Notifications about special offers`
+  String get special_offers_desc {
+    return Intl.message(
+      'Notifications about special offers',
+      name: 'special_offers_desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `News`
+  String get news {
+    return Intl.message('News', name: 'news', desc: '', args: []);
+  }
+
+  /// `Receive daily news`
+  String get news_desc {
+    return Intl.message(
+      'Receive daily news',
+      name: 'news_desc',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

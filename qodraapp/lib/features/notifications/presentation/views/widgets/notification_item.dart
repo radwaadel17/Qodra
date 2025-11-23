@@ -23,7 +23,7 @@ class NotificationItem extends StatelessWidget {
                 child: Text(
                   txt, 
                    style: AppTextStyles.text16Regular,
-                   textAlign: TextAlign.start,),
+                   textAlign: TextAlign.right,),
               )),
           ],
         ),

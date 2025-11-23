@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:qodraapp/core/widgets/custom_nav_bar.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/home_view_body.dart';
 import 'package:qodraapp/features/notifications/presentation/views/widgets/notification_view_body.dart';
+import 'package:qodraapp/features/settings/presentation/views/widgets/settings_view_body.dart';
 
 class HomeView extends StatefulWidget {
   const HomeView({super.key});
@@ -14,6 +15,7 @@ class _HomeViewState extends State<HomeView> {
   final List<Widget> screenPage = const [
     HomeViewBody() , 
     NotificationViewBody(),
+    SettingsViewBody(),
   ]; // settings / notifications / chatbot
   int isSelected = 0;
   @override
