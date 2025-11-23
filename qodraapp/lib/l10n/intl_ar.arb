@@ -78,6 +78,13 @@
   "special_offers": "العروض والخصومات",
   "special_offers_desc": "إشعارات بالعروض الخاصة",
   "news": "الأخبار",
-  "news_desc": "استقبال الأخبار اليومية"
+  "news_desc": "استقبال الأخبار اليومية" ,
+
+  "language": "اللغة",
+  "change_password": "تغيير كلمة السر",
+  "workshop_transfer": "نقل الورشة",
+  "logout": "تسجيل الخروج",
+  "app_version": "الإصدار {version}",
+  "all_rights_reserved": "جميع الحقوق محفوظة © قدرة 2025"
 
 }

@@ -10,33 +10,36 @@ class NotificationSettingsContainer extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      decoration: BoxDecoration(
-        color: AppColors.white,
-        borderRadius: BorderRadius.circular(10.r),
-        boxShadow: const [AppShadows.dropShadow],
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          const NotificationSettingTitle(),
-          SizedBox(
-            height: 16.h,
-          ),
-          NotifySettingRow(
-            text1: S.of(context).notification_sound,
-            text2: S.of(context).maintenance_reminder_desc,
-          ),
-          NotifySettingRow(
-            text1: S.of(context).special_offers,
-            text2: S.of(context).special_offers_desc,
-          ),
-          NotifySettingRow(
-            text1: S.of(context).news,
-            text2: S.of(context).news_desc,
-          ),
-        ],
+    return Padding(
+      padding: EdgeInsets.symmetric(horizontal: 16.w , vertical: 8.h ) ,
+      child: Container(
+        decoration: BoxDecoration(
+          color: AppColors.white,
+          borderRadius: BorderRadius.circular(10.r),
+          boxShadow: const [AppShadows.dropShadow],
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            const NotificationSettingTitle(),
+            SizedBox(
+              height: 16.h,
+            ),
+            NotifySettingRow(
+              text1: S.of(context).notification_sound,
+              text2: S.of(context).maintenance_reminder_desc,
+            ),
+            NotifySettingRow(
+              text1: S.of(context).special_offers,
+              text2: S.of(context).special_offers_desc,
+            ),
+            NotifySettingRow(
+              text1: S.of(context).news,
+              text2: S.of(context).news_desc,
+            ),
+          ],
+        ),
       ),
     );
   }

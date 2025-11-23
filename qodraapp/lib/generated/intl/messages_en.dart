@@ -20,15 +20,17 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'en';
 
-  static String m0(date) => "Oil change due in ${date}";
+  static String m0(version) => "App Version ${version}";
 
-  static String m1(seconds) => "Press resend code after ${seconds} seconds";
+  static String m1(date) => "Oil change due in ${date}";
 
-  static String m2(num) => "Number of visits ${num}";
+  static String m2(seconds) => "Press resend code after ${seconds} seconds";
 
-  static String m3(num) => "Visit Number ${num}";
+  static String m3(num) => "Number of visits ${num}";
 
-  static String m4(name) => "Welcome ${name}";
+  static String m4(num) => "Visit Number ${num}";
+
+  static String m5(name) => "Welcome ${name}";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -47,9 +49,13 @@ class MessageLookup extends MessageLookupByLibrary {
     "address": MessageLookupByLibrary.simpleMessage("Address"),
     "alerts": MessageLookupByLibrary.simpleMessage("Alerts"),
     "all": MessageLookupByLibrary.simpleMessage("All"),
+    "all_rights_reserved": MessageLookupByLibrary.simpleMessage(
+      "All rights reserved © Power 2025",
+    ),
     "app_notifications": MessageLookupByLibrary.simpleMessage(
       "App Notifications",
     ),
+    "app_version": m0,
     "atLeast8Characters": MessageLookupByLibrary.simpleMessage(
       "At least 8 characters",
     ),
@@ -67,6 +73,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "call": MessageLookupByLibrary.simpleMessage("Call"),
     "changePassword": MessageLookupByLibrary.simpleMessage("Change Password"),
+    "change_password": MessageLookupByLibrary.simpleMessage("Change Password"),
     "closedNow": MessageLookupByLibrary.simpleMessage("Closed Now"),
     "confirm": MessageLookupByLibrary.simpleMessage(
       "Confirm verification code",
@@ -88,6 +95,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "home": MessageLookupByLibrary.simpleMessage("Home"),
     "kilometersCount": MessageLookupByLibrary.simpleMessage("Kilometers Count"),
+    "language": MessageLookupByLibrary.simpleMessage("Language"),
     "lastOilChange": MessageLookupByLibrary.simpleMessage("Last Oil Change"),
     "levelBronze": MessageLookupByLibrary.simpleMessage("Bronze"),
     "levelCopper": MessageLookupByLibrary.simpleMessage("Copper"),
@@ -95,6 +103,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "levelNormal": MessageLookupByLibrary.simpleMessage("Normal Level"),
     "levelSilver": MessageLookupByLibrary.simpleMessage("Silver"),
     "loginButton": MessageLookupByLibrary.simpleMessage("Login"),
+    "logout": MessageLookupByLibrary.simpleMessage("Logout"),
     "maintenance_reminder_desc": MessageLookupByLibrary.simpleMessage(
       "Notifications reminding you of oil change appointments",
     ),
@@ -115,7 +124,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "notifications": MessageLookupByLibrary.simpleMessage("Notifications"),
     "offers": MessageLookupByLibrary.simpleMessage("Offers"),
-    "oilReminderDate": m0,
+    "oilReminderDate": m1,
     "oilStatus": MessageLookupByLibrary.simpleMessage("Oil Status"),
     "oilType": MessageLookupByLibrary.simpleMessage("Oil Type"),
     "openNow": MessageLookupByLibrary.simpleMessage("Open Now"),
@@ -129,7 +138,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "requiredField": MessageLookupByLibrary.simpleMessage(
       "This field is required",
     ),
-    "resendCodeAfter40Seconds": m1,
+    "resendCodeAfter40Seconds": m2,
     "resetPassword": MessageLookupByLibrary.simpleMessage("Reset Password"),
     "sendCode": MessageLookupByLibrary.simpleMessage("Send Code"),
     "settings": MessageLookupByLibrary.simpleMessage("Settings"),
@@ -145,14 +154,17 @@ class MessageLookup extends MessageLookupByLibrary {
     "viewMaintenanceHistory": MessageLookupByLibrary.simpleMessage(
       "عرض سجل الصيانة",
     ),
-    "visitCount": m2,
-    "visitNumber": m3,
+    "visitCount": m3,
+    "visitNumber": m4,
     "waitUntilTimerEnds": MessageLookupByLibrary.simpleMessage(
       "Please wait until the timer ends",
     ),
-    "welcomeHomeAppBar": m4,
+    "welcomeHomeAppBar": m5,
     "whatsapp": MessageLookupByLibrary.simpleMessage("WhatsApp"),
     "workingHours": MessageLookupByLibrary.simpleMessage("Working Hours"),
     "workshopDetails": MessageLookupByLibrary.simpleMessage("Workshop Details"),
+    "workshop_transfer": MessageLookupByLibrary.simpleMessage(
+      "Workshop Transfer",
+    ),
   };
 }

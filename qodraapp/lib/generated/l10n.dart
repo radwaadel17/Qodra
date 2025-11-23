@@ -654,6 +654,56 @@ class S {
       args: [],
     );
   }
+
+  /// `Language`
+  String get language {
+    return Intl.message('Language', name: 'language', desc: '', args: []);
+  }
+
+  /// `Change Password`
+  String get change_password {
+    return Intl.message(
+      'Change Password',
+      name: 'change_password',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Workshop Transfer`
+  String get workshop_transfer {
+    return Intl.message(
+      'Workshop Transfer',
+      name: 'workshop_transfer',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Logout`
+  String get logout {
+    return Intl.message('Logout', name: 'logout', desc: '', args: []);
+  }
+
+  /// `App Version {version}`
+  String app_version(Object version) {
+    return Intl.message(
+      'App Version $version',
+      name: 'app_version',
+      desc: '',
+      args: [version],
+    );
+  }
+
+  /// `All rights reserved © Power 2025`
+  String get all_rights_reserved {
+    return Intl.message(
+      'All rights reserved © Power 2025',
+      name: 'all_rights_reserved',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

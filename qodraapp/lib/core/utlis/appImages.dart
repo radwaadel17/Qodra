@@ -134,6 +134,10 @@ class Assets {
   /// assets/images/SettingsInactive.svg
   static const String imagesSettingsInactive = "assets/images/SettingsInactive.svg";
 
+  /// Assets for imagesSetttingsArrow
+  /// assets/images/setttingsArrow.svg
+  static const String imagesSetttingsArrow = "assets/images/setttingsArrow.svg";
+
   /// Assets for imagesSilver
   /// assets/images/silver.png
   static const String imagesSilver = "assets/images/silver.png";

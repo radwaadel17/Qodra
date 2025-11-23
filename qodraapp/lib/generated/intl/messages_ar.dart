@@ -20,16 +20,18 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'ar';
 
-  static String m0(date) => "اقترب موعد تغيير الزيت خلال ${date}";
+  static String m0(version) => "الإصدار ${version}";
 
-  static String m1(seconds) =>
+  static String m1(date) => "اقترب موعد تغيير الزيت خلال ${date}";
+
+  static String m2(seconds) =>
       "قم بالضغط على إعادة إرسال الرمز بعد ${seconds} ثانية";
 
-  static String m2(num) => " عدد الزيارات ${num}";
+  static String m3(num) => " عدد الزيارات ${num}";
 
-  static String m3(num) => "رقم الزيارة ${num}";
+  static String m4(num) => "رقم الزيارة ${num}";
 
-  static String m4(name) => "مرحبا بك ${name}";
+  static String m5(name) => "مرحبا بك ${name}";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -48,9 +50,13 @@ class MessageLookup extends MessageLookupByLibrary {
     "address": MessageLookupByLibrary.simpleMessage("العنوان"),
     "alerts": MessageLookupByLibrary.simpleMessage("تنبيهات"),
     "all": MessageLookupByLibrary.simpleMessage("الكل"),
+    "all_rights_reserved": MessageLookupByLibrary.simpleMessage(
+      "جميع الحقوق محفوظة © قدرة 2025",
+    ),
     "app_notifications": MessageLookupByLibrary.simpleMessage(
       "إعدادات الإشعارات",
     ),
+    "app_version": m0,
     "atLeast8Characters": MessageLookupByLibrary.simpleMessage(
       "على الأقل 8 أحرف",
     ),
@@ -68,6 +74,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "call": MessageLookupByLibrary.simpleMessage("اتصال"),
     "changePassword": MessageLookupByLibrary.simpleMessage("تغيير كلمة السر"),
+    "change_password": MessageLookupByLibrary.simpleMessage("تغيير كلمة السر"),
     "closedNow": MessageLookupByLibrary.simpleMessage("مغلق الآن"),
     "confirm": MessageLookupByLibrary.simpleMessage("تأكيد رمز التحقق"),
     "confirmPassword": MessageLookupByLibrary.simpleMessage("تأكيد كلمة السر"),
@@ -87,6 +94,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "home": MessageLookupByLibrary.simpleMessage("الرئيسية"),
     "kilometersCount": MessageLookupByLibrary.simpleMessage("عدد الكيلومترات"),
+    "language": MessageLookupByLibrary.simpleMessage("اللغة"),
     "lastOilChange": MessageLookupByLibrary.simpleMessage("آخر تغيير زيت"),
     "levelBronze": MessageLookupByLibrary.simpleMessage("برونز"),
     "levelCopper": MessageLookupByLibrary.simpleMessage("نحاسي"),
@@ -94,6 +102,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "levelNormal": MessageLookupByLibrary.simpleMessage("المستوى العادي"),
     "levelSilver": MessageLookupByLibrary.simpleMessage("فضي"),
     "loginButton": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
+    "logout": MessageLookupByLibrary.simpleMessage("تسجيل الخروج"),
     "maintenance_reminder_desc": MessageLookupByLibrary.simpleMessage(
       "إشعارات تذكير بمواعيد تغيير الزيت",
     ),
@@ -114,7 +123,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "notifications": MessageLookupByLibrary.simpleMessage("الإشعارات"),
     "offers": MessageLookupByLibrary.simpleMessage("عروض"),
-    "oilReminderDate": m0,
+    "oilReminderDate": m1,
     "oilStatus": MessageLookupByLibrary.simpleMessage("حالة الزيت"),
     "oilType": MessageLookupByLibrary.simpleMessage("نوع الزيت"),
     "openNow": MessageLookupByLibrary.simpleMessage("مفتوح الآن"),
@@ -126,7 +135,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "plateNumber": MessageLookupByLibrary.simpleMessage("رقم اللوحة"),
     "reenterCode": MessageLookupByLibrary.simpleMessage("إعادة إرسال الرمز"),
     "requiredField": MessageLookupByLibrary.simpleMessage("هذا الحقل مطلوب"),
-    "resendCodeAfter40Seconds": m1,
+    "resendCodeAfter40Seconds": m2,
     "resetPassword": MessageLookupByLibrary.simpleMessage("استعادة كلمة السر"),
     "sendCode": MessageLookupByLibrary.simpleMessage("إرسال الرمز"),
     "settings": MessageLookupByLibrary.simpleMessage("الإعدادات"),
@@ -140,14 +149,15 @@ class MessageLookup extends MessageLookupByLibrary {
     "viewMaintenanceHistory": MessageLookupByLibrary.simpleMessage(
       "عرض سجل الصيانة",
     ),
-    "visitCount": m2,
-    "visitNumber": m3,
+    "visitCount": m3,
+    "visitNumber": m4,
     "waitUntilTimerEnds": MessageLookupByLibrary.simpleMessage(
       "برجاء الانتظار حتى انتهاء العد التنازلي",
     ),
-    "welcomeHomeAppBar": m4,
+    "welcomeHomeAppBar": m5,
     "whatsapp": MessageLookupByLibrary.simpleMessage("واتساب"),
     "workingHours": MessageLookupByLibrary.simpleMessage("ساعات العمل"),
     "workshopDetails": MessageLookupByLibrary.simpleMessage("تفاصيل الورشة"),
+    "workshop_transfer": MessageLookupByLibrary.simpleMessage("نقل الورشة"),
   };
 }

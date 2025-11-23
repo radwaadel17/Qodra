@@ -79,7 +79,14 @@
   "special_offers": "Special Offers & Discounts",
   "special_offers_desc": "Notifications about special offers",
   "news": "News",
-  "news_desc": "Receive daily news"
+  "news_desc": "Receive daily news" ,
+
+  "language": "Language",
+  "change_password": "Change Password",
+  "workshop_transfer": "Workshop Transfer",
+  "logout": "Logout",
+  "app_version": "App Version {version}",
+  "all_rights_reserved": "All rights reserved © Power 2025"
    
 
 }
