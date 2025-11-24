@@ -22,6 +22,8 @@ class SecondItemMenu extends StatelessWidget {
         Divider(
           color: AppColors.lightGray,
           thickness: 1.w,
+          endIndent: 10.w,
+          indent: 10.w,
         ),
         GestureDetector(
             onTap: onTap,

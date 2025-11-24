@@ -11,6 +11,7 @@ import 'package:qodraapp/features/home/presentation/views/serivices_history_view
 import 'package:qodraapp/features/home/presentation/views/workshop_view.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/onboarding_view.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/welcome_screen.dart';
+import 'package:qodraapp/features/settings/presentation/views/workshop_transfer_view.dart';
 import 'package:qodraapp/features/splash_screen/presentation/views/splash_view.dart';
 
 Route<dynamic> onGenerateRoute(RouteSettings settings) {
@@ -72,6 +73,11 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
       case RoutesName.servicesHistoryScreen:
       return buildFadeRoute(
         page: const ServiceHistoryView(),
+        settings: settings,
+      );
+      case RoutesName.workShopTransfer:
+      return buildFadeRoute(
+        page: const WorkShopTransferView(),
         settings: settings,
       );
     default:

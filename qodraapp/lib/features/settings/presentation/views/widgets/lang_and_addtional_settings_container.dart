@@ -4,7 +4,7 @@ import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/app_shadow.dart';
 import 'package:qodraapp/features/settings/presentation/views/widgets/addtional_settings_row.dart';
-import 'package:qodraapp/features/settings/presentation/views/widgets/lang_settings.dart';
+import 'package:qodraapp/features/settings/presentation/views/widgets/change_lang/lang_settings.dart';
 import 'package:qodraapp/generated/l10n.dart';
 class LangAndAddetionalSettingsContainer extends StatelessWidget {
   const LangAndAddetionalSettingsContainer({super.key});
@@ -29,7 +29,9 @@ class LangAndAddetionalSettingsContainer extends StatelessWidget {
             AdditonalSettingsRow(txt: S.of(context).changePassword, onTap: (){
               Navigator.pushNamed(context, RoutesName.resetPasswordScreen);
             },) ,
-            AdditonalSettingsRow(txt: S.of(context).workshop_transfer, onTap: (){},) ,
+            AdditonalSettingsRow(txt: S.of(context).workshop_transfer, onTap: (){
+              Navigator.pushNamed(context, RoutesName.workShopTransfer);
+            },) ,
            ],
          )
       ),

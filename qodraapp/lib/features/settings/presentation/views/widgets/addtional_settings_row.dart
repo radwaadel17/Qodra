@@ -10,16 +10,17 @@ class AdditonalSettingsRow extends StatelessWidget {
   final void Function() onTap ; 
   @override
   Widget build(BuildContext context) {
-    return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 16.w , vertical: 20.h) ,
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.spaceBetween,
-        children: [
-          Text(txt, style: AppTextStyles.text16Medium,),
-          GestureDetector(
-            onTap: onTap,
-            child: SvgPicture.asset(Assets.imagesSetttingsArrow)),
-        ],
+    return GestureDetector(
+      onTap: onTap,
+      child: Padding(
+        padding: EdgeInsets.symmetric(horizontal: 16.w , vertical: 20.h) ,
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            Text(txt, style: AppTextStyles.text16Medium,),
+            SvgPicture.asset(Assets.imagesSetttingsArrow),
+          ],
+        ),
       ),
     ) ; 
   }
