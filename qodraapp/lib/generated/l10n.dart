@@ -814,6 +814,36 @@ class S {
       args: [],
     );
   }
+
+  /// `Your transfer request has been accepted successfully. All your data will be moved to the new workshop within 24 hours.`
+  String get transfer_request_accepted {
+    return Intl.message(
+      'Your transfer request has been accepted successfully. All your data will be moved to the new workshop within 24 hours.',
+      name: 'transfer_request_accepted',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Your transfer request has been rejected. For more details, contact the workshop.`
+  String get transfer_request_rejected {
+    return Intl.message(
+      'Your transfer request has been rejected. For more details, contact the workshop.',
+      name: 'transfer_request_rejected',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Resend Request`
+  String get resend_request {
+    return Intl.message(
+      'Resend Request',
+      name: 'resend_request',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

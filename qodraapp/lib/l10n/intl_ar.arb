@@ -99,7 +99,10 @@
   "transfer_to": "إلى",
   "cancel_order": "إلغاء الطلب",
   "contact_support": "للتواصل مع الدعم الفني" ,
-  "transfer_from": "النقل من"
+  "transfer_from": "النقل من" , 
+  "transfer_request_accepted": "تم قبول طلب نقلك\nبنحاح. سيتم نقل جميع بياناتك للورشة الجديدة خلال 24 ساعة." ,
+  "transfer_request_rejected": "تم رفض طلب نقلك\nلمزيد من التفاصيل تواصل مع الورشة." ,
+  "resend_request": "إعادة إرسال الطلب"  
 
 
 }

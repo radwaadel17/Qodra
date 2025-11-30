@@ -101,11 +101,10 @@
   "transfer_from": "Transfer From",
   "transfer_to": "To",
   "cancel_order": "Cancel Request",
-  "contact_support": "Contact Technical Support"
-
-
-
-
+  "contact_support": "Contact Technical Support",
+  "transfer_request_accepted": "Your transfer request has been accepted successfully. All your data will be moved to the new workshop within 24 hours.",
+  "transfer_request_rejected": "Your transfer request has been rejected. For more details, contact the workshop." ,
+  "resend_request": "Resend Request"
 
 }
    

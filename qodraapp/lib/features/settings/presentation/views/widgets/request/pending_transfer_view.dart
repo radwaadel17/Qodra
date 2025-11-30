@@ -6,9 +6,9 @@ import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
 import 'package:qodraapp/core/widgets/custom_app_bar.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
-import 'package:qodraapp/features/settings/presentation/views/widgets/pending/request_text.dart';
-import 'package:qodraapp/features/settings/presentation/views/widgets/pending/source_workshop.dart';
-import 'package:qodraapp/features/settings/presentation/views/widgets/pending/support_contact.dart';
+import 'package:qodraapp/features/settings/presentation/views/widgets/request/request_text.dart';
+import 'package:qodraapp/features/settings/presentation/views/widgets/request/source_workshop.dart';
+import 'package:qodraapp/features/settings/presentation/views/widgets/request/support_contact.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 class PendingTransferViewBody extends StatelessWidget {
@@ -57,7 +57,7 @@ class PendingTransferViewBody extends StatelessWidget {
           ),
           Padding(
             padding: edgeInsets,
-            child: CustomTextButton(text: 'إلغاء الطلب', onPressed: () {}),
+            child: CustomTextButton(text: S.of(context).cancel_order, onPressed: () {}),
           ),
           const SupportContactWidget(),
           SizedBox(

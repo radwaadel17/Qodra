@@ -12,6 +12,8 @@ import 'package:qodraapp/features/home/presentation/views/workshop_view.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/onboarding_view.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/welcome_screen.dart';
 import 'package:qodraapp/features/settings/presentation/views/Pending_Review_Transfer.dart';
+import 'package:qodraapp/features/settings/presentation/views/accept_request_view.dart';
+import 'package:qodraapp/features/settings/presentation/views/reject_request_view.dart';
 import 'package:qodraapp/features/settings/presentation/views/workshop_transfer_view.dart';
 import 'package:qodraapp/features/splash_screen/presentation/views/splash_view.dart';
 
@@ -81,9 +83,19 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
         page: const WorkShopTransferView(),
         settings: settings,
       );
-      case RoutesName.workShopPendingReviewTransfer:
+      case RoutesName.pendingRequest:
       return buildFadeRoute(
         page: const PendingTransferView(),
+        settings: settings,
+      );
+      case RoutesName.acceptRequestView:
+      return buildFadeRoute(
+        page: const AcceptRequestView(),
+        settings: settings,
+      );
+      case RoutesName.rejectRequestView :
+      return buildFadeRoute(
+        page: const RejectRequestView(),
         settings: settings,
       );
     default:

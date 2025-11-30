@@ -28,6 +28,8 @@ class RoutesName {
   static const String removeScreen = '/removeScreen';
 
   static const String workShopTransfer =  '/workShopMove';
-  static const String workShopPendingReviewTransfer = '/pending' ;
+  static const String pendingRequest = '/pending' ;
+  static const String acceptRequestView = '/accept' ; 
+  static const String rejectRequestView = '/reject' ;
 
 }

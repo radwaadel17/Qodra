@@ -147,6 +147,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "reenterCode": MessageLookupByLibrary.simpleMessage("إعادة إرسال الرمز"),
     "requiredField": MessageLookupByLibrary.simpleMessage("هذا الحقل مطلوب"),
     "resendCodeAfter40Seconds": m2,
+    "resend_request": MessageLookupByLibrary.simpleMessage("إعادة إرسال الطلب"),
     "resetPassword": MessageLookupByLibrary.simpleMessage("استعادة كلمة السر"),
     "search_workshop_placeholder": MessageLookupByLibrary.simpleMessage(
       "ابحث بكود الورشة الفريد انظر إليها",
@@ -162,6 +163,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "to_workshop": MessageLookupByLibrary.simpleMessage("إلى ورشة"),
     "transfer_button": MessageLookupByLibrary.simpleMessage("إرسال الطلب"),
     "transfer_from": MessageLookupByLibrary.simpleMessage("النقل من"),
+    "transfer_request_accepted": MessageLookupByLibrary.simpleMessage(
+      "تم قبول طلب نقلك\nبنحاح. سيتم نقل جميع بياناتك للورشة الجديدة خلال 24 ساعة.",
+    ),
+    "transfer_request_rejected": MessageLookupByLibrary.simpleMessage(
+      "تم رفض طلب نقلك\nلمزيد من التفاصيل تواصل مع الورشة.",
+    ),
     "transfer_to": MessageLookupByLibrary.simpleMessage("إلى"),
     "usedOil": MessageLookupByLibrary.simpleMessage("الزيت المستخدم"),
     "viewMaintenanceHistory": MessageLookupByLibrary.simpleMessage(

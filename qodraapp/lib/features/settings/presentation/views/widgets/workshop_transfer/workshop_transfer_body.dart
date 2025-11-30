@@ -101,7 +101,7 @@ class _WorkShopTransferViewBodyState extends State<WorkShopTransferViewBody> {
                           onPressed: () {
                             if (formKey.currentState!.validate()) {
                               formKey.currentState!.save();
-                              Navigator.pushNamed(context, RoutesName.workShopPendingReviewTransfer);
+                              Navigator.pushNamed(context, RoutesName.pendingRequest);
                             } else {
                               setState(() {
                                 autovalidateMode = AutovalidateMode.always;

@@ -152,6 +152,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "This field is required",
     ),
     "resendCodeAfter40Seconds": m2,
+    "resend_request": MessageLookupByLibrary.simpleMessage("Resend Request"),
     "resetPassword": MessageLookupByLibrary.simpleMessage("Reset Password"),
     "search_workshop_placeholder": MessageLookupByLibrary.simpleMessage(
       "Search by unique workshop code, see it",
@@ -169,6 +170,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "to_workshop": MessageLookupByLibrary.simpleMessage("To workshop"),
     "transfer_button": MessageLookupByLibrary.simpleMessage("Submit Request"),
     "transfer_from": MessageLookupByLibrary.simpleMessage("Transfer From"),
+    "transfer_request_accepted": MessageLookupByLibrary.simpleMessage(
+      "Your transfer request has been accepted successfully. All your data will be moved to the new workshop within 24 hours.",
+    ),
+    "transfer_request_rejected": MessageLookupByLibrary.simpleMessage(
+      "Your transfer request has been rejected. For more details, contact the workshop.",
+    ),
     "transfer_to": MessageLookupByLibrary.simpleMessage("To"),
     "usedOil": MessageLookupByLibrary.simpleMessage("Used Oil"),
     "viewMaintenanceHistory": MessageLookupByLibrary.simpleMessage(
