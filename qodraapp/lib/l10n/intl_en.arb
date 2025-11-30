@@ -94,7 +94,16 @@
   "to_workshop": "To workshop",
   "search_workshop_placeholder": "Search by unique workshop code, see it",
   "reason_placeholder": "Enter the reason for the transfer request...",
-  "transfer_button": "Submit Request"
+  "transfer_button": "Submit Request" , 
+  
+  "order_review_message": "The request is under review\nYou will be notified once the request is processed. This may take 24 to 48 hours." ,
+
+  "transfer_from": "Transfer From",
+  "transfer_to": "To",
+  "cancel_order": "Cancel Request",
+  "contact_support": "Contact Technical Support"
+
+
 
 
 

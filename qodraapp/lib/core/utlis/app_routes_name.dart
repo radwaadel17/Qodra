@@ -26,5 +26,8 @@ class RoutesName {
   static const String offersScreen = '/offersScreen';
   static const String chatbotScreen = '/chatbotScreen';
   static const String removeScreen = '/removeScreen';
+
   static const String workShopTransfer =  '/workShopMove';
+  static const String workShopPendingReviewTransfer = '/pending' ;
+
 }

@@ -73,11 +73,15 @@ class MessageLookup extends MessageLookupByLibrary {
       "الخدمات المتوفرة",
     ),
     "call": MessageLookupByLibrary.simpleMessage("اتصال"),
+    "cancel_order": MessageLookupByLibrary.simpleMessage("إلغاء الطلب"),
     "changePassword": MessageLookupByLibrary.simpleMessage("تغيير كلمة السر"),
     "change_password": MessageLookupByLibrary.simpleMessage("تغيير كلمة السر"),
     "closedNow": MessageLookupByLibrary.simpleMessage("مغلق الآن"),
     "confirm": MessageLookupByLibrary.simpleMessage("تأكيد رمز التحقق"),
     "confirmPassword": MessageLookupByLibrary.simpleMessage("تأكيد كلمة السر"),
+    "contact_support": MessageLookupByLibrary.simpleMessage(
+      "للتواصل مع الدعم الفني",
+    ),
     "currentKilometers": MessageLookupByLibrary.simpleMessage(
       "عدد الكيلومترات الحالي",
     ),
@@ -128,6 +132,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "oilStatus": MessageLookupByLibrary.simpleMessage("حالة الزيت"),
     "oilType": MessageLookupByLibrary.simpleMessage("نوع الزيت"),
     "openNow": MessageLookupByLibrary.simpleMessage("مفتوح الآن"),
+    "order_review_message": MessageLookupByLibrary.simpleMessage(
+      "الطلب قيد المراجعة\nسيتم إشعارك عند معالجة الطلب. قد يستغرق الأمر من 24 إلى 48 ساعة.",
+    ),
     "passwordRules": MessageLookupByLibrary.simpleMessage("قواعد كلمة السر"),
     "passwordsDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "كلمتا السر غير متطابقتين",
@@ -154,6 +161,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "tips": MessageLookupByLibrary.simpleMessage("النصائح"),
     "to_workshop": MessageLookupByLibrary.simpleMessage("إلى ورشة"),
     "transfer_button": MessageLookupByLibrary.simpleMessage("إرسال الطلب"),
+    "transfer_from": MessageLookupByLibrary.simpleMessage("النقل من"),
+    "transfer_to": MessageLookupByLibrary.simpleMessage("إلى"),
     "usedOil": MessageLookupByLibrary.simpleMessage("الزيت المستخدم"),
     "viewMaintenanceHistory": MessageLookupByLibrary.simpleMessage(
       "عرض سجل الصيانة",

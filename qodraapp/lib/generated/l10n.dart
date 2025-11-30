@@ -769,6 +769,51 @@ class S {
       args: [],
     );
   }
+
+  /// `The request is under review\nYou will be notified once the request is processed. This may take 24 to 48 hours.`
+  String get order_review_message {
+    return Intl.message(
+      'The request is under review\nYou will be notified once the request is processed. This may take 24 to 48 hours.',
+      name: 'order_review_message',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Transfer From`
+  String get transfer_from {
+    return Intl.message(
+      'Transfer From',
+      name: 'transfer_from',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `To`
+  String get transfer_to {
+    return Intl.message('To', name: 'transfer_to', desc: '', args: []);
+  }
+
+  /// `Cancel Request`
+  String get cancel_order {
+    return Intl.message(
+      'Cancel Request',
+      name: 'cancel_order',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Contact Technical Support`
+  String get contact_support {
+    return Intl.message(
+      'Contact Technical Support',
+      name: 'contact_support',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

@@ -3,6 +3,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
+import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
 import 'package:qodraapp/core/widgets/custom_app_bar.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
@@ -100,10 +101,12 @@ class _WorkShopTransferViewBodyState extends State<WorkShopTransferViewBody> {
                           onPressed: () {
                             if (formKey.currentState!.validate()) {
                               formKey.currentState!.save();
+                              Navigator.pushNamed(context, RoutesName.workShopPendingReviewTransfer);
                             } else {
                               setState(() {
                                 autovalidateMode = AutovalidateMode.always;
                               });
+
                             }
                           }),
                     ),

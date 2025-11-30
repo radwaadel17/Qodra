@@ -72,6 +72,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Available Services",
     ),
     "call": MessageLookupByLibrary.simpleMessage("Call"),
+    "cancel_order": MessageLookupByLibrary.simpleMessage("Cancel Request"),
     "changePassword": MessageLookupByLibrary.simpleMessage("Change Password"),
     "change_password": MessageLookupByLibrary.simpleMessage("Change Password"),
     "closedNow": MessageLookupByLibrary.simpleMessage("Closed Now"),
@@ -79,6 +80,9 @@ class MessageLookup extends MessageLookupByLibrary {
       "Confirm verification code",
     ),
     "confirmPassword": MessageLookupByLibrary.simpleMessage("Confirm Password"),
+    "contact_support": MessageLookupByLibrary.simpleMessage(
+      "Contact Technical Support",
+    ),
     "currentKilometers": MessageLookupByLibrary.simpleMessage(
       "Current Kilometers",
     ),
@@ -131,6 +135,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "oilStatus": MessageLookupByLibrary.simpleMessage("Oil Status"),
     "oilType": MessageLookupByLibrary.simpleMessage("Oil Type"),
     "openNow": MessageLookupByLibrary.simpleMessage("Open Now"),
+    "order_review_message": MessageLookupByLibrary.simpleMessage(
+      "The request is under review\nYou will be notified once the request is processed. This may take 24 to 48 hours.",
+    ),
     "passwordRules": MessageLookupByLibrary.simpleMessage("Password Rules"),
     "passwordsDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "Passwords do not match",
@@ -161,6 +168,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "tips": MessageLookupByLibrary.simpleMessage("Tips"),
     "to_workshop": MessageLookupByLibrary.simpleMessage("To workshop"),
     "transfer_button": MessageLookupByLibrary.simpleMessage("Submit Request"),
+    "transfer_from": MessageLookupByLibrary.simpleMessage("Transfer From"),
+    "transfer_to": MessageLookupByLibrary.simpleMessage("To"),
     "usedOil": MessageLookupByLibrary.simpleMessage("Used Oil"),
     "viewMaintenanceHistory": MessageLookupByLibrary.simpleMessage(
       "عرض سجل الصيانة",

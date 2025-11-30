@@ -150,6 +150,10 @@ class Assets {
   /// assets/images/silver.png
   static const String imagesSilver = "assets/images/silver.png";
 
+  /// Assets for imagesSupportContact
+  /// assets/images/SupportContact.svg
+  static const String imagesSupportContact = "assets/images/SupportContact.svg";
+
   /// Assets for imagesTimeBlack
   /// assets/images/timeBlack.svg
   static const String imagesTimeBlack = "assets/images/timeBlack.svg";
