@@ -704,6 +704,71 @@ class S {
       args: [],
     );
   }
+
+  /// `Workshop Transfer`
+  String get workshop_transfer_title {
+    return Intl.message(
+      'Workshop Transfer',
+      name: 'workshop_transfer_title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Requesting a workshop transfer allows you to choose a different workshop to continue maintenance and services for your vehicle.`
+  String get workshop_transfer_desc {
+    return Intl.message(
+      'Requesting a workshop transfer allows you to choose a different workshop to continue maintenance and services for your vehicle.',
+      name: 'workshop_transfer_desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Transfer from workshop`
+  String get from_workshop {
+    return Intl.message(
+      'Transfer from workshop',
+      name: 'from_workshop',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `To workshop`
+  String get to_workshop {
+    return Intl.message('To workshop', name: 'to_workshop', desc: '', args: []);
+  }
+
+  /// `Search by unique workshop code, see it`
+  String get search_workshop_placeholder {
+    return Intl.message(
+      'Search by unique workshop code, see it',
+      name: 'search_workshop_placeholder',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Enter the reason for the transfer request...`
+  String get reason_placeholder {
+    return Intl.message(
+      'Enter the reason for the transfer request...',
+      name: 'reason_placeholder',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Submit Request`
+  String get transfer_button {
+    return Intl.message(
+      'Submit Request',
+      name: 'transfer_button',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

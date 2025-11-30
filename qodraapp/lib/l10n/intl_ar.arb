@@ -85,6 +85,16 @@
   "workshop_transfer": "نقل الورشة",
   "logout": "تسجيل الخروج",
   "app_version": "الإصدار {version}",
-  "all_rights_reserved": "جميع الحقوق محفوظة © قدرة 2025"
+  "all_rights_reserved": "جميع الحقوق محفوظة © قدرة 2025" ,
+
+  
+  "workshop_transfer_title": "نقل الورشة",
+  "workshop_transfer_desc": "طلب نقل الورشة يسمح لك باختيار ورشة مختلفة لمتابعة الصيانة والخدمات الخاصة بسيارتك.",
+  "from_workshop": "النقل من ورشة",
+  "to_workshop": "إلى ورشة",
+  "search_workshop_placeholder": "ابحث بكود الورشة الفريد انظر إليها",
+  "reason_placeholder": "قم بإدخال سبب طلب النقل ..",
+  "transfer_button": "إرسال الطلب"
+
 
 }

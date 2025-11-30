@@ -93,6 +93,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "forgetPassword": MessageLookupByLibrary.simpleMessage(
       "Forgot your password?",
     ),
+    "from_workshop": MessageLookupByLibrary.simpleMessage(
+      "Transfer from workshop",
+    ),
     "home": MessageLookupByLibrary.simpleMessage("Home"),
     "kilometersCount": MessageLookupByLibrary.simpleMessage("Kilometers Count"),
     "language": MessageLookupByLibrary.simpleMessage("Language"),
@@ -134,12 +137,18 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "phoneNumber": MessageLookupByLibrary.simpleMessage("Phone Number"),
     "plateNumber": MessageLookupByLibrary.simpleMessage("Plate Number"),
+    "reason_placeholder": MessageLookupByLibrary.simpleMessage(
+      "Enter the reason for the transfer request...",
+    ),
     "reenterCode": MessageLookupByLibrary.simpleMessage("Re-Send Code"),
     "requiredField": MessageLookupByLibrary.simpleMessage(
       "This field is required",
     ),
     "resendCodeAfter40Seconds": m2,
     "resetPassword": MessageLookupByLibrary.simpleMessage("Reset Password"),
+    "search_workshop_placeholder": MessageLookupByLibrary.simpleMessage(
+      "Search by unique workshop code, see it",
+    ),
     "sendCode": MessageLookupByLibrary.simpleMessage("Send Code"),
     "settings": MessageLookupByLibrary.simpleMessage("Settings"),
     "smartAssistant": MessageLookupByLibrary.simpleMessage("Smart Assistant"),
@@ -150,6 +159,8 @@ class MessageLookup extends MessageLookupByLibrary {
       "Notifications about special offers",
     ),
     "tips": MessageLookupByLibrary.simpleMessage("Tips"),
+    "to_workshop": MessageLookupByLibrary.simpleMessage("To workshop"),
+    "transfer_button": MessageLookupByLibrary.simpleMessage("Submit Request"),
     "usedOil": MessageLookupByLibrary.simpleMessage("Used Oil"),
     "viewMaintenanceHistory": MessageLookupByLibrary.simpleMessage(
       "عرض سجل الصيانة",
@@ -164,6 +175,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "workingHours": MessageLookupByLibrary.simpleMessage("Working Hours"),
     "workshopDetails": MessageLookupByLibrary.simpleMessage("Workshop Details"),
     "workshop_transfer": MessageLookupByLibrary.simpleMessage(
+      "Workshop Transfer",
+    ),
+    "workshop_transfer_desc": MessageLookupByLibrary.simpleMessage(
+      "Requesting a workshop transfer allows you to choose a different workshop to continue maintenance and services for your vehicle.",
+    ),
+    "workshop_transfer_title": MessageLookupByLibrary.simpleMessage(
       "Workshop Transfer",
     ),
   };

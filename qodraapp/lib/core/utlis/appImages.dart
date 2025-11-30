@@ -126,6 +126,10 @@ class Assets {
   /// assets/images/resetPassword.png
   static const String imagesResetPassword = "assets/images/resetPassword.png";
 
+  /// Assets for imagesSearch
+  /// assets/images/Search.svg
+  static const String imagesSearch = "assets/images/Search.svg";
+
   /// Assets for imagesServicesBlack
   /// assets/images/ServicesBlack.svg
   static const String imagesServicesBlack = "assets/images/ServicesBlack.svg";
@@ -153,6 +157,10 @@ class Assets {
   /// Assets for imagesTips
   /// assets/images/Tips.svg
   static const String imagesTips = "assets/images/Tips.svg";
+
+  /// Assets for imagesTransfer
+  /// assets/images/Transfer.svg
+  static const String imagesTransfer = "assets/images/Transfer.svg";
 
   /// Assets for imagesWarning
   /// assets/images/warning.png

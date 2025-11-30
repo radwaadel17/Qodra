@@ -92,6 +92,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "forgetPassword": MessageLookupByLibrary.simpleMessage(
       "هل نسيت كلمة السر؟",
     ),
+    "from_workshop": MessageLookupByLibrary.simpleMessage("النقل من ورشة"),
     "home": MessageLookupByLibrary.simpleMessage("الرئيسية"),
     "kilometersCount": MessageLookupByLibrary.simpleMessage("عدد الكيلومترات"),
     "language": MessageLookupByLibrary.simpleMessage("اللغة"),
@@ -133,10 +134,16 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "phoneNumber": MessageLookupByLibrary.simpleMessage("رقم الهاتف"),
     "plateNumber": MessageLookupByLibrary.simpleMessage("رقم اللوحة"),
+    "reason_placeholder": MessageLookupByLibrary.simpleMessage(
+      "قم بإدخال سبب طلب النقل ..",
+    ),
     "reenterCode": MessageLookupByLibrary.simpleMessage("إعادة إرسال الرمز"),
     "requiredField": MessageLookupByLibrary.simpleMessage("هذا الحقل مطلوب"),
     "resendCodeAfter40Seconds": m2,
     "resetPassword": MessageLookupByLibrary.simpleMessage("استعادة كلمة السر"),
+    "search_workshop_placeholder": MessageLookupByLibrary.simpleMessage(
+      "ابحث بكود الورشة الفريد انظر إليها",
+    ),
     "sendCode": MessageLookupByLibrary.simpleMessage("إرسال الرمز"),
     "settings": MessageLookupByLibrary.simpleMessage("الإعدادات"),
     "smartAssistant": MessageLookupByLibrary.simpleMessage("المساعد الذكي"),
@@ -145,6 +152,8 @@ class MessageLookup extends MessageLookupByLibrary {
       "إشعارات بالعروض الخاصة",
     ),
     "tips": MessageLookupByLibrary.simpleMessage("النصائح"),
+    "to_workshop": MessageLookupByLibrary.simpleMessage("إلى ورشة"),
+    "transfer_button": MessageLookupByLibrary.simpleMessage("إرسال الطلب"),
     "usedOil": MessageLookupByLibrary.simpleMessage("الزيت المستخدم"),
     "viewMaintenanceHistory": MessageLookupByLibrary.simpleMessage(
       "عرض سجل الصيانة",
@@ -159,5 +168,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "workingHours": MessageLookupByLibrary.simpleMessage("ساعات العمل"),
     "workshopDetails": MessageLookupByLibrary.simpleMessage("تفاصيل الورشة"),
     "workshop_transfer": MessageLookupByLibrary.simpleMessage("نقل الورشة"),
+    "workshop_transfer_desc": MessageLookupByLibrary.simpleMessage(
+      "طلب نقل الورشة يسمح لك باختيار ورشة مختلفة لمتابعة الصيانة والخدمات الخاصة بسيارتك.",
+    ),
+    "workshop_transfer_title": MessageLookupByLibrary.simpleMessage(
+      "نقل الورشة",
+    ),
   };
 }

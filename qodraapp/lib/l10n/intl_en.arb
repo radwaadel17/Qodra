@@ -86,7 +86,17 @@
   "workshop_transfer": "Workshop Transfer",
   "logout": "Logout",
   "app_version": "App Version {version}",
-  "all_rights_reserved": "All rights reserved © Power 2025"
-   
+  "all_rights_reserved": "All rights reserved © Power 2025" , 
+
+  "workshop_transfer_title": "Workshop Transfer",
+  "workshop_transfer_desc": "Requesting a workshop transfer allows you to choose a different workshop to continue maintenance and services for your vehicle.",
+  "from_workshop": "Transfer from workshop",
+  "to_workshop": "To workshop",
+  "search_workshop_placeholder": "Search by unique workshop code, see it",
+  "reason_placeholder": "Enter the reason for the transfer request...",
+  "transfer_button": "Submit Request"
+
+
 
 }
+   

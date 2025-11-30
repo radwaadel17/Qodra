@@ -86,7 +86,7 @@ class _CustomTextFieldState extends State<CustomTextField> {
           disabledBorder: styleTextField(),
           errorBorder: styleTextFieldError(), 
           focusedErrorBorder: styleTextFieldError(),
-                 //
+          errorStyle: AppTextStyles.text12Regular
         ),
       ),
     );
