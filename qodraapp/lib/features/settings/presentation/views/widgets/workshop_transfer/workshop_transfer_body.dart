@@ -27,6 +27,7 @@ class _WorkShopTransferViewBodyState extends State<WorkShopTransferViewBody> {
     return SingleChildScrollView(
       child: Form(
         key: formKey,
+        autovalidateMode: autovalidateMode,
         child: Column(
           children: [
             CustomAppBar(txt: S.of(context).workshop_transfer_title),
@@ -107,7 +108,7 @@ class _WorkShopTransferViewBodyState extends State<WorkShopTransferViewBody> {
                           }),
                     ),
                     SizedBox(
-                      height: 10.h,
+                      height: 20.h,
                     ),
                   ],
                 ),
