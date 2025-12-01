@@ -1,6 +1,8 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
+import 'package:qodraapp/core/functions/show_success_dialog.dart';
+import 'package:qodraapp/core/functions/show_warning_dialog.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
@@ -9,6 +11,7 @@ import 'package:qodraapp/features/settings/presentation/views/widgets/workshop_t
 import 'package:qodraapp/features/settings/presentation/views/widgets/workshop_transfer/section_title.dart';
 import 'package:qodraapp/features/settings/presentation/views/widgets/workshop_transfer/workshop_name_trans.dart';
 import 'package:qodraapp/generated/l10n.dart';
+
 class TransferContainer extends StatefulWidget {
   const TransferContainer({super.key});
 
@@ -37,7 +40,9 @@ class _TransferContainerState extends State<TransferContainer> {
               SizedBox(
                 height: 20.h,
               ),
-             SectionTitle(title:  S.of(context).from_workshop,),
+              SectionTitle(
+                title: S.of(context).from_workshop,
+              ),
               SizedBox(
                 height: 10.h,
               ),
@@ -51,7 +56,9 @@ class _TransferContainerState extends State<TransferContainer> {
               SizedBox(
                 height: 25.h,
               ),
-              SectionTitle(title: S.of(context).to_workshop,),
+              SectionTitle(
+                title: S.of(context).to_workshop,
+              ),
               SizedBox(
                 height: 10.h,
               ),
@@ -77,7 +84,7 @@ class _TransferContainerState extends State<TransferContainer> {
                     onPressed: () {
                       if (formKey.currentState!.validate()) {
                         formKey.currentState!.save();
-                        Navigator.pushNamed(context, RoutesName.pendingRequest);
+                        transfer(context);
                       } else {
                         setState(() {
                           autovalidateMode = AutovalidateMode.always;
@@ -92,6 +99,27 @@ class _TransferContainerState extends State<TransferContainer> {
           ),
         ),
       ),
+    );
+  }
+
+  //-------------------------------------------------
+  void transfer(BuildContext context) {
+    showWarningDialog(
+      context,
+      accept: () {
+        Navigator.pop(context);
+        showSuccessDialog(
+          context,
+          accept: () {
+            Navigator.pushReplacementNamed(context, RoutesName.pendingRequest);
+          },
+          txt: S.of(context).transfer_request_sent,
+        );
+      },
+      reject: () {
+        Navigator.pop(context);
+      },
+      txt: S.of(context).transfer_warning,
     );
   }
 }

@@ -73,6 +73,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "call": MessageLookupByLibrary.simpleMessage("Call"),
     "cancel_order": MessageLookupByLibrary.simpleMessage("Cancel Request"),
+    "cancel_transfer_warning": MessageLookupByLibrary.simpleMessage(
+      "Are you sure you want to cancel the transfer request?",
+    ),
     "changePassword": MessageLookupByLibrary.simpleMessage("Change Password"),
     "change_password": MessageLookupByLibrary.simpleMessage("Change Password"),
     "closedNow": MessageLookupByLibrary.simpleMessage("Closed Now"),
@@ -111,6 +114,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "levelSilver": MessageLookupByLibrary.simpleMessage("Silver"),
     "loginButton": MessageLookupByLibrary.simpleMessage("Login"),
     "logout": MessageLookupByLibrary.simpleMessage("Logout"),
+    "logout_confirm": MessageLookupByLibrary.simpleMessage(
+      "Are you sure you want to log out?",
+    ),
     "maintenance_reminder_desc": MessageLookupByLibrary.simpleMessage(
       "Notifications reminding you of oil change appointments",
     ),
@@ -120,6 +126,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "nextChangeAfter": MessageLookupByLibrary.simpleMessage(
       "Next Change After",
     ),
+    "no": MessageLookupByLibrary.simpleMessage("No"),
     "noAccountAction": MessageLookupByLibrary.simpleMessage(
       "Contact the workshop to register you in the system",
     ),
@@ -134,11 +141,15 @@ class MessageLookup extends MessageLookupByLibrary {
     "oilReminderDate": m1,
     "oilStatus": MessageLookupByLibrary.simpleMessage("Oil Status"),
     "oilType": MessageLookupByLibrary.simpleMessage("Oil Type"),
+    "ok": MessageLookupByLibrary.simpleMessage("Done"),
     "openNow": MessageLookupByLibrary.simpleMessage("Open Now"),
     "order_review_message": MessageLookupByLibrary.simpleMessage(
       "The request is under review\nYou will be notified once the request is processed. This may take 24 to 48 hours.",
     ),
     "passwordRules": MessageLookupByLibrary.simpleMessage("Password Rules"),
+    "password_changed": MessageLookupByLibrary.simpleMessage(
+      "Password changed successfully",
+    ),
     "passwordsDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "Passwords do not match",
     ),
@@ -166,9 +177,13 @@ class MessageLookup extends MessageLookupByLibrary {
     "special_offers_desc": MessageLookupByLibrary.simpleMessage(
       "Notifications about special offers",
     ),
+    "success_done": MessageLookupByLibrary.simpleMessage("Success ✅"),
     "tips": MessageLookupByLibrary.simpleMessage("Tips"),
     "to_workshop": MessageLookupByLibrary.simpleMessage("To workshop"),
     "transfer_button": MessageLookupByLibrary.simpleMessage("Submit Request"),
+    "transfer_cancelled_success": MessageLookupByLibrary.simpleMessage(
+      "The transfer request has been successfully cancelled",
+    ),
     "transfer_from": MessageLookupByLibrary.simpleMessage("Transfer From"),
     "transfer_request_accepted": MessageLookupByLibrary.simpleMessage(
       "Your transfer request has been accepted successfully. All your data will be moved to the new workshop within 24 hours.",
@@ -176,7 +191,13 @@ class MessageLookup extends MessageLookupByLibrary {
     "transfer_request_rejected": MessageLookupByLibrary.simpleMessage(
       "Your transfer request has been rejected. For more details, contact the workshop.",
     ),
+    "transfer_request_sent": MessageLookupByLibrary.simpleMessage(
+      "Your request has been sent successfully and you will be notified when processed",
+    ),
     "transfer_to": MessageLookupByLibrary.simpleMessage("To"),
+    "transfer_warning": MessageLookupByLibrary.simpleMessage(
+      "Are you sure you want to transfer to another workshop?",
+    ),
     "usedOil": MessageLookupByLibrary.simpleMessage("Used Oil"),
     "viewMaintenanceHistory": MessageLookupByLibrary.simpleMessage(
       "عرض سجل الصيانة",
@@ -186,6 +207,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "waitUntilTimerEnds": MessageLookupByLibrary.simpleMessage(
       "Please wait until the timer ends",
     ),
+    "warning": MessageLookupByLibrary.simpleMessage("Warning ⚠️"),
     "welcomeHomeAppBar": m5,
     "whatsapp": MessageLookupByLibrary.simpleMessage("WhatsApp"),
     "workingHours": MessageLookupByLibrary.simpleMessage("Working Hours"),
@@ -199,5 +221,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "workshop_transfer_title": MessageLookupByLibrary.simpleMessage(
       "Workshop Transfer",
     ),
+    "yes": MessageLookupByLibrary.simpleMessage("Yes"),
   };
 }

@@ -3,6 +3,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_shadow.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
+import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/features/Auth/presentation/views/widgets/row_of_check_box_password_rules.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
@@ -17,7 +18,7 @@ class RulesOfPasswordContainer extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 16.w),
+      padding: edgeInsets , 
       child: Container(
         decoration: BoxDecoration(
           color: AppColors.white,

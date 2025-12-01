@@ -8,30 +8,43 @@ import 'package:qodraapp/generated/l10n.dart';
 
 class DetailsAndOpeninigOfWorkshop extends StatelessWidget {
   const DetailsAndOpeninigOfWorkshop({
-    super.key, required this.isOpen, this.onTap,
+    super.key,
+    required this.isOpen,
+    this.onTap,
   });
-final bool isOpen ; 
-final void Function()? onTap ; 
+  final bool isOpen;
+  final void Function()? onTap;
 
   @override
   Widget build(BuildContext context) {
     return Expanded(
-     flex: 1,
+      flex: 1,
       child: Column(
-         mainAxisSize: MainAxisSize.min,
-         crossAxisAlignment: CrossAxisAlignment.start,
-         children: [
-           Row(
-             children: [SvgPicture.asset( isOpen ? Assets.imagesOnline : Assets.imagesClosed) , 
-             SizedBox(width: 5.w,),
-             Text(isOpen ? S.of(context).openNow: S.of(context).closedNow, style: AppTextStyles.text12Regular,)
-             ],
-           ),
-         SizedBox(height: 16.h,),
-         DetalisText(mainAxisAlignment: MainAxisAlignment.start, onTap: onTap ,),
-           
-         ],
-        ),
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              SvgPicture.asset(
+                  isOpen ? Assets.imagesOnline : Assets.imagesClosed),
+              SizedBox(
+                width: 5.w,
+              ),
+              Text(
+                isOpen ? S.of(context).openNow : S.of(context).closedNow,
+                style: AppTextStyles.text12Regular,
+              )
+            ],
+          ),
+          SizedBox(
+            height: 16.h,
+          ),
+          DetalisText(
+            mainAxisAlignment: MainAxisAlignment.start,
+            onTap: onTap,
+          ),
+        ],
+      ),
     );
   }
 }

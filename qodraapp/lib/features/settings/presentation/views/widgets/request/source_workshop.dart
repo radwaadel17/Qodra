@@ -22,7 +22,7 @@ class SourceDestWorkshopWidget extends StatelessWidget {
           color: AppColors.white,
         ),
         child: Padding(
-          padding: const EdgeInsets.all(8.0),
+          padding: EdgeInsets.all(8.0.r),
           child: Row(
             children: [
               SizedBox(

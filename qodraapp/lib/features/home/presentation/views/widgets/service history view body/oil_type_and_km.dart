@@ -29,12 +29,10 @@ class OilTypeAndKMColumn extends StatelessWidget {
                 Text(S.of(context).usedOil,
                     style: AppTextStyles.text14Regular
                         .copyWith(color: AppColors.darkGray)),
-                
                 Flexible(
-                  
                   child: Text(
-                    textAlign: TextAlign.end , 
-                    serviceEntity.oilType,
+                      textAlign: TextAlign.end,
+                      serviceEntity.oilType,
                       style: AppTextStyles.text14Regular
                           .copyWith(color: AppColors.darkGray)),
                 ),
@@ -49,7 +47,6 @@ class OilTypeAndKMColumn extends StatelessWidget {
                 Text(S.of(context).kilometersCount,
                     style: AppTextStyles.text14Regular
                         .copyWith(color: AppColors.darkGray)),
-                
                 Flexible(
                   child: Text(serviceEntity.kilometers,
                       style: AppTextStyles.text14Regular

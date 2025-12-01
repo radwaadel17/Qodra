@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
-import 'package:qodraapp/features/Auth/presentation/views/widgets/style_text_field.dart';
+import 'package:qodraapp/core/functions/style_text_field.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 class CustomTextFieldTransfer extends StatefulWidget {

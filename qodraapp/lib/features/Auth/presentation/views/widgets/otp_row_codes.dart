@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/features/Auth/presentation/views/widgets/square_container_code.dart';
 
 class OtpRowCodes extends StatelessWidget {
@@ -13,7 +13,7 @@ class OtpRowCodes extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 16.w),
+      padding: edgeInsets,
       child: Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: List.generate(

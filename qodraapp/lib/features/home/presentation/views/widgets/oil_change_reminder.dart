@@ -4,6 +4,7 @@ import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_shadow.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
+import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 class OilChangeReminderContainer extends StatelessWidget {
@@ -12,7 +13,7 @@ class OilChangeReminderContainer extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 16.w),
+      padding: edgeInsets,
 
       child: Container(
         decoration: BoxDecoration(

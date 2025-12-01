@@ -1,8 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
+import 'package:qodraapp/core/functions/show_success_dialog.dart';
+import 'package:qodraapp/core/functions/show_warning_dialog.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
+import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
 import 'package:qodraapp/core/widgets/custom_app_bar.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
@@ -13,7 +16,7 @@ import 'package:qodraapp/generated/l10n.dart';
 
 class PendingTransferViewBody extends StatelessWidget {
   const PendingTransferViewBody({super.key});
-
+  
   @override
   Widget build(BuildContext context) {
     final EdgeInsets edgeInsets =
@@ -57,7 +60,9 @@ class PendingTransferViewBody extends StatelessWidget {
           ),
           Padding(
             padding: edgeInsets,
-            child: CustomTextButton(text: S.of(context).cancel_order, onPressed: () {}),
+            child: CustomTextButton(text: S.of(context).cancel_order, onPressed: () {
+            cancelOrder(context);
+            }),
           ),
           const SupportContactWidget(),
           SizedBox(
@@ -66,6 +71,19 @@ class PendingTransferViewBody extends StatelessWidget {
         ],
       ),
     );
+  }
+  //-----------------------------------------------------------
+  void cancelOrder(BuildContext context){
+     showWarningDialog(context, accept: (){
+              Navigator.pop(context);
+              showSuccessDialog(context, accept: (){
+               Navigator.pop(context) ;
+               Navigator.pop(context);
+               Navigator.pushReplacementNamed(context, RoutesName.workShopTransfer); 
+              }, txt: S.of(context).transfer_cancelled_success);
+              }, reject: (){
+                Navigator.pop(context);
+              }, txt: S.of(context).cancel_transfer_warning);
   }
 }
 

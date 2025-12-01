@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:qodraapp/core/widgets/custom_nav_bar.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/home_view_body.dart';
 import 'package:qodraapp/features/notifications/presentation/views/widgets/notification_view_body.dart';
@@ -21,26 +22,33 @@ class _HomeViewState extends State<HomeView> {
   @override
 
   Widget build(BuildContext context) {
-    return Scaffold(
-      body: AnimatedSwitcher(
-        duration: const Duration(milliseconds: 300),
-        transitionBuilder: (child, animation) {
-          return FadeTransition(
-            opacity: animation,
-            child: child,
-          );
-        },
-        child: IndexedStack(
-          key: ValueKey(isSelected),
-          index: isSelected,
-          children: screenPage,
+    // ignore: deprecated_member_use
+    return WillPopScope(
+      onWillPop: () async {
+        SystemNavigator.pop();
+        return false;
+      },
+      child: Scaffold(
+        body: AnimatedSwitcher(
+          duration: const Duration(milliseconds: 300),
+          transitionBuilder: (child, animation) {
+            return FadeTransition(
+              opacity: animation,
+              child: child,
+            );
+          },
+          child: IndexedStack(
+            key: ValueKey(isSelected),
+            index: isSelected,
+            children: screenPage,
+          ),
         ),
-      ),
-      bottomNavigationBar: CustomNavBar(
-        changePage: (idx) {
-          isSelected = idx;
-          setState(() {});
-        },
+        bottomNavigationBar: CustomNavBar(
+          changePage: (idx) {
+            isSelected = idx;
+            setState(() {});
+          },
+        ),
       ),
     );
   }

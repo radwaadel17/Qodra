@@ -3,7 +3,8 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
-import 'package:qodraapp/features/Auth/presentation/views/widgets/style_text_field.dart';
+import 'package:qodraapp/core/utlis/constants.dart';
+import 'package:qodraapp/core/functions/style_text_field.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 class CustomTextField extends StatefulWidget {
@@ -29,7 +30,7 @@ class _CustomTextFieldState extends State<CustomTextField> {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 16.w),
+      padding: edgeInsets,
       child: TextFormField(
         controller: widget.textEditingController,
         keyboardType: widget.textInputType,

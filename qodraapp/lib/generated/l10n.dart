@@ -844,6 +844,91 @@ class S {
       args: [],
     );
   }
+
+  /// `Warning ⚠️`
+  String get warning {
+    return Intl.message('Warning ⚠️', name: 'warning', desc: '', args: []);
+  }
+
+  /// `Are you sure you want to log out?`
+  String get logout_confirm {
+    return Intl.message(
+      'Are you sure you want to log out?',
+      name: 'logout_confirm',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Yes`
+  String get yes {
+    return Intl.message('Yes', name: 'yes', desc: '', args: []);
+  }
+
+  /// `No`
+  String get no {
+    return Intl.message('No', name: 'no', desc: '', args: []);
+  }
+
+  /// `Success ✅`
+  String get success_done {
+    return Intl.message('Success ✅', name: 'success_done', desc: '', args: []);
+  }
+
+  /// `Password changed successfully`
+  String get password_changed {
+    return Intl.message(
+      'Password changed successfully',
+      name: 'password_changed',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Done`
+  String get ok {
+    return Intl.message('Done', name: 'ok', desc: '', args: []);
+  }
+
+  /// `Are you sure you want to transfer to another workshop?`
+  String get transfer_warning {
+    return Intl.message(
+      'Are you sure you want to transfer to another workshop?',
+      name: 'transfer_warning',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Your request has been sent successfully and you will be notified when processed`
+  String get transfer_request_sent {
+    return Intl.message(
+      'Your request has been sent successfully and you will be notified when processed',
+      name: 'transfer_request_sent',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Are you sure you want to cancel the transfer request?`
+  String get cancel_transfer_warning {
+    return Intl.message(
+      'Are you sure you want to cancel the transfer request?',
+      name: 'cancel_transfer_warning',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `The transfer request has been successfully cancelled`
+  String get transfer_cancelled_success {
+    return Intl.message(
+      'The transfer request has been successfully cancelled',
+      name: 'transfer_cancelled_success',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

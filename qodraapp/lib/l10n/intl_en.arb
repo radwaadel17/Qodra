@@ -104,7 +104,21 @@
   "contact_support": "Contact Technical Support",
   "transfer_request_accepted": "Your transfer request has been accepted successfully. All your data will be moved to the new workshop within 24 hours.",
   "transfer_request_rejected": "Your transfer request has been rejected. For more details, contact the workshop." ,
-  "resend_request": "Resend Request"
+  "resend_request": "Resend Request" , 
+
+  "warning": "Warning ⚠️",
+  "logout_confirm": "Are you sure you want to log out?",
+  "yes": "Yes",
+  "no": "No",
+  "success_done": "Success ✅",
+  "password_changed": "Password changed successfully",
+  "ok": "Done",
+  "transfer_warning": "Are you sure you want to transfer to another workshop?",
+  "transfer_request_sent": "Your request has been sent successfully and you will be notified when processed" ,
+  "cancel_transfer_warning": "Are you sure you want to cancel the transfer request?",
+  "transfer_cancelled_success": "The transfer request has been successfully cancelled"
+
+
 
 }
    

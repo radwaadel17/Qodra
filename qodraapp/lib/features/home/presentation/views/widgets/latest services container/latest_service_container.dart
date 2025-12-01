@@ -4,6 +4,7 @@ import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/app_shadow.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
+import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/latest%20services%20container/last_visits_summary_container.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
@@ -13,7 +14,7 @@ class LatestServices extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 16.w),
+      padding: edgeInsets,
       child: Container(
         decoration: BoxDecoration(
           color: AppColors.white,
@@ -33,8 +34,6 @@ class LatestServices extends StatelessWidget {
                   GestureDetector(
                     onTap: () => Navigator.pushNamed(context, RoutesName.servicesHistoryScreen),
                     child: Text(S.of(context).ViewAll , style: AppTextStyles.text14Medium.copyWith(color: AppColors.main),)) , 
-                 
-               
                  ],
               ),
             ),

@@ -102,7 +102,23 @@
   "transfer_from": "النقل من" , 
   "transfer_request_accepted": "تم قبول طلب نقلك\nبنحاح. سيتم نقل جميع بياناتك للورشة الجديدة خلال 24 ساعة." ,
   "transfer_request_rejected": "تم رفض طلب نقلك\nلمزيد من التفاصيل تواصل مع الورشة." ,
-  "resend_request": "إعادة إرسال الطلب"  
+  "resend_request": "إعادة إرسال الطلب"  ,
+  
+  "warning": "تحذير ⚠️",
+  "logout_confirm": "هل انت متأكد من تسجيل الخروج؟",
+  "yes": "نعم",
+  "no": "لا",
+  "success_done": "تم بنجاح ✅",
+  "password_changed": "تم تغيير كلمة السر بنجاح",
+  "ok": "تم",
+  "transfer_warning": "هل انت متأكد من النقل إلى ورشة اخرى؟",
+  "transfer_request_sent": "تم إرسال طلبك بنجاح وسيتم إشعارك عند معالجة الطلب",
+  "cancel_transfer_warning": "هل أنت متأكد من إلغاء طلب النقل؟",
+  "transfer_cancelled_success": "تم إلغاء طلب النقل بنجاح"
+
+
+
+   
 
 
 }

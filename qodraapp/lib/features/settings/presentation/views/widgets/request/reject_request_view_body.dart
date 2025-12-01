@@ -1,5 +1,3 @@
-
-
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
@@ -26,7 +24,10 @@ class RejectRequestViewBody extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           CustomAppBar(txt: S.of(context).workshop_transfer),
-           RequestText(color: AppColors.white, txt:S.of(context).transfer_request_rejected, border: Border.all(color: AppColors.red),
+          RequestText(
+            color: AppColors.white,
+            txt: S.of(context).transfer_request_rejected,
+            border: Border.all(color: AppColors.red),
           ),
           Padding(
             padding: edgeInsets,
@@ -59,7 +60,8 @@ class RejectRequestViewBody extends StatelessWidget {
           ),
           Padding(
             padding: edgeInsets,
-            child: CustomTextButton(text: S.of(context).resend_request, onPressed: () {}),
+            child: CustomTextButton(
+                text: S.of(context).resend_request, onPressed: () {}),
           ),
           const SupportContactWidget(),
           SizedBox(
@@ -70,6 +72,3 @@ class RejectRequestViewBody extends StatelessWidget {
     );
   }
 }
-
-
-

@@ -3,6 +3,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
+import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/core/widgets/custom_app_bar.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
 import 'package:qodraapp/core/widgets/custom_text_field.dart';
@@ -71,7 +72,7 @@ class _LoginViewBodyState extends State<LoginViewBody> {
               Align(
                   alignment: AlignmentDirectional.topEnd,
                   child: Padding(
-                    padding: EdgeInsets.symmetric(horizontal: 16.w),
+                    padding: edgeInsets,
                     child: GestureDetector(
                       onTap: () {
                         Navigator.pushNamed(
@@ -92,7 +93,7 @@ class _LoginViewBodyState extends State<LoginViewBody> {
                     
                     if (globalKey.currentState!.validate()) {
                       globalKey.currentState!.save();
-                      Navigator.pushNamed(context, RoutesName.homeScreen);
+                      Navigator.pushReplacementNamed(context, RoutesName.homeScreen);
                     } else {
                       setState(() {
                         autovalidateMode = AutovalidateMode.always;

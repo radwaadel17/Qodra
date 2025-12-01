@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/widgets/welcome_screen_body.dart';
 
 class WelcomeView extends StatelessWidget {
@@ -6,8 +7,14 @@ class WelcomeView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Scaffold(
-      body: WelcomeViewBody(),
+    return WillPopScope(
+       onWillPop: () async {
+        SystemNavigator.pop();
+        return false;
+      },
+      child: const Scaffold(
+        body: WelcomeViewBody(),
+      ),
     );
   }
 }

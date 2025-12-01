@@ -20,13 +20,15 @@ class PriceContainer extends StatelessWidget {
       width: double.infinity,
       height: 32.h,
       decoration: BoxDecoration(
-        boxShadow: const [AppShadows.dropShadow] , 
-        borderRadius: BorderRadius.circular(10.r) , 
-        color: AppColors.white , 
-    
-    
+        boxShadow: const [AppShadows.dropShadow],
+        borderRadius: BorderRadius.circular(10.r),
+        color: AppColors.white,
       ),
-      child: Center(child: Text('${serviceEntity.price}${S.of(context).EGP}' , style: AppTextStyles.text16Medium,)),
+      child: Center(
+          child: Text(
+        '${serviceEntity.price}${S.of(context).EGP}',
+        style: AppTextStyles.text16Medium,
+      )),
     );
   }
 }

@@ -74,6 +74,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "call": MessageLookupByLibrary.simpleMessage("اتصال"),
     "cancel_order": MessageLookupByLibrary.simpleMessage("إلغاء الطلب"),
+    "cancel_transfer_warning": MessageLookupByLibrary.simpleMessage(
+      "هل أنت متأكد من إلغاء طلب النقل؟",
+    ),
     "changePassword": MessageLookupByLibrary.simpleMessage("تغيير كلمة السر"),
     "change_password": MessageLookupByLibrary.simpleMessage("تغيير كلمة السر"),
     "closedNow": MessageLookupByLibrary.simpleMessage("مغلق الآن"),
@@ -108,6 +111,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "levelSilver": MessageLookupByLibrary.simpleMessage("فضي"),
     "loginButton": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
     "logout": MessageLookupByLibrary.simpleMessage("تسجيل الخروج"),
+    "logout_confirm": MessageLookupByLibrary.simpleMessage(
+      "هل انت متأكد من تسجيل الخروج؟",
+    ),
     "maintenance_reminder_desc": MessageLookupByLibrary.simpleMessage(
       "إشعارات تذكير بمواعيد تغيير الزيت",
     ),
@@ -119,6 +125,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "nextChangeAfter": MessageLookupByLibrary.simpleMessage(
       "التغيير القادم بعد",
     ),
+    "no": MessageLookupByLibrary.simpleMessage("لا"),
     "noAccountAction": MessageLookupByLibrary.simpleMessage(
       " تواصل مع الورشة لتسجيلك في النظام",
     ),
@@ -131,11 +138,15 @@ class MessageLookup extends MessageLookupByLibrary {
     "oilReminderDate": m1,
     "oilStatus": MessageLookupByLibrary.simpleMessage("حالة الزيت"),
     "oilType": MessageLookupByLibrary.simpleMessage("نوع الزيت"),
+    "ok": MessageLookupByLibrary.simpleMessage("تم"),
     "openNow": MessageLookupByLibrary.simpleMessage("مفتوح الآن"),
     "order_review_message": MessageLookupByLibrary.simpleMessage(
       "الطلب قيد المراجعة\nسيتم إشعارك عند معالجة الطلب. قد يستغرق الأمر من 24 إلى 48 ساعة.",
     ),
     "passwordRules": MessageLookupByLibrary.simpleMessage("قواعد كلمة السر"),
+    "password_changed": MessageLookupByLibrary.simpleMessage(
+      "تم تغيير كلمة السر بنجاح",
+    ),
     "passwordsDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "كلمتا السر غير متطابقتين",
     ),
@@ -159,9 +170,13 @@ class MessageLookup extends MessageLookupByLibrary {
     "special_offers_desc": MessageLookupByLibrary.simpleMessage(
       "إشعارات بالعروض الخاصة",
     ),
+    "success_done": MessageLookupByLibrary.simpleMessage("تم بنجاح ✅"),
     "tips": MessageLookupByLibrary.simpleMessage("النصائح"),
     "to_workshop": MessageLookupByLibrary.simpleMessage("إلى ورشة"),
     "transfer_button": MessageLookupByLibrary.simpleMessage("إرسال الطلب"),
+    "transfer_cancelled_success": MessageLookupByLibrary.simpleMessage(
+      "تم إلغاء طلب النقل بنجاح",
+    ),
     "transfer_from": MessageLookupByLibrary.simpleMessage("النقل من"),
     "transfer_request_accepted": MessageLookupByLibrary.simpleMessage(
       "تم قبول طلب نقلك\nبنحاح. سيتم نقل جميع بياناتك للورشة الجديدة خلال 24 ساعة.",
@@ -169,7 +184,13 @@ class MessageLookup extends MessageLookupByLibrary {
     "transfer_request_rejected": MessageLookupByLibrary.simpleMessage(
       "تم رفض طلب نقلك\nلمزيد من التفاصيل تواصل مع الورشة.",
     ),
+    "transfer_request_sent": MessageLookupByLibrary.simpleMessage(
+      "تم إرسال طلبك بنجاح وسيتم إشعارك عند معالجة الطلب",
+    ),
     "transfer_to": MessageLookupByLibrary.simpleMessage("إلى"),
+    "transfer_warning": MessageLookupByLibrary.simpleMessage(
+      "هل انت متأكد من النقل إلى ورشة اخرى؟",
+    ),
     "usedOil": MessageLookupByLibrary.simpleMessage("الزيت المستخدم"),
     "viewMaintenanceHistory": MessageLookupByLibrary.simpleMessage(
       "عرض سجل الصيانة",
@@ -179,6 +200,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "waitUntilTimerEnds": MessageLookupByLibrary.simpleMessage(
       "برجاء الانتظار حتى انتهاء العد التنازلي",
     ),
+    "warning": MessageLookupByLibrary.simpleMessage("تحذير ⚠️"),
     "welcomeHomeAppBar": m5,
     "whatsapp": MessageLookupByLibrary.simpleMessage("واتساب"),
     "workingHours": MessageLookupByLibrary.simpleMessage("ساعات العمل"),
@@ -190,5 +212,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "workshop_transfer_title": MessageLookupByLibrary.simpleMessage(
       "نقل الورشة",
     ),
+    "yes": MessageLookupByLibrary.simpleMessage("نعم"),
   };
 }

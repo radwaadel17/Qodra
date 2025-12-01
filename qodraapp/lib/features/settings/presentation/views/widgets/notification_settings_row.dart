@@ -2,6 +2,7 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
+
 class NotifySettingRow extends StatefulWidget {
   const NotifySettingRow({
     super.key,
@@ -46,10 +47,9 @@ class _NotifySettingRowState extends State<NotifySettingRow> {
           CupertinoSwitch(
             value: isSwitched,
             onChanged: (val) {
-              isSwitched = !isSwitched ; 
+              isSwitched = !isSwitched;
               setState(() {});
             },
-            
             activeTrackColor: AppColors.main,
             inactiveThumbColor: AppColors.mainLight,
             inactiveTrackColor: AppColors.platinumRank,

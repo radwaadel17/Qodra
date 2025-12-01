@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
+import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 class ResendCodeText extends StatelessWidget {
@@ -14,7 +14,7 @@ class ResendCodeText extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 16.w),
+      padding: edgeInsets , 
       child: Align(
           alignment: AlignmentDirectional.topEnd,
           child: Text(
