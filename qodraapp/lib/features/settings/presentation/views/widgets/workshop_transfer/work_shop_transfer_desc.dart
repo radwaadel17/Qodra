@@ -15,8 +15,10 @@ class WorkshopTransferDesc extends StatelessWidget {
       child: Row(
         children: [
           Expanded(
-            child: Text(S.of(context).workshop_transfer_desc , 
-            style: AppTextStyles.text16Regular, textAlign: TextAlign.center,
+            child: Text(
+              S.of(context).workshop_transfer_desc,
+              style: AppTextStyles.text16Regular,
+              textAlign: TextAlign.center,
             ),
           ),
         ],
