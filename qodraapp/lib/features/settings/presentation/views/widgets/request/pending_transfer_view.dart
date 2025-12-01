@@ -77,7 +77,8 @@ class PendingTransferViewBody extends StatelessWidget {
      showWarningDialog(context, accept: (){
               Navigator.pop(context);
               showSuccessDialog(context, accept: (){
-               Navigator.pop(context) ;
+               Navigator.pop(context); // بقفل الدايلوج
+               Navigator.pop(context);
                Navigator.pop(context);
                Navigator.pushReplacementNamed(context, RoutesName.workShopTransfer); 
               }, txt: S.of(context).transfer_cancelled_success);

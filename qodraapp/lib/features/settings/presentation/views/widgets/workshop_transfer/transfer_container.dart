@@ -111,7 +111,7 @@ class _TransferContainerState extends State<TransferContainer> {
         showSuccessDialog(
           context,
           accept: () {
-            Navigator.pushReplacementNamed(context, RoutesName.pendingRequest);
+            Navigator.pushNamed(context, RoutesName.pendingRequest);
           },
           txt: S.of(context).transfer_request_sent,
         );

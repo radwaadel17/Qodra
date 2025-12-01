@@ -68,9 +68,7 @@ class SettingsViewBody extends StatelessWidget {
         Navigator.pop(context);
       },
       accept: () {
-        Navigator.pop(context);
-        Navigator.pop(context);
-        Navigator.pushReplacementNamed(context, RoutesName.signInScreen);
+        Navigator.pushNamedAndRemoveUntil(context,RoutesName.signInScreen, (routes)=>false);
       },
       txt: S.of(context).logout_confirm,
     );
