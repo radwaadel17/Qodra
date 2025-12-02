@@ -14,20 +14,16 @@ class HomeView extends StatefulWidget {
 
 class _HomeViewState extends State<HomeView> {
   final List<Widget> screenPage = const [
-    HomeViewBody() , 
+    HomeViewBody(),
     NotificationViewBody(),
     SettingsViewBody(),
   ]; // settings / notifications / chatbot
   int isSelected = 0;
   @override
-
   Widget build(BuildContext context) {
     // ignore: deprecated_member_use
     return WillPopScope(
-      onWillPop: () async {
-        SystemNavigator.pop();
-        return false;
-      },
+      onWillPop: navLogic,
       child: Scaffold(
         body: AnimatedSwitcher(
           duration: const Duration(milliseconds: 300),
@@ -44,6 +40,7 @@ class _HomeViewState extends State<HomeView> {
           ),
         ),
         bottomNavigationBar: CustomNavBar(
+          currentIndex: isSelected,
           changePage: (idx) {
             isSelected = idx;
             setState(() {});
@@ -52,5 +49,14 @@ class _HomeViewState extends State<HomeView> {
       ),
     );
   }
+ // ---------------------------------------------
+  Future<bool> navLogic() async {
+      if (isSelected == 0) {
+        SystemNavigator.pop();
+      } else {
+        isSelected = 0;
+        setState(() {});
+      }
+      return false;
+    }
 }
-

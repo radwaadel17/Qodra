@@ -5,15 +5,15 @@ import 'package:qodraapp/features/home/domain/entities/nav_bar_entity.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/nav%20bar/nav_bar_select.dart';
 
 class CustomNavBar extends StatefulWidget {
-  const CustomNavBar({super.key, required this.changePage});
+  const CustomNavBar({super.key, required this.changePage, required this.currentIndex});
   final void Function(int) changePage;
+  final int currentIndex ; 
 
   @override
   State<CustomNavBar> createState() => _CustomNavBarState();
 }
 
 class _CustomNavBarState extends State<CustomNavBar> {
-  int isSelected = 0;
   @override
   Widget build(BuildContext context) {
     return Container(
@@ -25,13 +25,12 @@ class _CustomNavBarState extends State<CustomNavBar> {
           return Expanded(
               child: GestureDetector(
                   onTap: () {
-                    isSelected = entry.key;
                     widget.changePage(entry.key);
                     setState(() {});
                   },
                   child: (NavBarSelect(
                     navBarEntity: entry.value,
-                    isSelected: isSelected == entry.key,
+                    isSelected: widget.currentIndex == entry.key,
                   ))));
         }).toList(),
       ),
