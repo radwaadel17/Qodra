@@ -6,6 +6,10 @@ class Assets {
   /// assets/images/alert.svg
   static const String imagesAlert = "assets/images/alert.svg";
 
+  /// Assets for imagesArrowChat
+  /// assets/images/arrowChat.svg
+  static const String imagesArrowChat = "assets/images/arrowChat.svg";
+
   /// Assets for imagesArrowIcon
   /// assets/images/arrowIcon.svg
   static const String imagesArrowIcon = "assets/images/arrowIcon.svg";

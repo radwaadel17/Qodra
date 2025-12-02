@@ -34,6 +34,7 @@ class _CustomTextFieldTransferState extends State<CustomTextFieldTransfer> {
         horizontal: 16.w,
       ),
       child: TextFormField(
+        //maxLines: null,
         controller: widget.textEditingController,
         // ignore: body_might_complete_normally_nullable
         validator: (value) {
@@ -41,10 +42,9 @@ class _CustomTextFieldTransferState extends State<CustomTextFieldTransfer> {
             return S.of(context).requiredField;
           }
         },
-
         onChanged: widget.onChanged,
-
         decoration: InputDecoration(
+         
             contentPadding: widget.edgeInsets ?? EdgeInsets.all(8.r),
             hintText: widget.txt,
             suffixIconConstraints: BoxConstraints(
@@ -70,7 +70,8 @@ class _CustomTextFieldTransferState extends State<CustomTextFieldTransfer> {
             disabledBorder: styleTextField(),
             errorBorder: styleTextFieldError(),
             focusedErrorBorder: styleTextFieldError(),
-            errorStyle: AppTextStyles.text12Regular
+            errorStyle: AppTextStyles.text12Regular ,
+            
             //
             ),
       ),
