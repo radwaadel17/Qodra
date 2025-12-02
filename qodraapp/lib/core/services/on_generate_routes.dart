@@ -5,6 +5,7 @@ import 'package:qodraapp/features/Auth/presentation/views/forget_password.dart';
 import 'package:qodraapp/features/Auth/presentation/views/login_screen.dart';
 import 'package:qodraapp/features/Auth/presentation/views/otp_view.dart';
 import 'package:qodraapp/features/Auth/presentation/views/reset_password_view.dart';
+import 'package:qodraapp/features/chatbot/presentation/views/chatbot_view.dart';
 import 'package:qodraapp/features/home/presentation/views/car_details_view.dart';
 import 'package:qodraapp/features/home/presentation/views/home_view.dart';
 import 'package:qodraapp/features/home/presentation/views/serivices_history_view.dart';
@@ -96,6 +97,11 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
       case RoutesName.rejectRequestView :
       return buildFadeRoute(
         page: const RejectRequestView(),
+        settings: settings,
+      );
+       case RoutesName.chatbotScreen :
+      return buildFadeRoute(
+        page: const ChatBotView(),
         settings: settings,
       );
     default:
