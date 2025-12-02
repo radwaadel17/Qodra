@@ -1,8 +1,9 @@
+import 'package:flutter/material.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:qodraapp/core/utlis/constants.dart';
-import 'package:qodraapp/features/chatbot/presentation/views/widgets/custom_chat_text_field.dart';
-import 'package:qodraapp/features/chatbot/presentation/views/widgets/send_container.dart';
+import 'package:qodraapp/features/chatbot/presentation/views/widgets/ai_bubble.dart';
+import 'package:qodraapp/features/chatbot/presentation/views/widgets/send_text_row.dart';
+import 'package:qodraapp/generated/l10n.dart';
 
 class ChatBotViewBody extends StatelessWidget {
   const ChatBotViewBody({super.key});
@@ -12,23 +13,15 @@ class ChatBotViewBody extends StatelessWidget {
     return Column(
       children: [
         Expanded(
-            child: ListView.builder(
-          itemCount: 5,
+          child: ListView.builder(
+          itemCount: 2,
           itemBuilder: (context, index) {
-            return Container();
+            return AiBubble(
+              msg: S.of(context).message,
+            );
           },
         )),
-        Padding(
-          padding: edgeInsets,
-          child: Row(
-            children: [
-              const Expanded(
-                  child: CustomChatTextField(txt: 'اكتب سؤالك هنا .....')),
-              SizedBox(width: 5.h,),
-              const SendContainer(),
-            ],
-          ),
-        ),
+       const SendTextRow(),
         SizedBox(
           height: 10.h,
         ),
@@ -36,3 +29,4 @@ class ChatBotViewBody extends StatelessWidget {
     );
   }
 }
+

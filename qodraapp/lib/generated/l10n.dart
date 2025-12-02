@@ -929,6 +929,26 @@ class S {
       args: [],
     );
   }
+
+  /// `Type your question here...`
+  String get input_placeholder {
+    return Intl.message(
+      'Type your question here...',
+      name: 'input_placeholder',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Welcome! I’m your smart assistant, ready to answer all your important questions about your car and workshop services. Ask me about maintenance, appointments, or available offers, and I will reply instantly.`
+  String get message {
+    return Intl.message(
+      'Welcome! I’m your smart assistant, ready to answer all your important questions about your car and workshop services. Ask me about maintenance, appointments, or available offers, and I will reply instantly.',
+      name: 'message',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

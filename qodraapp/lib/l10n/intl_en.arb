@@ -116,7 +116,12 @@
   "transfer_warning": "Are you sure you want to transfer to another workshop?",
   "transfer_request_sent": "Your request has been sent successfully and you will be notified when processed" ,
   "cancel_transfer_warning": "Are you sure you want to cancel the transfer request?",
-  "transfer_cancelled_success": "The transfer request has been successfully cancelled"
+  "transfer_cancelled_success": "The transfer request has been successfully cancelled" , 
+
+  "input_placeholder": "Type your question here..." , 
+  "message": "Welcome! I’m your smart assistant, ready to answer all your important questions about your car and workshop services. Ask me about maintenance, appointments, or available offers, and I will reply instantly."
+
+   
 
 
 

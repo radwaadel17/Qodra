@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
@@ -8,9 +7,9 @@ import 'package:qodraapp/core/utlis/constants.dart';
 
 class SendContainer extends StatelessWidget {
   const SendContainer({
-    super.key,
+    super.key, this.onPressed,
   });
-
+  final void Function()? onPressed;
   @override
   Widget build(BuildContext context) {
     return Container(

@@ -104,6 +104,9 @@ class MessageLookup extends MessageLookupByLibrary {
       "Transfer from workshop",
     ),
     "home": MessageLookupByLibrary.simpleMessage("Home"),
+    "input_placeholder": MessageLookupByLibrary.simpleMessage(
+      "Type your question here...",
+    ),
     "kilometersCount": MessageLookupByLibrary.simpleMessage("Kilometers Count"),
     "language": MessageLookupByLibrary.simpleMessage("Language"),
     "lastOilChange": MessageLookupByLibrary.simpleMessage("Last Oil Change"),
@@ -119,6 +122,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "maintenance_reminder_desc": MessageLookupByLibrary.simpleMessage(
       "Notifications reminding you of oil change appointments",
+    ),
+    "message": MessageLookupByLibrary.simpleMessage(
+      "Welcome! I’m your smart assistant, ready to answer all your important questions about your car and workshop services. Ask me about maintenance, appointments, or available offers, and I will reply instantly.",
     ),
     "model": MessageLookupByLibrary.simpleMessage("Model"),
     "news": MessageLookupByLibrary.simpleMessage("News"),

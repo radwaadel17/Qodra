@@ -1,0 +1,38 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:qodraapp/core/services/shared_perefrences.dart';
+import 'package:qodraapp/core/utlis/constants.dart';
+import 'package:qodraapp/features/chatbot/presentation/views/widgets/ai_message.dart';
+import 'package:qodraapp/features/chatbot/presentation/views/widgets/ai_photo.dart';
+
+class AiBubble extends StatefulWidget {
+  const AiBubble({super.key, required this.msg});
+  final String msg ; 
+  @override
+  State<AiBubble> createState() => _AiBubbleState();
+}
+
+class _AiBubbleState extends State<AiBubble> {
+  late bool isArabic ; 
+  @override
+  void initState() {
+    isArabic = SharedPrefs.getBool(arabicPrefsKey);
+    super.initState();
+  }
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: EdgeInsets.all(8.0.r),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+         const AiPhoto(),
+         AiMessage(isArabic: isArabic , message: widget.msg,)
+        ],
+      ),
+    );
+  }
+}
+
+
+

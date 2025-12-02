@@ -101,6 +101,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "from_workshop": MessageLookupByLibrary.simpleMessage("النقل من ورشة"),
     "home": MessageLookupByLibrary.simpleMessage("الرئيسية"),
+    "input_placeholder": MessageLookupByLibrary.simpleMessage(
+      "اكتب سؤالك هنا ....",
+    ),
     "kilometersCount": MessageLookupByLibrary.simpleMessage("عدد الكيلومترات"),
     "language": MessageLookupByLibrary.simpleMessage("اللغة"),
     "lastOilChange": MessageLookupByLibrary.simpleMessage("آخر تغيير زيت"),
@@ -116,6 +119,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "maintenance_reminder_desc": MessageLookupByLibrary.simpleMessage(
       "إشعارات تذكير بمواعيد تغيير الزيت",
+    ),
+    "message": MessageLookupByLibrary.simpleMessage(
+      "أهلاً بيك! أنا مساعدك الذكي، جاهز أجاوبك على كل الأسئلة المهمة عن سيارتك وخدمات الورشة. مرحبًا! اسألني عن الصيانة، المواعيد، أو العروض المتاحة، وأنا هجاوبك فورًا.",
     ),
     "model": MessageLookupByLibrary.simpleMessage("الموديل"),
     "news": MessageLookupByLibrary.simpleMessage("الأخبار"),

@@ -2,6 +2,10 @@
 class Assets {
   Assets._();
   
+  /// Assets for imagesAi
+  /// assets/images/ai.png
+  static const String imagesAi = "assets/images/ai.png";
+
   /// Assets for imagesAlert
   /// assets/images/alert.svg
   static const String imagesAlert = "assets/images/alert.svg";
@@ -41,6 +45,10 @@ class Assets {
   /// Assets for imagesChatInactive
   /// assets/images/chatInactive.svg
   static const String imagesChatInactive = "assets/images/chatInactive.svg";
+
+  /// Assets for imagesChatShape
+  /// assets/images/chatShape.png
+  static const String imagesChatShape = "assets/images/chatShape.png";
 
   /// Assets for imagesClosed
   /// assets/images/Closed.svg
@@ -169,6 +177,10 @@ class Assets {
   /// Assets for imagesTransfer
   /// assets/images/Transfer.svg
   static const String imagesTransfer = "assets/images/Transfer.svg";
+
+  /// Assets for imagesUser
+  /// assets/images/user.png
+  static const String imagesUser = "assets/images/user.png";
 
   /// Assets for imagesWarning
   /// assets/images/warning.png
