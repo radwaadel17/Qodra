@@ -21,15 +21,19 @@ class _AiBubbleState extends State<AiBubble> {
   }
   @override
   Widget build(BuildContext context) {
-    return Padding(
-      padding: EdgeInsets.all(8.0.r),
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-         const AiPhoto(),
-         AiMessage(isArabic: isArabic , message: widget.msg,)
-        ],
-      ),
+    return Column(
+      children: [
+        Padding(
+          padding: EdgeInsets.all(8.0.r),
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+             const AiPhoto(),
+             AiMessage(isArabic: isArabic , message: widget.msg,)
+            ],
+          ),
+        ),
+      ],
     );
   }
 }

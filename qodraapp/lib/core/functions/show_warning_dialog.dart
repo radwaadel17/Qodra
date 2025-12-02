@@ -1,5 +1,5 @@
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:qodraapp/core/functions/dialog_button.dart';
+import 'package:qodraapp/core/widgets/dialog_button.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
@@ -12,10 +12,11 @@ void showWarningDialog(
   required final void Function()? reject,
   required final String txt,
 }) {
-  showDialog(
+  showGeneralDialog(
     context: context,
     barrierDismissible: false,
-    builder: (context) {
+    barrierLabel: '',
+    pageBuilder: (context, animation, secondaryAnimation) {
       return Dialog(
         child: Container(
           padding: edgeInsets,
@@ -31,36 +32,32 @@ void showWarningDialog(
                   S.of(context).warning,
                   style: AppTextStyles.text16Medium,
                 ),
-                SizedBox(
-                  height: 15.h,
-                ),
+                SizedBox(height: 15.h),
                 Text(
                   txt,
                   style: AppTextStyles.text14Regular.copyWith(height: 1.5.h),
                   textAlign: TextAlign.center,
                 ),
-                SizedBox(
-                  height: 10.h,
-                ),
-                const Divider(
-                  thickness: 1,
-                  height: 1,
-                ),
+                SizedBox(height: 10.h),
+                const Divider(thickness: 1, height: 1),
                 IntrinsicHeight(
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
                       Expanded(
-                          child: DialogButton(
-                              color: AppColors.main,
-                              txt: S.of(context).yes,
-                              onTap: accept)),
-                      const VerticalDivider(
-                        thickness: 1,
+                        child: DialogButton(
+                          color: AppColors.main,
+                          txt: S.of(context).yes,
+                          onTap: accept,
+                        ),
                       ),
+                      const VerticalDivider(thickness: 1),
                       Expanded(
-                          child: DialogButton(
-                              txt: S.of(context).no, onTap: reject)),
+                        child: DialogButton(
+                          txt: S.of(context).no,
+                          onTap: reject,
+                        ),
+                      ),
                     ],
                   ),
                 )
@@ -70,5 +67,12 @@ void showWarningDialog(
         ),
       );
     },
+    transitionBuilder: (context, animation, secondaryAnimation, child) {
+      return FadeTransition(
+        opacity: animation,
+        child: child,
+      );
+    },
+    transitionDuration: const Duration(milliseconds: 200),
   );
 }
