@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/services/shared_perefrences.dart';
+import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/features/chatbot/presentation/views/widgets/ai_message.dart';
 import 'package:qodraapp/features/chatbot/presentation/views/widgets/ai_photo.dart';
@@ -28,8 +29,8 @@ class _AiBubbleState extends State<AiBubble> {
           child: Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-             const AiPhoto(),
-             AiMessage(isArabic: isArabic , message: widget.msg,)
+             const ChatPhoto(img: Assets.imagesAi,),
+             Message(isArabic: isArabic , message: widget.msg,)
             ],
           ),
         ),

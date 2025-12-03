@@ -16,9 +16,7 @@ class ChatBotViewBody extends StatelessWidget {
           child: ListView.builder(
           itemCount: 1,
           itemBuilder: (context, index) {
-            return AiBubble(
-              msg: S.of(context).message,
-            );
+            return AiBubble(msg: S.of(context).message);
           },
         )),
        const SendTextRow(),

@@ -50,6 +50,10 @@ class Assets {
   /// assets/images/chatShape.png
   static const String imagesChatShape = "assets/images/chatShape.png";
 
+  /// Assets for imagesChatShape2
+  /// assets/images/chatShape2.png
+  static const String imagesChatShape2 = "assets/images/chatShape2.png";
+
   /// Assets for imagesClosed
   /// assets/images/Closed.svg
   static const String imagesClosed = "assets/images/Closed.svg";
