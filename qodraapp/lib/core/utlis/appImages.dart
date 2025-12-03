@@ -46,14 +46,6 @@ class Assets {
   /// assets/images/chatInactive.svg
   static const String imagesChatInactive = "assets/images/chatInactive.svg";
 
-  /// Assets for imagesChatShape
-  /// assets/images/chatShape.png
-  static const String imagesChatShape = "assets/images/chatShape.png";
-
-  /// Assets for imagesChatShape2
-  /// assets/images/chatShape2.png
-  static const String imagesChatShape2 = "assets/images/chatShape2.png";
-
   /// Assets for imagesClosed
   /// assets/images/Closed.svg
   static const String imagesClosed = "assets/images/Closed.svg";
