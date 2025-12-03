@@ -3,7 +3,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/services/shared_perefrences.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
-import 'package:qodraapp/features/chatbot/presentation/views/widgets/ai_message.dart';
+import 'package:qodraapp/features/chatbot/presentation/views/widgets/customBubble.dart';
 import 'package:qodraapp/features/chatbot/presentation/views/widgets/ai_photo.dart';
 
 class AiBubble extends StatefulWidget {
@@ -30,7 +30,10 @@ class _AiBubbleState extends State<AiBubble> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
              const ChatPhoto(img: Assets.imagesAi,),
-             Message(isArabic: isArabic , message: widget.msg,)
+             Expanded(child: Align
+             (
+              alignment: AlignmentDirectional.topStart,
+              child: CustomBubble(isArabic: isArabic , message: widget.msg, isUser: false)))
             ],
           ),
         ),
