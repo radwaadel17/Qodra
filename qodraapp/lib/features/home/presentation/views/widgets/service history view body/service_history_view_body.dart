@@ -13,7 +13,11 @@ class ServiceHistoryViewBody extends StatelessWidget {
       physics: const BouncingScrollPhysics(),
       child: Column(
         children: [
-          CustomAppBar(txt: S.of(context).ServiceHistory),
+          CustomAppBar(txt: S.of(context).ServiceHistory  ,
+          onTap: (){
+           Navigator.pop(context);
+          },
+          ),
           ListView.builder(
             reverse: true,
             shrinkWrap: true,

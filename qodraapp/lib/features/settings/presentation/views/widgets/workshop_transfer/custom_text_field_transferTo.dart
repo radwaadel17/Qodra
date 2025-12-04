@@ -12,13 +12,14 @@ class CustomTextFieldTransfer extends StatefulWidget {
     this.suffixImage,
     this.textEditingController,
     this.onChanged,
-    this.edgeInsets,
+    this.edgeInsets, required this.maxLines,
   });
   final String txt;
   final String? suffixImage;
   final TextEditingController? textEditingController;
   final void Function(String)? onChanged;
   final EdgeInsets? edgeInsets;
+  final int maxLines ; 
   @override
   State<CustomTextFieldTransfer> createState() =>
       _CustomTextFieldTransferState();
@@ -34,17 +35,16 @@ class _CustomTextFieldTransferState extends State<CustomTextFieldTransfer> {
         horizontal: 16.w,
       ),
       child: TextFormField(
-        //maxLines: null,
+        maxLines: widget.maxLines,
         controller: widget.textEditingController,
         // ignore: body_might_complete_normally_nullable
         validator: (value) {
-          if (value == null || value.isEmpty == true) {
+          if (value == null || value.trim().isEmpty == true) {
             return S.of(context).requiredField;
           }
         },
         onChanged: widget.onChanged,
         decoration: InputDecoration(
-         
             contentPadding: widget.edgeInsets ?? EdgeInsets.all(8.r),
             hintText: widget.txt,
             suffixIconConstraints: BoxConstraints(

@@ -26,7 +26,7 @@ class PendingTransferViewBody extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          CustomAppBar(txt: S.of(context).workshop_transfer),
+          CustomAppBar(txt: S.of(context).workshop_transfer, onTap: () { cancelOrder(context); },),
            RequestText(color: AppColors.yellow, txt:S.of(context).order_review_message, border: null,
           ),
           Padding(

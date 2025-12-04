@@ -39,7 +39,7 @@ class _OtpVerificationBodyState extends State<OtpVerificationBody> {
     return SingleChildScrollView(
         child: Column(
       children: [
-        CustomAppBar(txt: S.of(context).resetPassword),
+        CustomAppBar(txt: S.of(context).resetPassword , onTap: (){Navigator.pop(context);},),
         SizedBox(height: 32.h),
         Image.asset(Assets.imagesResetPassword, height: 100.h, width: 100.w),
         SizedBox(height: 32.h),

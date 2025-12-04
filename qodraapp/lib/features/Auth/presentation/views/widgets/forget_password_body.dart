@@ -16,7 +16,9 @@ class ForgetPasswordBody extends StatelessWidget {
     return SingleChildScrollView(
       child: Column(
         children: [
-          CustomAppBar(txt: S.of(context).resetPassword),
+          CustomAppBar(txt: S.of(context).resetPassword , onTap: (){
+            Navigator.pop(context);
+          },),
           SizedBox(
             height: 32.h,
           ),

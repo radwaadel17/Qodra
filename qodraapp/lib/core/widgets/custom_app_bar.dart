@@ -6,9 +6,10 @@ import 'package:qodraapp/core/utlis/app_text_styles.dart';
 
 class CustomAppBar extends StatelessWidget {
   const CustomAppBar({
-    super.key, required this.txt,
+    super.key, required this.txt,required this.onTap,
   });
   final String txt ; 
+  final Function() onTap ;
   @override
   Widget build(BuildContext context) {
     return SafeArea(
@@ -16,8 +17,11 @@ class CustomAppBar extends StatelessWidget {
         padding: EdgeInsets.symmetric(horizontal: 16.w  , vertical: 8.h),
         child: Row(
           children: [
-            SvgPicture.asset(
-              Assets.imagesArrowIcon,
+            GestureDetector(
+              onTap: onTap,
+              child: SvgPicture.asset(
+                Assets.imagesArrowIcon,
+              ),
             ),
             Padding(
               padding: const EdgeInsets.all(8.0),

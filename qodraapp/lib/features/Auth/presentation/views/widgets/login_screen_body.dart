@@ -32,6 +32,9 @@ class _LoginViewBodyState extends State<LoginViewBody> {
             children: [
               CustomAppBar(
                 txt: S.of(context).AppBarLogin,
+                onTap: (){
+                  Navigator.pop(context);
+                },
               ),
               SizedBox(
                 height: 32.h,

@@ -23,7 +23,7 @@ class RejectRequestViewBody extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          CustomAppBar(txt: S.of(context).workshop_transfer),
+          CustomAppBar(txt: S.of(context).workshop_transfer, onTap: () {  },),
           RequestText(
             color: AppColors.white,
             txt: S.of(context).transfer_request_rejected,
