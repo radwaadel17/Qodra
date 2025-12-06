@@ -22,7 +22,7 @@ void main() async {
       enabled: !kReleaseMode,
       builder: (context) => BlocProvider(
         create: (context) => LocalizationCubit(),
-        child: const QodraApp(),
+        child:  QodraApp(),
       ), // Wrap your app
     ),
   );
@@ -33,12 +33,16 @@ class QodraApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return BlocBuilder<LocalizationCubit, LocalizationType>(
-      builder: (context, state) {
-        return ScreenUtilInit(
-          designSize: const Size(375, 812),
-          minTextAdapt: true,
-          child: MaterialApp(
+    return ScreenUtilInit(
+      designSize: const Size(375, 812),
+      minTextAdapt: true,
+      child: BlocBuilder<LocalizationCubit, LocalizationType>(
+        builder: (context, state) {
+          Locale locale = const Locale("ar"); 
+          if (state is LoadedLocalization) {
+            locale = state.locale;
+          }
+          return MaterialApp(
             theme: ThemeData(
               scaffoldBackgroundColor: AppColors.white,
             ),
@@ -48,15 +52,16 @@ class QodraApp extends StatelessWidget {
               GlobalWidgetsLocalizations.delegate,
               GlobalCupertinoLocalizations.delegate,
             ],
+            supportedLocales: S.delegate.supportedLocales,
+            locale: locale,
             builder: DevicePreview.appBuilder,
-            locale: state.locale,
             debugShowCheckedModeBanner: false,
             onGenerateRoute: onGenerateRoute,
             initialRoute: RoutesName.splashScreen,
-            supportedLocales: S.delegate.supportedLocales,
-          ),
-        );
-      },
+          );
+          
+        } ,
+      ),
     );
   }
 }

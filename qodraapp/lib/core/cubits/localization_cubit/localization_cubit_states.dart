@@ -1,5 +1,11 @@
 import 'package:flutter/widgets.dart';
- class LocalizationType {
+class LocalizationType {}
+
+class LoadingLocalization extends LocalizationType {
+  
+}
+
+class LoadedLocalization extends LocalizationType {
   final Locale locale;
-  LocalizationType({required this.locale});
+  LoadedLocalization({required this.locale});
 }
