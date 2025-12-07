@@ -22,14 +22,14 @@ void main() async {
       enabled: !kReleaseMode,
       builder: (context) => BlocProvider(
         create: (context) => LocalizationCubit(),
-        child:  QodraApp(),
+        child:  const Qodra(),
       ), // Wrap your app
     ),
   );
 }
 
-class QodraApp extends StatelessWidget {
-  const QodraApp({super.key});
+class Qodra extends StatelessWidget {
+  const Qodra({super.key});
 
   @override
   Widget build(BuildContext context) {
