@@ -27,33 +27,35 @@ class NameAndOpeningRow extends StatelessWidget {
           SizedBox(
             width: 5.w,
           ),
-          Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                workshopName,
-                style: AppTextStyles.text16Medium,
-              ),
-              SizedBox(
-                height: 16.h,
-              ),
-              Row(
-                children: [
-                  SvgPicture.asset(
-                    isOpenNow ? Assets.imagesOnline : Assets.imagesClosed,
-                    fit: BoxFit.contain,
-                  ),
-                  SizedBox(
-                    width: 5.w,
-                  ),
-                  Text(
-                    isOpenNow ? S.of(context).openNow : S.of(context).closedNow,
-                    style: AppTextStyles.text12Regular
-                        .copyWith(color: AppColors.darkGray),
-                  )
-                ],
-              )
-            ],
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  workshopName,
+                  style: AppTextStyles.text16Medium,
+                ),
+                SizedBox(
+                  height: 16.h,
+                ),
+                Row(
+                  children: [
+                    SvgPicture.asset(
+                      isOpenNow ? Assets.imagesOnline : Assets.imagesClosed,
+                      fit: BoxFit.contain,
+                    ),
+                    SizedBox(
+                      width: 5.w,
+                    ),
+                    Text(
+                      isOpenNow ? S.of(context).openNow : S.of(context).closedNow,
+                      style: AppTextStyles.text12Regular
+                          .copyWith(color: AppColors.darkGray),
+                    )
+                  ],
+                )
+              ],
+            ),
           )
         ],
       ),

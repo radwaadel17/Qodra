@@ -14,7 +14,6 @@ class NameAndAdressOfWorkShop extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Expanded(
-      flex: 2,
       child: Column(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -29,7 +28,10 @@ class NameAndAdressOfWorkShop extends StatelessWidget {
           children: [
             SvgPicture.asset(Assets.imagesLocationIcon) , 
              SizedBox(width: 5.w,),
-            Expanded(child: Text(address , style: AppTextStyles.text12Regular.copyWith(color: AppColors.darkGray),)) ,
+            Expanded(child: Text(
+              maxLines: 1 , 
+              overflow: TextOverflow.ellipsis , 
+              address , style: AppTextStyles.text12Regular.copyWith(color: AppColors.darkGray),)) ,
           ],
          ) , 
         ],

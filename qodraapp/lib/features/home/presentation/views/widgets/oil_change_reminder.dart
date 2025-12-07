@@ -25,13 +25,17 @@ class OilChangeReminderContainer extends StatelessWidget {
         child: Padding(
           padding: EdgeInsets.symmetric(vertical: 16.h),
           child: Row(
+            crossAxisAlignment: CrossAxisAlignment.center,
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-               SizedBox(
-                height: 18.h,
-                width: 18.w,
-                child: Image.asset(Assets.imagesWarning) , 
-                ), 
+               Align(
+                alignment: Alignment.center,
+                 child: SizedBox(
+                  height: 18.h,
+                  width: 18.w,
+                  child: Image.asset(Assets.imagesWarning) , 
+                  ),
+               ), 
                SizedBox(width: 8.w,) ,
                Flexible(
                  child: Text(

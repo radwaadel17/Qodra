@@ -16,23 +16,26 @@ class CustomNavBar extends StatefulWidget {
 class _CustomNavBarState extends State<CustomNavBar> {
   @override
   Widget build(BuildContext context) {
-    return Container(
-      decoration: const BoxDecoration(
-          color: AppColors.white, boxShadow: [AppShadows.dropShadow]),
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.center,
-        children: getNavBarItems(context).asMap().entries.map((entry) {
-          return Expanded(
-              child: GestureDetector(
-                  onTap: () {
-                    widget.changePage(entry.key);
-                    setState(() {});
-                  },
-                  child: (NavBarSelect(
-                    navBarEntity: entry.value,
-                    isSelected: widget.currentIndex == entry.key,
-                  ))));
-        }).toList(),
+    return MediaQuery(
+      data: MediaQuery.of(context).copyWith(textScaler: const TextScaler.linear(1.0)),
+      child: Container(
+        decoration: const BoxDecoration(
+            color: AppColors.white, boxShadow: [AppShadows.dropShadow]),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.center,
+          children: getNavBarItems(context).asMap().entries.map((entry) {
+            return Expanded(
+                child: GestureDetector(
+                    onTap: () {
+                      widget.changePage(entry.key);
+                      setState(() {});
+                    },
+                    child: (NavBarSelect(
+                      navBarEntity: entry.value,
+                      isSelected: widget.currentIndex == entry.key,
+                    ))));
+          }).toList(),
+        ),
       ),
     );
   }

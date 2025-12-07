@@ -18,7 +18,6 @@ class DetailsAndOpeninigOfWorkshop extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Expanded(
-      flex: 1,
       child: Column(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -31,6 +30,8 @@ class DetailsAndOpeninigOfWorkshop extends StatelessWidget {
                 width: 5.w,
               ),
               Text(
+                overflow: TextOverflow.ellipsis,
+                maxLines: 1 ,
                 isOpen ? S.of(context).openNow : S.of(context).closedNow,
                 style: AppTextStyles.text12Regular,
               )

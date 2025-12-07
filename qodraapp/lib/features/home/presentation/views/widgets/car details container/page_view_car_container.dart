@@ -8,8 +8,10 @@ class PageViewOfCarDetails extends StatelessWidget {
   final Function(int)? onPageChanged ; 
   @override
   Widget build(BuildContext context) {
+    // ignore: deprecated_member_use
+    final textScale = MediaQuery.of(context).textScaleFactor;
     return SizedBox(
-      height: 180.h,
+      height:  (textScale > 1.2 ? 230.h : 180.h),
       child: PageView.builder(
         reverse:  true,
         onPageChanged: onPageChanged,
