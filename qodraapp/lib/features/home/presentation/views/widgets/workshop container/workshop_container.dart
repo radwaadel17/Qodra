@@ -31,7 +31,7 @@ class WorkShopContainer extends StatelessWidget {
               child: Image.asset(Assets.imagesWorkshop , fit: BoxFit.contain,)),
             SizedBox(width: 5.w,),
             const NameAndAdressOfWorkShop(name:'ورشة أوتو فيكس للخدمات' , address: 'مدينة نصر، القاهرة',) , 
-            SizedBox(width: 5.w,),
+            SizedBox(width: 15.w,),
             DetailsAndOpeninigOfWorkshop(isOpen: true, onTap: (){
              Navigator.pushNamed(context, RoutesName.workshopDetailsScreen );
             } ,)
