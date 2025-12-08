@@ -949,6 +949,36 @@ class S {
       args: [],
     );
   }
+
+  /// `Login successful`
+  String get login_success {
+    return Intl.message(
+      'Login successful',
+      name: 'login_success',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Incorrect phone number or password`
+  String get wrong_credentials {
+    return Intl.message(
+      'Incorrect phone number or password',
+      name: 'wrong_credentials',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `This user is not registered, please contact the workshop`
+  String get user_not_found {
+    return Intl.message(
+      'This user is not registered, please contact the workshop',
+      name: 'user_not_found',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

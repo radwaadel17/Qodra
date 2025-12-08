@@ -113,6 +113,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "levelNormal": MessageLookupByLibrary.simpleMessage("المستوى العادي"),
     "levelSilver": MessageLookupByLibrary.simpleMessage("فضي"),
     "loginButton": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
+    "login_success": MessageLookupByLibrary.simpleMessage(
+      "تم تسجيل الدخول بنجاح",
+    ),
     "logout": MessageLookupByLibrary.simpleMessage("تسجيل الخروج"),
     "logout_confirm": MessageLookupByLibrary.simpleMessage(
       "هل انت متأكد من تسجيل الخروج؟",
@@ -198,6 +201,9 @@ class MessageLookup extends MessageLookupByLibrary {
       "هل انت متأكد من النقل إلى ورشة اخرى؟",
     ),
     "usedOil": MessageLookupByLibrary.simpleMessage("الزيت المستخدم"),
+    "user_not_found": MessageLookupByLibrary.simpleMessage(
+      "هذا المستخدم غير مسجل، من فضلك تواصل مع الورشة",
+    ),
     "viewMaintenanceHistory": MessageLookupByLibrary.simpleMessage(
       "عرض سجل الصيانة",
     ),
@@ -217,6 +223,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "workshop_transfer_title": MessageLookupByLibrary.simpleMessage(
       "نقل الورشة",
+    ),
+    "wrong_credentials": MessageLookupByLibrary.simpleMessage(
+      "رقم الهاتف أو كلمة المرور غير صحيحة",
     ),
     "yes": MessageLookupByLibrary.simpleMessage("نعم"),
   };

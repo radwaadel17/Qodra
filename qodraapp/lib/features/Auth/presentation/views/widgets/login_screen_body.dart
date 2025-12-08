@@ -1,14 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:qodraapp/core/utlis/appImages.dart';
-import 'package:qodraapp/core/utlis/app_routes_name.dart';
-import 'package:qodraapp/core/utlis/app_text_styles.dart';
-import 'package:qodraapp/core/utlis/constants.dart';
-import 'package:qodraapp/core/widgets/custom_app_bar.dart';
-import 'package:qodraapp/core/widgets/custom_text_button.dart';
-import 'package:qodraapp/core/widgets/custom_text_field.dart';
-import 'package:qodraapp/features/Auth/presentation/views/widgets/sub_title_text.dart';
-import 'package:qodraapp/features/Auth/presentation/views/widgets/text_span_log_in.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:modal_progress_hud_nsn/modal_progress_hud_nsn.dart';
+import 'package:qodraapp/core/functions/error_bar_function.dart';
+import 'package:qodraapp/core/functions/success_bar_function.dart';
+import 'package:qodraapp/features/Auth/presentation/manager/cubits/auth_cubit/auth_cubit.dart';
+import 'package:qodraapp/features/Auth/presentation/manager/cubits/auth_cubit/auth_sates.dart';
+import 'package:qodraapp/features/Auth/presentation/views/widgets/login_form.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 class LoginViewBody extends StatefulWidget {
@@ -19,98 +16,36 @@ class LoginViewBody extends StatefulWidget {
 }
 
 class _LoginViewBodyState extends State<LoginViewBody> {
-  GlobalKey<FormState> globalKey = GlobalKey();
-  AutovalidateMode autovalidateMode = AutovalidateMode.disabled;
+  bool isLoading = false;
   @override
   Widget build(BuildContext context) {
-    return SingleChildScrollView(
-      child: Center(
-        child: Form(
-          key: globalKey,
-          autovalidateMode: autovalidateMode,
-          child: Column(
-            children: [
-              CustomAppBar(
-                txt: S.of(context).AppBarLogin,
-                onTap: (){
-                  Navigator.pop(context);
-                },
-              ),
-              SizedBox(
-                height: 32.h,
-              ),
-              SizedBox(
-                  height: 100.h,
-                  width: 100.w,
-                  child: Image.asset(Assets.imagesLogoImage)),
-              SizedBox(
-                height: 32.h,
-              ),
-              SubTitleText(txt: S.of(context).phoneNumber),
-              SizedBox(
-                height: 10.h,
-              ),
-              CustomTextField(
-                isPassword: false,
-                txt: S.of(context).phoneNumber,
-                prefixImage: Assets.imagesDeviceIcon,
-                textInputType: TextInputType.phone,
-              ),
-              SizedBox(
-                height: 16.h,
-              ),
-              SubTitleText(txt: S.of(context).Password),
-              SizedBox(
-                height: 10.h,
-              ),
-              CustomTextField(
-                isPassword: true,
-                txt: S.of(context).Password,
-                prefixImage: Assets.imagesLockIcon,
-                textInputType: TextInputType.text,
-              ),
-              SizedBox(
-                height: 5.h,
-              ),
-              Align(
-                  alignment: AlignmentDirectional.topEnd,
-                  child: Padding(
-                    padding: edgeInsets,
-                    child: GestureDetector(
-                      onTap: () {
-                        Navigator.pushNamed(
-                            context, RoutesName.forgotPasswordScreen);
-                      },
-                      child: Text(
-                        S.of(context).forgetPassword,
-                        style: AppTextStyles.text12Regular,
-                      ),
-                    ),
-                  )),
-              SizedBox(
-                height: 32.h,
-              ),
-              CustomTextButton(
-                  text: S.of(context).loginButton,
-                  onPressed: () {
-                    
-                    if (globalKey.currentState!.validate()) {
-                      globalKey.currentState!.save();
-                      Navigator.pushReplacementNamed(context, RoutesName.homeScreen);
-                    } else {
-                      setState(() {
-                        autovalidateMode = AutovalidateMode.always;
-                      });
-                    }
-                  }),
-              SizedBox(
-                height: 10.h,
-              ),
-              const TextSpanLogIn()
-            ],
-          ),
-        ),
-      ),
+    return BlocConsumer<AuthCubit, AuthSates>(
+      listener: (context, state) {
+        if (state is AuthLoading) {
+          setState(() {
+            isLoading = true; 
+          });
+        } else if (state is AuthFaluire) {
+           setState(() {
+            isLoading = false ;
+          });
+          final String msg = state.errorMessage == 'phone or number' ? S.of(context).wrong_credentials : S.of(context).user_not_found; 
+          buildErrorBar(context, msg);
+        } else {
+          setState(() {
+            isLoading = false ;
+          });
+          buildSuccessBar(context, S.of(context).login_success);
+        }
+      },
+      builder: (context, state) {
+        return ModalProgressHUD(
+          inAsyncCall: isLoading,
+          child: const SingleChildScrollView(child: 
+           LoginForm()),
+        );
+      },
     );
   }
 }
+

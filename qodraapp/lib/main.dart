@@ -5,6 +5,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/cubits/localization_cubit/localization_cubit.dart';
 import 'package:qodraapp/core/cubits/localization_cubit/localization_cubit_states.dart';
+import 'package:qodraapp/core/services/bloc_observer.dart';
 import 'package:qodraapp/core/services/on_generate_routes.dart';
 import 'package:qodraapp/core/services/service_locator.dart';
 import 'package:qodraapp/core/services/shared_perefrences.dart';
@@ -17,6 +18,7 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   setup();
   await SharedPrefs.init();
+  Bloc.observer = MyBlocObserver();
   runApp(
     DevicePreview(
       enabled: !kReleaseMode,

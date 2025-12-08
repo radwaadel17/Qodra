@@ -119,11 +119,10 @@
   "transfer_cancelled_success": "The transfer request has been successfully cancelled" , 
 
   "input_placeholder": "Type your question here..." , 
-  "message": "Welcome! I’m your smart assistant, ready to answer all your important questions about your car and workshop services. Ask me about maintenance, appointments, or available offers, and I will reply instantly."
+  "message": "Welcome! I’m your smart assistant, ready to answer all your important questions about your car and workshop services. Ask me about maintenance, appointments, or available offers, and I will reply instantly.",
 
-   
-
-
-
+  "login_success": "Login successful",
+  "wrong_credentials": "Incorrect phone number or password",
+  "user_not_found": "This user is not registered, please contact the workshop"
 }
    

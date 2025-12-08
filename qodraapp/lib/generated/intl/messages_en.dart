@@ -116,6 +116,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "levelNormal": MessageLookupByLibrary.simpleMessage("Normal Level"),
     "levelSilver": MessageLookupByLibrary.simpleMessage("Silver"),
     "loginButton": MessageLookupByLibrary.simpleMessage("Login"),
+    "login_success": MessageLookupByLibrary.simpleMessage("Login successful"),
     "logout": MessageLookupByLibrary.simpleMessage("Logout"),
     "logout_confirm": MessageLookupByLibrary.simpleMessage(
       "Are you sure you want to log out?",
@@ -205,6 +206,9 @@ class MessageLookup extends MessageLookupByLibrary {
       "Are you sure you want to transfer to another workshop?",
     ),
     "usedOil": MessageLookupByLibrary.simpleMessage("Used Oil"),
+    "user_not_found": MessageLookupByLibrary.simpleMessage(
+      "This user is not registered, please contact the workshop",
+    ),
     "viewMaintenanceHistory": MessageLookupByLibrary.simpleMessage(
       "عرض سجل الصيانة",
     ),
@@ -226,6 +230,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "workshop_transfer_title": MessageLookupByLibrary.simpleMessage(
       "Workshop Transfer",
+    ),
+    "wrong_credentials": MessageLookupByLibrary.simpleMessage(
+      "Incorrect phone number or password",
     ),
     "yes": MessageLookupByLibrary.simpleMessage("Yes"),
   };
