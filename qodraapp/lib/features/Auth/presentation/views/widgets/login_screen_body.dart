@@ -3,6 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:modal_progress_hud_nsn/modal_progress_hud_nsn.dart';
 import 'package:qodraapp/core/functions/error_bar_function.dart';
 import 'package:qodraapp/core/functions/success_bar_function.dart';
+import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/features/Auth/presentation/manager/cubits/auth_cubit/auth_cubit.dart';
 import 'package:qodraapp/features/Auth/presentation/manager/cubits/auth_cubit/auth_sates.dart';
 import 'package:qodraapp/features/Auth/presentation/views/widgets/login_form.dart';
@@ -46,6 +47,7 @@ class _LoginViewBodyState extends State<LoginViewBody> {
             isLoading = false ;
           });
           buildSuccessBar(context, S.of(context).login_success);
+          Navigator.pushNamed(context, RoutesName.homeScreen);
         }
       },
       builder: (context, state) {
