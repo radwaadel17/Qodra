@@ -17,6 +17,16 @@ class LoginViewBody extends StatefulWidget {
 
 class _LoginViewBodyState extends State<LoginViewBody> {
   bool isLoading = false;
+    String getErrorMessage(String errorMessage, BuildContext context) {
+    switch (errorMessage) {
+      case 'phone or number':
+        return S.of(context).wrong_credentials;
+      case 'user not found':
+        return S.of(context).user_not_found;
+      default:
+        return errorMessage;    
+    }
+  }
   @override
   Widget build(BuildContext context) {
     return BlocConsumer<AuthCubit, AuthSates>(
@@ -29,7 +39,7 @@ class _LoginViewBodyState extends State<LoginViewBody> {
            setState(() {
             isLoading = false ;
           });
-          final String msg = state.errorMessage == 'phone or number' ? S.of(context).wrong_credentials : S.of(context).user_not_found; 
+          final String msg =  getErrorMessage(state.errorMessage, context);
           buildErrorBar(context, msg);
         } else {
           setState(() {

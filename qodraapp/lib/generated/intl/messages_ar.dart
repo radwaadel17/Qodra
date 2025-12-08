@@ -47,6 +47,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "Password": MessageLookupByLibrary.simpleMessage("كلمة السر"),
     "ServiceHistory": MessageLookupByLibrary.simpleMessage("سجل الخدمات"),
     "ViewAll": MessageLookupByLibrary.simpleMessage("عرض الكل"),
+    "account_exists": MessageLookupByLibrary.simpleMessage(
+      "الحساب موجود بالفعل",
+    ),
     "address": MessageLookupByLibrary.simpleMessage("العنوان"),
     "alerts": MessageLookupByLibrary.simpleMessage("تنبيهات"),
     "all": MessageLookupByLibrary.simpleMessage("الكل"),
@@ -72,6 +75,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "availableServices": MessageLookupByLibrary.simpleMessage(
       "الخدمات المتوفرة",
     ),
+    "bad_certificate": MessageLookupByLibrary.simpleMessage(
+      "شهادة غير صالحة من خادم الـ API",
+    ),
+    "bad_response": MessageLookupByLibrary.simpleMessage(
+      "البريد الإلكتروني أو كلمة المرور غير صحيحة",
+    ),
     "call": MessageLookupByLibrary.simpleMessage("اتصال"),
     "cancel_order": MessageLookupByLibrary.simpleMessage("إلغاء الطلب"),
     "cancel_transfer_warning": MessageLookupByLibrary.simpleMessage(
@@ -82,6 +91,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "closedNow": MessageLookupByLibrary.simpleMessage("مغلق الآن"),
     "confirm": MessageLookupByLibrary.simpleMessage("تأكيد رمز التحقق"),
     "confirmPassword": MessageLookupByLibrary.simpleMessage("تأكيد كلمة السر"),
+    "connection_error": MessageLookupByLibrary.simpleMessage(
+      "خطأ في الاتصال، يرجى المحاولة مرة أخرى",
+    ),
+    "connection_timeout": MessageLookupByLibrary.simpleMessage(
+      "انتهت مهلة الاتصال بخادم الـ API",
+    ),
     "contact_support": MessageLookupByLibrary.simpleMessage(
       "للتواصل مع الدعم الفني",
     ),
@@ -100,9 +115,15 @@ class MessageLookup extends MessageLookupByLibrary {
       "هل نسيت كلمة السر؟",
     ),
     "from_workshop": MessageLookupByLibrary.simpleMessage("النقل من ورشة"),
+    "general_server_error": MessageLookupByLibrary.simpleMessage(
+      "عذراً، حدث خطأ ما، يرجى المحاولة مرة أخرى",
+    ),
     "home": MessageLookupByLibrary.simpleMessage("الرئيسية"),
     "input_placeholder": MessageLookupByLibrary.simpleMessage(
       "اكتب سؤالك هنا ....",
+    ),
+    "internal_server_error": MessageLookupByLibrary.simpleMessage(
+      "خطأ في الخادم، يرجى المحاولة لاحقًا",
     ),
     "kilometersCount": MessageLookupByLibrary.simpleMessage("عدد الكيلومترات"),
     "language": MessageLookupByLibrary.simpleMessage("اللغة"),
@@ -139,6 +160,9 @@ class MessageLookup extends MessageLookupByLibrary {
       " تواصل مع الورشة لتسجيلك في النظام",
     ),
     "noAccountTitle": MessageLookupByLibrary.simpleMessage("ليس لديك حساب؟"),
+    "no_internet": MessageLookupByLibrary.simpleMessage(
+      "لا يوجد اتصال بالإنترنت",
+    ),
     "notification_sound": MessageLookupByLibrary.simpleMessage(
       "تذكيرات الصيانة",
     ),
@@ -164,7 +188,13 @@ class MessageLookup extends MessageLookupByLibrary {
     "reason_placeholder": MessageLookupByLibrary.simpleMessage(
       "قم بإدخال سبب طلب النقل ..",
     ),
+    "receive_timeout": MessageLookupByLibrary.simpleMessage(
+      "انتهت مهلة استقبال البيانات من خادم الـ API",
+    ),
     "reenterCode": MessageLookupByLibrary.simpleMessage("إعادة إرسال الرمز"),
+    "request_cancelled": MessageLookupByLibrary.simpleMessage(
+      "تم إلغاء الطلب إلى خادم الـ API",
+    ),
     "requiredField": MessageLookupByLibrary.simpleMessage("هذا الحقل مطلوب"),
     "resendCodeAfter40Seconds": m2,
     "resend_request": MessageLookupByLibrary.simpleMessage("إعادة إرسال الطلب"),
@@ -173,6 +203,9 @@ class MessageLookup extends MessageLookupByLibrary {
       "ابحث بكود الورشة الفريد انظر إليها",
     ),
     "sendCode": MessageLookupByLibrary.simpleMessage("إرسال الرمز"),
+    "send_timeout": MessageLookupByLibrary.simpleMessage(
+      "انتهت مهلة إرسال البيانات إلى خادم الـ API",
+    ),
     "settings": MessageLookupByLibrary.simpleMessage("الإعدادات"),
     "smartAssistant": MessageLookupByLibrary.simpleMessage("المساعد الذكي"),
     "special_offers": MessageLookupByLibrary.simpleMessage("العروض والخصومات"),
@@ -199,6 +232,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "transfer_to": MessageLookupByLibrary.simpleMessage("إلى"),
     "transfer_warning": MessageLookupByLibrary.simpleMessage(
       "هل انت متأكد من النقل إلى ورشة اخرى؟",
+    ),
+    "unexpected_error": MessageLookupByLibrary.simpleMessage(
+      "حدث خطأ غير متوقع، يرجى المحاولة مرة أخرى",
     ),
     "usedOil": MessageLookupByLibrary.simpleMessage("الزيت المستخدم"),
     "user_not_found": MessageLookupByLibrary.simpleMessage(

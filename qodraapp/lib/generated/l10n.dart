@@ -979,6 +979,126 @@ class S {
       args: [],
     );
   }
+
+  /// `Connection timeout with API server`
+  String get connection_timeout {
+    return Intl.message(
+      'Connection timeout with API server',
+      name: 'connection_timeout',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Send timeout with API server`
+  String get send_timeout {
+    return Intl.message(
+      'Send timeout with API server',
+      name: 'send_timeout',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Receive timeout with API server`
+  String get receive_timeout {
+    return Intl.message(
+      'Receive timeout with API server',
+      name: 'receive_timeout',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Bad certificate with API server`
+  String get bad_certificate {
+    return Intl.message(
+      'Bad certificate with API server',
+      name: 'bad_certificate',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Invalid email or password`
+  String get bad_response {
+    return Intl.message(
+      'Invalid email or password',
+      name: 'bad_response',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Internal server error, please try later`
+  String get internal_server_error {
+    return Intl.message(
+      'Internal server error, please try later',
+      name: 'internal_server_error',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Account already exists`
+  String get account_exists {
+    return Intl.message(
+      'Account already exists',
+      name: 'account_exists',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Request to API server was cancelled`
+  String get request_cancelled {
+    return Intl.message(
+      'Request to API server was cancelled',
+      name: 'request_cancelled',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Connection error, please try again`
+  String get connection_error {
+    return Intl.message(
+      'Connection error, please try again',
+      name: 'connection_error',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `No internet connection`
+  String get no_internet {
+    return Intl.message(
+      'No internet connection',
+      name: 'no_internet',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Unexpected error, please try again`
+  String get unexpected_error {
+    return Intl.message(
+      'Unexpected error, please try again',
+      name: 'unexpected_error',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Oops, there was an error, please try again`
+  String get general_server_error {
+    return Intl.message(
+      'Oops, there was an error, please try again',
+      name: 'general_server_error',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

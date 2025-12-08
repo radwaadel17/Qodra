@@ -46,6 +46,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "Password": MessageLookupByLibrary.simpleMessage("Password"),
     "ServiceHistory": MessageLookupByLibrary.simpleMessage("Service History"),
     "ViewAll": MessageLookupByLibrary.simpleMessage("View All"),
+    "account_exists": MessageLookupByLibrary.simpleMessage(
+      "Account already exists",
+    ),
     "address": MessageLookupByLibrary.simpleMessage("Address"),
     "alerts": MessageLookupByLibrary.simpleMessage("Alerts"),
     "all": MessageLookupByLibrary.simpleMessage("All"),
@@ -71,6 +74,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "availableServices": MessageLookupByLibrary.simpleMessage(
       "Available Services",
     ),
+    "bad_certificate": MessageLookupByLibrary.simpleMessage(
+      "Bad certificate with API server",
+    ),
+    "bad_response": MessageLookupByLibrary.simpleMessage(
+      "Invalid email or password",
+    ),
     "call": MessageLookupByLibrary.simpleMessage("Call"),
     "cancel_order": MessageLookupByLibrary.simpleMessage("Cancel Request"),
     "cancel_transfer_warning": MessageLookupByLibrary.simpleMessage(
@@ -83,6 +92,12 @@ class MessageLookup extends MessageLookupByLibrary {
       "Confirm verification code",
     ),
     "confirmPassword": MessageLookupByLibrary.simpleMessage("Confirm Password"),
+    "connection_error": MessageLookupByLibrary.simpleMessage(
+      "Connection error, please try again",
+    ),
+    "connection_timeout": MessageLookupByLibrary.simpleMessage(
+      "Connection timeout with API server",
+    ),
     "contact_support": MessageLookupByLibrary.simpleMessage(
       "Contact Technical Support",
     ),
@@ -103,9 +118,15 @@ class MessageLookup extends MessageLookupByLibrary {
     "from_workshop": MessageLookupByLibrary.simpleMessage(
       "Transfer from workshop",
     ),
+    "general_server_error": MessageLookupByLibrary.simpleMessage(
+      "Oops, there was an error, please try again",
+    ),
     "home": MessageLookupByLibrary.simpleMessage("Home"),
     "input_placeholder": MessageLookupByLibrary.simpleMessage(
       "Type your question here...",
+    ),
+    "internal_server_error": MessageLookupByLibrary.simpleMessage(
+      "Internal server error, please try later",
     ),
     "kilometersCount": MessageLookupByLibrary.simpleMessage("Kilometers Count"),
     "language": MessageLookupByLibrary.simpleMessage("Language"),
@@ -140,6 +161,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "noAccountTitle": MessageLookupByLibrary.simpleMessage(
       "Don’t have an account? ",
     ),
+    "no_internet": MessageLookupByLibrary.simpleMessage(
+      "No internet connection",
+    ),
     "notification_sound": MessageLookupByLibrary.simpleMessage(
       "Maintenance Reminders",
     ),
@@ -165,7 +189,13 @@ class MessageLookup extends MessageLookupByLibrary {
     "reason_placeholder": MessageLookupByLibrary.simpleMessage(
       "Enter the reason for the transfer request...",
     ),
+    "receive_timeout": MessageLookupByLibrary.simpleMessage(
+      "Receive timeout with API server",
+    ),
     "reenterCode": MessageLookupByLibrary.simpleMessage("Re-Send Code"),
+    "request_cancelled": MessageLookupByLibrary.simpleMessage(
+      "Request to API server was cancelled",
+    ),
     "requiredField": MessageLookupByLibrary.simpleMessage(
       "This field is required",
     ),
@@ -176,6 +206,9 @@ class MessageLookup extends MessageLookupByLibrary {
       "Search by unique workshop code, see it",
     ),
     "sendCode": MessageLookupByLibrary.simpleMessage("Send Code"),
+    "send_timeout": MessageLookupByLibrary.simpleMessage(
+      "Send timeout with API server",
+    ),
     "settings": MessageLookupByLibrary.simpleMessage("Settings"),
     "smartAssistant": MessageLookupByLibrary.simpleMessage("Smart Assistant"),
     "special_offers": MessageLookupByLibrary.simpleMessage(
@@ -204,6 +237,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "transfer_to": MessageLookupByLibrary.simpleMessage("To"),
     "transfer_warning": MessageLookupByLibrary.simpleMessage(
       "Are you sure you want to transfer to another workshop?",
+    ),
+    "unexpected_error": MessageLookupByLibrary.simpleMessage(
+      "Unexpected error, please try again",
     ),
     "usedOil": MessageLookupByLibrary.simpleMessage("Used Oil"),
     "user_not_found": MessageLookupByLibrary.simpleMessage(

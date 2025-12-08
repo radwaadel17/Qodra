@@ -3,6 +3,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/cubits/localization_cubit/localization_cubit.dart';
 import 'package:qodraapp/core/cubits/localization_cubit/localization_cubit_states.dart';
 import 'package:qodraapp/core/functions/show_warning_dialog.dart';
+import 'package:qodraapp/core/services/secure_prefs.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
@@ -59,6 +60,7 @@ class SettingsViewBody extends StatelessWidget {
                     text: S.of(context).logout,
                     onPressed: () {
                       logout(context);
+                      
                     },
                     isOutlined: true,
                   ),
@@ -89,6 +91,7 @@ class SettingsViewBody extends StatelessWidget {
       accept: () {
         Navigator.pushNamedAndRemoveUntil(
             context, RoutesName.signInScreen, (routes) => false);
+        SecurePrefs.clear();
       },
       txt: S.of(context).logout_confirm,
     );

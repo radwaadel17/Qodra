@@ -1,5 +1,5 @@
 import 'package:dio/dio.dart';
-import 'package:qodraapp/core/services/constants.dart';
+import 'package:qodraapp/core/utlis/constants.dart';
 
 class ApiServices {
   final Dio dio;
