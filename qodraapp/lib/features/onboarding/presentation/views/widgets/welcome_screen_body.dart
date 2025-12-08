@@ -19,7 +19,7 @@ class WelcomeViewBody extends StatefulWidget {
 }
 
 class _WelcomeViewBodyState extends State<WelcomeViewBody> {
-  bool? isArabic ;
+  bool? isArabic;
   @override
   Widget build(BuildContext context) {
     return SafeArea(
@@ -67,7 +67,7 @@ class _WelcomeViewBodyState extends State<WelcomeViewBody> {
                   text: 'العربية',
                   onPressed: () {
                     setState(() {
-                      isArabic = true ;
+                      isArabic = true;
                       SharedPrefs.setBool(arabicPrefsKey, true);
                     });
                   },
@@ -85,8 +85,6 @@ class _WelcomeViewBodyState extends State<WelcomeViewBody> {
                     isArabic = false;
                     SharedPrefs.setBool(arabicPrefsKey, false);
                     setState(() {});
-                    
-
                   },
                   isOutlined: true,
                   width: isArabic != null && isArabic == false ? 3 : 1,
@@ -97,13 +95,16 @@ class _WelcomeViewBodyState extends State<WelcomeViewBody> {
             CustomTextButton(
                 text: 'استمرار',
                 onPressed: () {
-                  if(isArabic == null ){
-                    buildErrorBar(context, 'يرجى اختيار اللغة أولاً — Please select a language first') ;
-                    return ;
+                  if (isArabic == null) {
+                    buildErrorBar(context,
+                        'يرجى اختيار اللغة أولاً — Please select a language first');
+                    return;
                   }
-                  String langType = isArabic == true ? 'ar' : 'en' ;
-                  BlocProvider.of<LocalizationCubit>(context).changeLan(Locale(langType));
-                  Navigator.pushReplacementNamed(context, RoutesName.signInScreen);
+                  String langType = isArabic == true ? 'ar' : 'en';
+                  BlocProvider.of<LocalizationCubit>(context)
+                      .changeLan(Locale(langType));
+                  Navigator.pushReplacementNamed(
+                      context, RoutesName.signInScreen);
                 })
           ],
         ),

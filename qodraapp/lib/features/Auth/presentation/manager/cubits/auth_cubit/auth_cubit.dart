@@ -8,8 +8,7 @@ class AuthCubit extends Cubit<AuthSates> {
   signIn({required String phoneNum, required String password}) async {
     emit(AuthLoading());
     var result = await authRepo.signIn(phoneNum: phoneNum, password: password);
-    result.fold((faluire){
-      
+    result.fold((faluire) {
       emit(AuthFaluire(errorMessage: faluire.errorMessage));
     }, (token) {
       emit(AuthSucsess(token: token));

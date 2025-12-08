@@ -51,8 +51,8 @@ class ServiceHistoryItem extends StatelessWidget {
                           serviceNum: serviceNum,
                           serviceEntity: serviceEntity,
                         ),
-                   PriceContainer(serviceEntity: serviceEntity) , 
-                   SizedBox(
+                  PriceContainer(serviceEntity: serviceEntity),
+                  SizedBox(
                     height: 16.h,
                   ),
                 ]),

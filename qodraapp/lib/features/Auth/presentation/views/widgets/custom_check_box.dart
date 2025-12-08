@@ -24,10 +24,14 @@ class CustomCheckBox extends StatelessWidget {
           maintainState: true,
           visible: checkBool,
           child: AnimatedOpacity(
-            opacity: checkBool==true ? 1.0 : 0.0,
-            duration:const Duration(milliseconds: 600),
-            child: Center(child:  Icon(
-              Icons.check , color: AppColors.green, size: 20.h,)),
+            opacity: checkBool == true ? 1.0 : 0.0,
+            duration: const Duration(milliseconds: 600),
+            child: Center(
+                child: Icon(
+              Icons.check,
+              color: AppColors.green,
+              size: 20.h,
+            )),
           )),
     );
   }

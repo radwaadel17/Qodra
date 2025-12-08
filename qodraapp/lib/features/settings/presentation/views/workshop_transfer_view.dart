@@ -6,8 +6,8 @@ class WorkShopTransferView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const  Scaffold(
-        body: WorkShopTransferViewBody(),
+    return const Scaffold(
+      body: WorkShopTransferViewBody(),
     );
   }
 }

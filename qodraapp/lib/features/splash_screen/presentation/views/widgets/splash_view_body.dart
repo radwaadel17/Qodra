@@ -34,7 +34,6 @@ class _SplashViewBodyState extends State<SplashViewBody>
     textController.dispose();
     textOpacityController.dispose();
     super.dispose();
-
   }
 
   @override
@@ -102,6 +101,7 @@ class _SplashViewBodyState extends State<SplashViewBody>
     textController.forward();
     textOpacityController.forward();
   }
+
   _navigate() async {
     await Future.delayed(const Duration(seconds: 5), () {
       Navigator.pushReplacementNamed(context, RoutesName.onboardingScreen);

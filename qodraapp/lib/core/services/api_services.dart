@@ -21,7 +21,7 @@ class ApiServices {
     Response response = await dio.post('$baseUrl$endPoint',
         data: isFormData ? FormData.fromMap(data) : data,
         queryParameters: queryParameters);
-    return response ; 
+    return response;
   }
 
   Future<Response> putData({
@@ -33,7 +33,7 @@ class ApiServices {
     Response response = await dio.put('$baseUrl$endPoint',
         data: isFormData ? FormData.fromMap(data) : data,
         queryParameters: queryParameters);
-    return response ; 
+    return response;
   }
 
   Future<Response> patchData({
@@ -45,7 +45,7 @@ class ApiServices {
     Response response = await dio.patch('$baseUrl$endPoint',
         data: isFormData ? FormData.fromMap(data) : data,
         queryParameters: queryParameters);
-    return response ; 
+    return response;
   }
 
   Future<Response> deleteData({
@@ -54,10 +54,6 @@ class ApiServices {
   }) async {
     Response response =
         await dio.delete('$baseUrl$endPoint', queryParameters: queryParameters);
-    return response ; 
+    return response;
   }
-
 }
-
-  
-

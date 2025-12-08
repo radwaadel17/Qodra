@@ -8,18 +8,19 @@ import 'package:qodraapp/features/chatbot/presentation/views/widgets/ai_photo.da
 
 class AiBubble extends StatefulWidget {
   const AiBubble({super.key, required this.msg});
-  final String msg ; 
+  final String msg;
   @override
   State<AiBubble> createState() => _AiBubbleState();
 }
 
 class _AiBubbleState extends State<AiBubble> {
-  late bool isArabic ; 
+  late bool isArabic;
   @override
   void initState() {
     isArabic = SharedPrefs.getBool(arabicPrefsKey);
     super.initState();
   }
+
   @override
   Widget build(BuildContext context) {
     return Column(
@@ -29,11 +30,16 @@ class _AiBubbleState extends State<AiBubble> {
           child: Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-             const ChatPhoto(img: Assets.imagesAi,),
-             Expanded(child: Align
-             (
-              alignment: AlignmentDirectional.topStart,
-              child: CustomBubble(isArabic: isArabic , message: widget.msg, isUser: false)))
+              const ChatPhoto(
+                img: Assets.imagesAi,
+              ),
+              Expanded(
+                  child: Align(
+                      alignment: AlignmentDirectional.topStart,
+                      child: CustomBubble(
+                          isArabic: isArabic,
+                          message: widget.msg,
+                          isUser: false)))
             ],
           ),
         ),
@@ -41,6 +47,3 @@ class _AiBubbleState extends State<AiBubble> {
     );
   }
 }
-
-
-

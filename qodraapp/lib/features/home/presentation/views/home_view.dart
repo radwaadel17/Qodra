@@ -51,14 +51,15 @@ class _HomeViewState extends State<HomeView> {
       ),
     );
   }
- // ---------------------------------------------
+
+  // ---------------------------------------------
   Future<bool> navLogic() async {
-      if (isSelected == 0) {
-        SystemNavigator.pop();
-      } else {
-        isSelected = 0;
-        setState(() {});
-      }
-      return false;
+    if (isSelected == 0) {
+      SystemNavigator.pop();
+    } else {
+      isSelected = 0;
+      setState(() {});
     }
+    return false;
+  }
 }

@@ -12,7 +12,7 @@ class NavBarEntity {
       required this.inactiveIcon});
 }
 
- List<NavBarEntity> getNavBarItems(BuildContext context) {
+List<NavBarEntity> getNavBarItems(BuildContext context) {
   return [
     NavBarEntity(
       title: S.of(context).home,
@@ -24,7 +24,7 @@ class NavBarEntity {
       activeIcon: Assets.imagesNotificationsActive,
       inactiveIcon: Assets.imagesNotificationsInactive,
     ),
-     NavBarEntity(
+    NavBarEntity(
       title: S.of(context).smartAssistant,
       activeIcon: Assets.imagesChatActive,
       inactiveIcon: Assets.imagesChatInactive,
@@ -34,6 +34,5 @@ class NavBarEntity {
       activeIcon: Assets.imagesSettingsActive,
       inactiveIcon: Assets.imagesSettingsInactive,
     ),
-   
   ];
 }

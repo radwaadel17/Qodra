@@ -17,7 +17,7 @@ class NameAndOpeningRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 16.w , vertical: 16.h),
+      padding: EdgeInsets.symmetric(horizontal: 16.w, vertical: 16.h),
       child: Row(
         children: [
           SizedBox(
@@ -48,7 +48,9 @@ class NameAndOpeningRow extends StatelessWidget {
                       width: 5.w,
                     ),
                     Text(
-                      isOpenNow ? S.of(context).openNow : S.of(context).closedNow,
+                      isOpenNow
+                          ? S.of(context).openNow
+                          : S.of(context).closedNow,
                       style: AppTextStyles.text12Regular
                           .copyWith(color: AppColors.darkGray),
                     )

@@ -5,9 +5,10 @@ import 'package:qodraapp/core/utlis/app_text_styles.dart';
 
 class CarName extends StatelessWidget {
   const CarName({
-    super.key, required this.txt,
+    super.key,
+    required this.txt,
   });
-   final String txt ; 
+  final String txt;
 
   @override
   Widget build(BuildContext context) {
@@ -15,7 +16,7 @@ class CarName extends StatelessWidget {
       children: [
         Expanded(
           child: Text(
-           txt,
+            txt,
             style: AppTextStyles.text16Medium,
           ),
         ),

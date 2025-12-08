@@ -19,9 +19,12 @@ class _WorkShopTransferViewBodyState extends State<WorkShopTransferViewBody> {
     return SingleChildScrollView(
       child: Column(
         children: [
-          CustomAppBar(txt: S.of(context).workshop_transfer_title , onTap: (){
-            Navigator.pop(context);
-          },),
+          CustomAppBar(
+            txt: S.of(context).workshop_transfer_title,
+            onTap: () {
+              Navigator.pop(context);
+            },
+          ),
           const WorkshopTransferDesc(),
           SizedBox(
             height: 16.h,
@@ -32,5 +35,3 @@ class _WorkShopTransferViewBodyState extends State<WorkShopTransferViewBody> {
     );
   }
 }
-
-

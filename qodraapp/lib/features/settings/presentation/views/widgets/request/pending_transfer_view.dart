@@ -16,7 +16,7 @@ import 'package:qodraapp/generated/l10n.dart';
 
 class PendingTransferViewBody extends StatelessWidget {
   const PendingTransferViewBody({super.key});
-  
+
   @override
   Widget build(BuildContext context) {
     final EdgeInsets edgeInsets =
@@ -26,8 +26,16 @@ class PendingTransferViewBody extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          CustomAppBar(txt: S.of(context).workshop_transfer, onTap: () { cancelOrder(context); },),
-           RequestText(color: AppColors.yellow, txt:S.of(context).order_review_message, border: null,
+          CustomAppBar(
+            txt: S.of(context).workshop_transfer,
+            onTap: () {
+              cancelOrder(context);
+            },
+          ),
+          RequestText(
+            color: AppColors.yellow,
+            txt: S.of(context).order_review_message,
+            border: null,
           ),
           Padding(
             padding: edgeInsets,
@@ -60,9 +68,11 @@ class PendingTransferViewBody extends StatelessWidget {
           ),
           Padding(
             padding: edgeInsets,
-            child: CustomTextButton(text: S.of(context).cancel_order, onPressed: () {
-            cancelOrder(context);
-            }),
+            child: CustomTextButton(
+                text: S.of(context).cancel_order,
+                onPressed: () {
+                  cancelOrder(context);
+                }),
           ),
           const SupportContactWidget(),
           SizedBox(
@@ -72,21 +82,19 @@ class PendingTransferViewBody extends StatelessWidget {
       ),
     );
   }
+
   //-----------------------------------------------------------
-  void cancelOrder(BuildContext context){
-     showWarningDialog(context, accept: (){
-              Navigator.pop(context);
-              showSuccessDialog(context, accept: (){
-               Navigator.pop(context); // بقفل الدايلوج
-               Navigator.pop(context);
-               Navigator.pop(context);
-               Navigator.pushReplacementNamed(context, RoutesName.workShopTransfer); 
-              }, txt: S.of(context).transfer_cancelled_success);
-              }, reject: (){
-                Navigator.pop(context);
-              }, txt: S.of(context).cancel_transfer_warning);
+  void cancelOrder(BuildContext context) {
+    showWarningDialog(context, accept: () {
+      Navigator.pop(context);
+      showSuccessDialog(context, accept: () {
+        Navigator.pop(context); // بقفل الدايلوج
+        Navigator.pop(context);
+        Navigator.pop(context);
+        Navigator.pushReplacementNamed(context, RoutesName.workShopTransfer);
+      }, txt: S.of(context).transfer_cancelled_success);
+    }, reject: () {
+      Navigator.pop(context);
+    }, txt: S.of(context).cancel_transfer_warning);
   }
 }
-
-
-

@@ -18,30 +18,49 @@ class LatestServices extends StatelessWidget {
       child: Container(
         decoration: BoxDecoration(
           color: AppColors.white,
-          boxShadow: const [AppShadows.dropShadow] , 
-          borderRadius: BorderRadius.circular(10.r) , 
-      
+          boxShadow: const [AppShadows.dropShadow],
+          borderRadius: BorderRadius.circular(10.r),
         ),
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
             Padding(
-              padding:  EdgeInsets.symmetric(horizontal: 16.w , vertical: 16.h),
+              padding: EdgeInsets.symmetric(horizontal: 16.w, vertical: 16.h),
               child: Row(
                 children: [
-                  Text(S.of(context).LatestServices ,  style: AppTextStyles.text16Medium,) , 
-                  const Spacer() , 
+                  Text(
+                    S.of(context).LatestServices,
+                    style: AppTextStyles.text16Medium,
+                  ),
+                  const Spacer(),
                   GestureDetector(
-                    onTap: () => Navigator.pushNamed(context, RoutesName.servicesHistoryScreen),
-                    child: Text(S.of(context).ViewAll , style: AppTextStyles.text14Medium.copyWith(color: AppColors.main),)) , 
-                 ],
+                      onTap: () => Navigator.pushNamed(
+                          context, RoutesName.servicesHistoryScreen),
+                      child: Text(
+                        S.of(context).ViewAll,
+                        style: AppTextStyles.text14Medium
+                            .copyWith(color: AppColors.main),
+                      )),
+                ],
               ),
             ),
-               SizedBox(height: 16.h,) ,
-               const LastVisitSummaryContainer(serviceInfo: 'تغيير زيت كامل + فلتر' , price: '150 ر.س' , dateOfService: '10/10/2022') , 
-               SizedBox(height: 16.h,) ,
-               const LastVisitSummaryContainer(serviceInfo: 'تغيير زيت كامل + فلتر' , price: '150 ر.س' , dateOfService: '10/10/2022')  ,
-               SizedBox(height: 16.h,) ,
+            SizedBox(
+              height: 16.h,
+            ),
+            const LastVisitSummaryContainer(
+                serviceInfo: 'تغيير زيت كامل + فلتر',
+                price: '150 ر.س',
+                dateOfService: '10/10/2022'),
+            SizedBox(
+              height: 16.h,
+            ),
+            const LastVisitSummaryContainer(
+                serviceInfo: 'تغيير زيت كامل + فلتر',
+                price: '150 ر.س',
+                dateOfService: '10/10/2022'),
+            SizedBox(
+              height: 16.h,
+            ),
           ],
         ),
       ),

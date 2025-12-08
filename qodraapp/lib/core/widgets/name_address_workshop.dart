@@ -7,33 +7,44 @@ import 'package:qodraapp/core/utlis/app_text_styles.dart';
 
 class NameAndAdressOfWorkShop extends StatelessWidget {
   const NameAndAdressOfWorkShop({
-    super.key, required this.name, required this.address,
+    super.key,
+    required this.name,
+    required this.address,
   });
- final String name ;
- final String address ; 
+  final String name;
+  final String address;
   @override
   Widget build(BuildContext context) {
     return Expanded(
       child: Column(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.start,
-               
         children: [
-         Text(
-          overflow: TextOverflow.ellipsis,
-          maxLines: 1,
-          name , style: AppTextStyles.text16Medium,) ,
-         SizedBox(height: 16.h,),
-         Row(
-          children: [
-            SvgPicture.asset(Assets.imagesLocationIcon) , 
-             SizedBox(width: 5.w,),
-            Expanded(child: Text(
-              maxLines: 1 , 
-              overflow: TextOverflow.ellipsis , 
-              address , style: AppTextStyles.text12Regular.copyWith(color: AppColors.darkGray),)) ,
-          ],
-         ) , 
+          Text(
+            overflow: TextOverflow.ellipsis,
+            maxLines: 1,
+            name,
+            style: AppTextStyles.text16Medium,
+          ),
+          SizedBox(
+            height: 16.h,
+          ),
+          Row(
+            children: [
+              SvgPicture.asset(Assets.imagesLocationIcon),
+              SizedBox(
+                width: 5.w,
+              ),
+              Expanded(
+                  child: Text(
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                address,
+                style: AppTextStyles.text12Regular
+                    .copyWith(color: AppColors.darkGray),
+              )),
+            ],
+          ),
         ],
       ),
     );

@@ -18,7 +18,7 @@ class RulesOfPasswordContainer extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: edgeInsets , 
+      padding: edgeInsets,
       child: Container(
         decoration: BoxDecoration(
           color: AppColors.white,

@@ -4,8 +4,8 @@ import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_shadow.dart';
 
 class SquareContainerCode extends StatelessWidget {
-  const SquareContainerCode({super.key,  required this.textEditingController});
-  final TextEditingController textEditingController ; 
+  const SquareContainerCode({super.key, required this.textEditingController});
+  final TextEditingController textEditingController;
   @override
   Widget build(BuildContext context) {
     return Container(
@@ -17,7 +17,7 @@ class SquareContainerCode extends StatelessWidget {
         boxShadow: const [AppShadows.dropShadow],
       ),
       child: TextField(
-        controller: textEditingController ,
+        controller: textEditingController,
         textAlign: TextAlign.center,
         keyboardType: TextInputType.number,
         decoration: const InputDecoration(

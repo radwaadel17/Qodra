@@ -19,7 +19,7 @@ class _ChatBotViewBodyState extends State<ChatBotViewBody> {
             'أهلاً بيك! أنا مساعدك الذكي، جاهز أجاوبك على كل الأسئلة المهمة عن سيارتك وخدمات الورشة. مرحبًا! اسألني عن الصيانة، المواعيد، أو العروض المتاحة، وأنا هجاوبك فورًا'),
     UserBubble(
       msg: 'ما افضل نوع زيت',
-    ) ,
+    ),
   ];
   @override
   Widget build(BuildContext context) {

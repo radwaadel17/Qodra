@@ -18,12 +18,13 @@ class TextSpanLogIn extends StatelessWidget {
         textAlign: TextAlign.center,
         TextSpan(
             text: S.of(context).noAccountTitle,
-            style: AppTextStyles.text12Regular.copyWith(color: AppColors.main , height: 1.3.h),
+            style: AppTextStyles.text12Regular
+                .copyWith(color: AppColors.main, height: 1.3.h),
             children: [
               TextSpan(
                 text: S.of(context).noAccountAction,
                 style: AppTextStyles.text12Regular
-                    .copyWith(color: AppColors.black , height: 1.3.h),
+                    .copyWith(color: AppColors.black, height: 1.3.h),
               )
             ]),
       ),

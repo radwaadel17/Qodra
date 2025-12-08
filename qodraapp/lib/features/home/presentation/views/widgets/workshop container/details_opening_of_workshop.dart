@@ -31,7 +31,7 @@ class DetailsAndOpeninigOfWorkshop extends StatelessWidget {
               ),
               Text(
                 overflow: TextOverflow.ellipsis,
-                maxLines: 1 ,
+                maxLines: 1,
                 isOpen ? S.of(context).openNow : S.of(context).closedNow,
                 style: AppTextStyles.text12Regular,
               )

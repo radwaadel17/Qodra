@@ -18,33 +18,34 @@ class LoginViewBody extends StatefulWidget {
 
 class _LoginViewBodyState extends State<LoginViewBody> {
   bool isLoading = false;
-    String getErrorMessage(String errorMessage, BuildContext context) {
+  String getErrorMessage(String errorMessage, BuildContext context) {
     switch (errorMessage) {
       case 'phone or number':
         return S.of(context).wrong_credentials;
       case 'user not found':
         return S.of(context).user_not_found;
       default:
-        return errorMessage;    
+        return errorMessage;
     }
   }
+
   @override
   Widget build(BuildContext context) {
     return BlocConsumer<AuthCubit, AuthSates>(
       listener: (context, state) {
         if (state is AuthLoading) {
           setState(() {
-            isLoading = true; 
+            isLoading = true;
           });
         } else if (state is AuthFaluire) {
-           setState(() {
-            isLoading = false ;
+          setState(() {
+            isLoading = false;
           });
-          final String msg =  getErrorMessage(state.errorMessage, context);
+          final String msg = getErrorMessage(state.errorMessage, context);
           buildErrorBar(context, msg);
         } else {
           setState(() {
-            isLoading = false ;
+            isLoading = false;
           });
           buildSuccessBar(context, S.of(context).login_success);
           Navigator.pushNamed(context, RoutesName.homeScreen);
@@ -53,11 +54,9 @@ class _LoginViewBodyState extends State<LoginViewBody> {
       builder: (context, state) {
         return ModalProgressHUD(
           inAsyncCall: isLoading,
-          child: const SingleChildScrollView(child: 
-           LoginForm()),
+          child: const SingleChildScrollView(child: LoginForm()),
         );
       },
     );
   }
 }
-

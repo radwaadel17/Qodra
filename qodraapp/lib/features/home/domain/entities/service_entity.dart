@@ -3,12 +3,12 @@ class ServiceEntity {
   final String oilType;
   final String kilometers;
   final String dateOfService;
-  final String title; 
-  final String carName ; 
-  final double price ; 
+  final String title;
+  final String carName;
+  final double price;
 
   ServiceEntity({
-    required this.price , 
+    required this.price,
     required this.carName,
     required this.title,
     required this.changeOil,

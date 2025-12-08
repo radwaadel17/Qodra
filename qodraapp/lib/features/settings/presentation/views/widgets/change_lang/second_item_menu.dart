@@ -28,13 +28,13 @@ class SecondItemMenu extends StatelessWidget {
         GestureDetector(
             onTap: onTap,
             child: Padding(
-              padding:  EdgeInsets.symmetric(horizontal: 8.w),
+              padding: EdgeInsets.symmetric(horizontal: 8.w),
               child: Text(
                 lang,
                 style: AppTextStyles.text14Medium,
               ),
             )),
-         SizedBox(
+        SizedBox(
           height: 5.h,
         ),
       ],

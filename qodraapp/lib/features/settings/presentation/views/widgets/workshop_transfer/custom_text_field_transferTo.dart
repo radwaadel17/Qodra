@@ -12,14 +12,15 @@ class CustomTextFieldTransfer extends StatefulWidget {
     this.suffixImage,
     this.textEditingController,
     this.onChanged,
-    this.edgeInsets, required this.maxLines,
+    this.edgeInsets,
+    required this.maxLines,
   });
   final String txt;
   final String? suffixImage;
   final TextEditingController? textEditingController;
   final void Function(String)? onChanged;
   final EdgeInsets? edgeInsets;
-  final int maxLines ; 
+  final int maxLines;
   @override
   State<CustomTextFieldTransfer> createState() =>
       _CustomTextFieldTransferState();
@@ -45,35 +46,35 @@ class _CustomTextFieldTransferState extends State<CustomTextFieldTransfer> {
         },
         onChanged: widget.onChanged,
         decoration: InputDecoration(
-            contentPadding: widget.edgeInsets ?? EdgeInsets.all(8.r),
-            hintText: widget.txt,
-            suffixIconConstraints: BoxConstraints(
-              maxHeight: 40.h,
-              maxWidth: 40.w,
-            ),
-            suffixIcon: widget.suffixImage == null
-                ? null
-                : SizedBox(
-                    height: 27.h,
-                    width: 27.w,
-                    child: Padding(
-                      padding: EdgeInsets.symmetric(horizontal: 5.w),
-                      child: SvgPicture.asset(
-                        widget.suffixImage!,
-                        fit: BoxFit.contain,
-                      ),
+          contentPadding: widget.edgeInsets ?? EdgeInsets.all(8.r),
+          hintText: widget.txt,
+          suffixIconConstraints: BoxConstraints(
+            maxHeight: 40.h,
+            maxWidth: 40.w,
+          ),
+          suffixIcon: widget.suffixImage == null
+              ? null
+              : SizedBox(
+                  height: 27.h,
+                  width: 27.w,
+                  child: Padding(
+                    padding: EdgeInsets.symmetric(horizontal: 5.w),
+                    child: SvgPicture.asset(
+                      widget.suffixImage!,
+                      fit: BoxFit.contain,
                     ),
                   ),
-            hintStyle: AppTextStyles.text14Regular,
-            enabledBorder: styleTextField(),
-            focusedBorder: styleTextField(),
-            disabledBorder: styleTextField(),
-            errorBorder: styleTextFieldError(),
-            focusedErrorBorder: styleTextFieldError(),
-            errorStyle: AppTextStyles.text12Regular ,
-            
-            //
-            ),
+                ),
+          hintStyle: AppTextStyles.text14Regular,
+          enabledBorder: styleTextField(),
+          focusedBorder: styleTextField(),
+          disabledBorder: styleTextField(),
+          errorBorder: styleTextFieldError(),
+          focusedErrorBorder: styleTextFieldError(),
+          errorStyle: AppTextStyles.text12Regular,
+
+          //
+        ),
       ),
     );
   }

@@ -44,7 +44,7 @@ class _CustomBubbleState extends State<CustomBubble> {
                 spreadRadius: 0,
               ),
             ],
-             borderRadius: _getBorderRadius(),
+            borderRadius: _getBorderRadius(),
           ),
           child: Text(
             widget.message,
@@ -52,43 +52,43 @@ class _CustomBubbleState extends State<CustomBubble> {
           ),
         ));
   }
+
   //-------------------------------------------------------------
   BorderRadius _getBorderRadius() {
-  final normal = Radius.circular(10.r);
-  final small  = Radius.circular(0.r);
-  if (widget.isUser) {
-    if (widget.isArabic) {
-      return BorderRadius.only(
-        topLeft: small,
-        topRight: normal,
-        bottomLeft: normal,
-        bottomRight: normal,
-      );
+    final normal = Radius.circular(10.r);
+    final small = Radius.circular(0.r);
+    if (widget.isUser) {
+      if (widget.isArabic) {
+        return BorderRadius.only(
+          topLeft: small,
+          topRight: normal,
+          bottomLeft: normal,
+          bottomRight: normal,
+        );
+      } else {
+        return BorderRadius.only(
+          topLeft: normal,
+          topRight: small,
+          bottomLeft: normal,
+          bottomRight: normal,
+        );
+      }
     } else {
-      return BorderRadius.only(
-        topLeft: normal,
-        topRight: small,
-        bottomLeft: normal,
-        bottomRight: normal,
-      );
+      if (widget.isArabic) {
+        return BorderRadius.only(
+          topLeft: normal,
+          topRight: small,
+          bottomLeft: normal,
+          bottomRight: normal,
+        );
+      } else {
+        return BorderRadius.only(
+          topLeft: small,
+          topRight: normal,
+          bottomLeft: normal,
+          bottomRight: normal,
+        );
+      }
     }
   }
-  else {
-    if (widget.isArabic) {
-      return BorderRadius.only(
-        topLeft: normal,
-        topRight: small,
-        bottomLeft: normal,
-        bottomRight: normal,
-      );
-    } else {
-      return BorderRadius.only(
-        topLeft: small,
-        topRight: normal,
-        bottomLeft: normal,
-        bottomRight: normal,
-      );
-    }
-  }
-}
 }

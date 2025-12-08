@@ -5,13 +5,14 @@ import 'package:qodraapp/core/utlis/app_shadow.dart';
 import 'package:qodraapp/features/settings/presentation/views/widgets/notification_settings_row.dart';
 import 'package:qodraapp/features/settings/presentation/views/widgets/notification_settings_tittle.dart';
 import 'package:qodraapp/generated/l10n.dart';
+
 class NotificationSettingsContainer extends StatelessWidget {
   const NotificationSettingsContainer({super.key});
 
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 16.w , vertical: 8.h ) ,
+      padding: EdgeInsets.symmetric(horizontal: 16.w, vertical: 8.h),
       child: Container(
         decoration: BoxDecoration(
           color: AppColors.white,

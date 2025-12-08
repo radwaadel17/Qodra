@@ -4,7 +4,8 @@ import 'package:qodraapp/core/utlis/app_text_styles.dart';
 
 class SkipText extends StatelessWidget {
   const SkipText({
-    super.key, this.onTap,
+    super.key,
+    this.onTap,
   });
   final void Function()? onTap;
   @override

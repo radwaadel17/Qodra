@@ -14,7 +14,7 @@ class ResendCodeText extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: edgeInsets , 
+      padding: edgeInsets,
       child: Align(
           alignment: AlignmentDirectional.topEnd,
           child: Text(

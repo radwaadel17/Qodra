@@ -4,22 +4,19 @@ import 'package:qodraapp/core/utlis/app_text_styles.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 class DetalisText extends StatelessWidget {
-  const DetalisText({
-    super.key, this.onTap,required  this.mainAxisAlignment
-  });
-  final void Function()? onTap ; 
-  final MainAxisAlignment mainAxisAlignment ; 
+  const DetalisText({super.key, this.onTap, required this.mainAxisAlignment});
+  final void Function()? onTap;
+  final MainAxisAlignment mainAxisAlignment;
   @override
   Widget build(BuildContext context) {
     return Row(
       mainAxisAlignment: mainAxisAlignment,
       children: [
         GestureDetector(
-          onTap: onTap ,
+          onTap: onTap,
           child: Text(
             S.of(context).details,
-            style: AppTextStyles.text12Regular
-                .copyWith(color: AppColors.main),
+            style: AppTextStyles.text12Regular.copyWith(color: AppColors.main),
           ),
         ),
       ],
