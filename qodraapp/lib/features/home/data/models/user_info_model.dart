@@ -15,6 +15,7 @@ class UserInfoModel {
 		required  this.rankId, 
 	});
 
+
 	@override
 	String toString() {
 		return '(name: $name, email: $email, phone: $phone, whats: $whats, notes: $notes, rankId: $rankId)';
