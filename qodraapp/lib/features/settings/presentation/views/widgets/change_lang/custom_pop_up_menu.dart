@@ -30,7 +30,7 @@ class _CustomPopUpMenuState extends State<CustomPopUpMenu> {
     txt2 = isArabic ? "English" : "العربية";
     super.initState();
   }
- 
+
   @override
   Widget build(BuildContext context) {
     return Container(
@@ -70,15 +70,16 @@ class _CustomPopUpMenuState extends State<CustomPopUpMenu> {
       ),
     );
   }
-   void changeText() {
-   String tmp = txt2;
-   type = txt2 == "العربية" ? "ar" : "en" ;
-   txt2 = txt1;
-   txt1 = tmp;
+
+  void changeText() {
+    String tmp = txt2;
+    type = txt2 == "العربية" ? "ar" : "en";
+    txt2 = txt1;
+    txt1 = tmp;
   }
+
   void changeLang() {
     SharedPrefs.setBool(arabicPrefsKey, type == "ar");
-     BlocProvider.of<LocalizationCubit>(context)
-                      .changeLan(Locale(type));
+    BlocProvider.of<LocalizationCubit>(context).changeLan(Locale(type));
   }
 }

@@ -14,7 +14,12 @@ class CarDetailsViewBody extends StatelessWidget {
       physics: const BouncingScrollPhysics(),
       child: Column(
         children: [
-          CustomAppBar(txt: S.of(context).CarDetailsScreenTitle, onTap: () { Navigator.pop(context); },),
+          CustomAppBar(
+            txt: S.of(context).CarDetailsScreenTitle,
+            onTap: () {
+              Navigator.pop(context);
+            },
+          ),
           ListView.builder(
               shrinkWrap: true,
               physics: const NeverScrollableScrollPhysics(),

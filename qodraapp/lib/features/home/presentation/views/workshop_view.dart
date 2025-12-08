@@ -8,6 +8,6 @@ class WorkShopView extends StatelessWidget {
   Widget build(BuildContext context) {
     return const Scaffold(
       body: WorkShopViewBody(),
-    ) ;
+    );
   }
 }

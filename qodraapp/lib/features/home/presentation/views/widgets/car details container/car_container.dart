@@ -33,24 +33,28 @@ class CarContainer extends StatelessWidget {
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-             const  CarName(txt:' تويوتا كورولا',),
+              const CarName(
+                txt: ' تويوتا كورولا',
+              ),
               SizedBox(
                 height: 10.h,
               ),
-               CarRowDatails(txt1: S.of(context).model, txt2: '2020' ) , 
+              CarRowDatails(txt1: S.of(context).model, txt2: '2020'),
               SizedBox(
                 height: 10.h,
               ),
-              CarRowDatails(txt1: S.of(context).plateNumber, txt2: 'XYZ-456' ) , 
-
+              CarRowDatails(txt1: S.of(context).plateNumber, txt2: 'XYZ-456'),
               SizedBox(
                 height: 10.h,
               ),
-                CarRowDatails(txt1: S.of(context).oilStatus, txt2: 'جيدة' ) , 
+              CarRowDatails(txt1: S.of(context).oilStatus, txt2: 'جيدة'),
               const Spacer(),
-              DetalisText(onTap: (){
-                Navigator.pushNamed(context,  RoutesName.carDetailsScreen);
-              }, mainAxisAlignment: MainAxisAlignment.end,)
+              DetalisText(
+                onTap: () {
+                  Navigator.pushNamed(context, RoutesName.carDetailsScreen);
+                },
+                mainAxisAlignment: MainAxisAlignment.end,
+              )
             ],
           ),
         ),
@@ -58,6 +62,3 @@ class CarContainer extends StatelessWidget {
     );
   }
 }
-
-
-

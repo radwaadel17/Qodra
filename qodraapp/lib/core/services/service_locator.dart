@@ -7,5 +7,6 @@ import 'package:qodraapp/features/Auth/data/repos/auth_repo_imp.dart';
 final getIt = GetIt.instance;
 
 void setup() {
- getIt.registerSingleton<AuthRepoImp>(AuthRepoImp(RemoteDataSourceImp(ApiServices(Dio()))));
+  getIt.registerSingleton<AuthRepoImp>(
+      AuthRepoImp(RemoteDataSourceImp(ApiServices(Dio()))));
 }

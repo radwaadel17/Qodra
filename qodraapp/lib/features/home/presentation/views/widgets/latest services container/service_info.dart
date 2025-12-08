@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
@@ -18,17 +17,23 @@ class SreviceInfo extends StatelessWidget {
   Widget build(BuildContext context) {
     return Expanded(
       child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start, 
+        crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
-            serviceInfo, style: AppTextStyles.text16Medium,
+            serviceInfo,
+            style: AppTextStyles.text16Medium,
             overflow: TextOverflow.ellipsis,
             maxLines: 1,
-            ) ,
-          SizedBox(height: 10.h,) , 
+          ),
+          SizedBox(
+            height: 10.h,
+          ),
           Align(
-            alignment: AlignmentDirectional.topStart,
-            child: Text(dateOfService , style: AppTextStyles.text14Regular.copyWith(color: AppColors.darkGray , )))
+              alignment: AlignmentDirectional.topStart,
+              child: Text(dateOfService,
+                  style: AppTextStyles.text14Regular.copyWith(
+                    color: AppColors.darkGray,
+                  )))
         ],
       ),
     );

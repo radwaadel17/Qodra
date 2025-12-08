@@ -13,10 +13,11 @@ class ServiceHistoryViewBody extends StatelessWidget {
       physics: const BouncingScrollPhysics(),
       child: Column(
         children: [
-          CustomAppBar(txt: S.of(context).ServiceHistory  ,
-          onTap: (){
-           Navigator.pop(context);
-          },
+          CustomAppBar(
+            txt: S.of(context).ServiceHistory,
+            onTap: () {
+              Navigator.pop(context);
+            },
           ),
           ListView.builder(
             reverse: true,
@@ -26,15 +27,16 @@ class ServiceHistoryViewBody extends StatelessWidget {
             itemCount: 2,
             itemBuilder: (context, index) {
               return ServiceHistoryItem(
-                serviceNum: index + 1,
-                serviceEntity: ServiceEntity(
+                  serviceNum: index + 1,
+                  serviceEntity: ServiceEntity(
                     carName: 'تويوتا كورولا',
                     title: 'تغيير زيت المحرك + فحص الفلاتر',
                     changeOil: true,
                     oilType: '5W-30 Synthetic',
                     kilometers: '65000 كم',
-                    dateOfService: '15/9/202', price: 350, 
-              ));
+                    dateOfService: '15/9/202',
+                    price: 350,
+                  ));
             },
           ),
         ],
@@ -42,10 +44,3 @@ class ServiceHistoryViewBody extends StatelessWidget {
     );
   }
 }
-
-
-
-
-
-
-

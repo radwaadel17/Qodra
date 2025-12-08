@@ -6,17 +6,20 @@ class NotificationContainerEntity {
   final String title;
   final String? icon;
 
-
   NotificationContainerEntity({
     required this.title,
     this.icon,
   });
 }
+
 List<NotificationContainerEntity> getNotifactionItems(BuildContext context) {
-   return [
+  return [
     NotificationContainerEntity(title: S.of(context).all),
-    NotificationContainerEntity(title: S.of(context).alerts, icon: Assets.imagesAlert),
-    NotificationContainerEntity(title: S.of(context).offers, icon: Assets.imagesOffers),
-    NotificationContainerEntity(title: S.of(context).tips, icon: Assets.imagesTips),
-   ];
-  }
+    NotificationContainerEntity(
+        title: S.of(context).alerts, icon: Assets.imagesAlert),
+    NotificationContainerEntity(
+        title: S.of(context).offers, icon: Assets.imagesOffers),
+    NotificationContainerEntity(
+        title: S.of(context).tips, icon: Assets.imagesTips),
+  ];
+}

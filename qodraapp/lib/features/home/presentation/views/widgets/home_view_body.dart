@@ -23,7 +23,7 @@ class _HomeViewBodyState extends State<HomeViewBody> {
   void initState() {
     super.initState();
     pageController = PageController(initialPage: 0);
- }
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -52,8 +52,8 @@ class _HomeViewBodyState extends State<HomeViewBody> {
           SliverToBoxAdapter(
             child: PageViewOfCarDetails(
               pageController: pageController,
-              onPageChanged: (pageNum){
-                currentPage = pageNum ; 
+              onPageChanged: (pageNum) {
+                currentPage = pageNum;
                 setState(() {});
               },
             ),
@@ -75,25 +75,27 @@ class _HomeViewBodyState extends State<HomeViewBody> {
             ),
           ),
           const SliverToBoxAdapter(
-            child:  OilChangeReminderContainer(txt : 'يومين'),
-          ) , 
-           SliverToBoxAdapter(
-            child: SizedBox(
-              height: 16.h,
-            ),
+            child: OilChangeReminderContainer(txt: 'يومين'),
           ),
-          const SliverToBoxAdapter(
-            child: LatestServices(),
-          ) , 
           SliverToBoxAdapter(
             child: SizedBox(
               height: 16.h,
             ),
           ),
           const SliverToBoxAdapter(
-            child:  RankContainer(noOfVisits: '5',),
-          ) ,
-           SliverToBoxAdapter(
+            child: LatestServices(),
+          ),
+          SliverToBoxAdapter(
+            child: SizedBox(
+              height: 16.h,
+            ),
+          ),
+          const SliverToBoxAdapter(
+            child: RankContainer(
+              noOfVisits: '5',
+            ),
+          ),
+          SliverToBoxAdapter(
             child: SizedBox(
               height: 16.h,
             ),
@@ -103,5 +105,3 @@ class _HomeViewBodyState extends State<HomeViewBody> {
     );
   }
 }
-
-

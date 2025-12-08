@@ -1,15 +1,14 @@
-
 import 'package:flutter/material.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/features/onboarding/domain/entities/on_boarding_entity.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/widgets/page_view_item.dart';
 
 class CustomPageView extends StatelessWidget {
-  const CustomPageView(
-      {super.key,
-      required this.pageController,
-      required this.onPageChanged,
-      });
+  const CustomPageView({
+    super.key,
+    required this.pageController,
+    required this.onPageChanged,
+  });
   final PageController pageController;
   final Function(int)? onPageChanged;
   @override

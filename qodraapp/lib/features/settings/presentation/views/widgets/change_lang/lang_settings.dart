@@ -13,17 +13,17 @@ class LangSettings extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-          padding: EdgeInsets.symmetric(horizontal: 16.w, vertical: 16.h),
-          child: Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              Text(
-                S.of(context).language,
-                style: AppTextStyles.text16Medium,
-              ),
-              const CustomPopUpMenu(),
-            ],
+      padding: EdgeInsets.symmetric(horizontal: 16.w, vertical: 16.h),
+      child: Row(
+        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+        children: [
+          Text(
+            S.of(context).language,
+            style: AppTextStyles.text16Medium,
           ),
-        );
+          const CustomPopUpMenu(),
+        ],
+      ),
+    );
   }
 }

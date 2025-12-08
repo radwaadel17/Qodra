@@ -6,7 +6,6 @@ Animation<Offset> createSlideAnimation(
       .animate(CurvedAnimation(parent: controller, curve: Curves.easeOut));
 }
 
-
 Animation<double> createFadeAnimation({
   required AnimationController controller,
   double begin = 0.0,

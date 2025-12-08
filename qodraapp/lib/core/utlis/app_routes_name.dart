@@ -11,7 +11,6 @@ class RoutesName {
   static const String resetPasswordScreen = '/resetPasswordScreen';
   static const String otpVerfication = '/otp';
 
-
   // Home & Profile
   static const String homeScreen = '/homeScreen';
   static const String profileScreen = '/profileScreen';
@@ -27,9 +26,8 @@ class RoutesName {
   static const String chatbotScreen = '/chatbotScreen';
   static const String removeScreen = '/removeScreen';
 
-  static const String workShopTransfer =  '/workShopMove';
-  static const String pendingRequest = '/pending' ;
-  static const String acceptRequestView = '/accept' ; 
-  static const String rejectRequestView = '/reject' ;
-
+  static const String workShopTransfer = '/workShopMove';
+  static const String pendingRequest = '/pending';
+  static const String acceptRequestView = '/accept';
+  static const String rejectRequestView = '/reject';
 }

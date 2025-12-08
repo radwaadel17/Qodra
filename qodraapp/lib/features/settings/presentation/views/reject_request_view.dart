@@ -7,7 +7,7 @@ class RejectRequestView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const Scaffold(
-    body:  RejectRequestViewBody() ,
-    ) ; 
+      body: RejectRequestViewBody(),
+    );
   }
 }

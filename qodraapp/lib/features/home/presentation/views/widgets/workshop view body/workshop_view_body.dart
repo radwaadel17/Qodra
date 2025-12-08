@@ -12,7 +12,12 @@ class WorkShopViewBody extends StatelessWidget {
     return SingleChildScrollView(
       child: Column(
         children: [
-          CustomAppBar(txt: S.of(context).workshopDetails, onTap: () { Navigator.pop(context); },),
+          CustomAppBar(
+            txt: S.of(context).workshopDetails,
+            onTap: () {
+              Navigator.pop(context);
+            },
+          ),
           const WorkShopInfoContainer(),
           SizedBox(
             height: 32.h,
@@ -22,5 +27,3 @@ class WorkShopViewBody extends StatelessWidget {
     );
   }
 }
-
-

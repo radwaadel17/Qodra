@@ -7,7 +7,8 @@ import 'package:qodraapp/core/utlis/constants.dart';
 
 class SendContainer extends StatelessWidget {
   const SendContainer({
-    super.key, this.onPressed,
+    super.key,
+    this.onPressed,
   });
   final void Function()? onPressed;
   @override
@@ -20,11 +21,11 @@ class SendContainer extends StatelessWidget {
           height: 24.h,
           width: 24.w,
           child: TextButton(
-              onPressed: () {  },
+              onPressed: () {},
               child: SvgPicture.asset(
-            Assets.imagesArrowChat,
-            fit: BoxFit.contain,
-          ))),
+                Assets.imagesArrowChat,
+                fit: BoxFit.contain,
+              ))),
     );
   }
 }

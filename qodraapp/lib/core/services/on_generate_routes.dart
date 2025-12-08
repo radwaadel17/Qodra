@@ -54,52 +54,52 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
         page: const OtpView(),
         settings: settings,
       );
-      case RoutesName.resetPasswordScreen:
+    case RoutesName.resetPasswordScreen:
       return buildFadeRoute(
         page: const ResetPasswordView(),
         settings: settings,
       );
-      case RoutesName.homeScreen:
+    case RoutesName.homeScreen:
       return buildFadeRoute(
         page: const HomeView(),
         settings: settings,
       );
-      case RoutesName.workshopDetailsScreen:
+    case RoutesName.workshopDetailsScreen:
       return buildFadeRoute(
         page: const WorkShopView(),
         settings: settings,
       );
-      case RoutesName.carDetailsScreen:
+    case RoutesName.carDetailsScreen:
       return buildFadeRoute(
         page: const CarDetailsView(),
         settings: settings,
       );
-      case RoutesName.servicesHistoryScreen:
+    case RoutesName.servicesHistoryScreen:
       return buildFadeRoute(
         page: const ServiceHistoryView(),
         settings: settings,
       );
-      case RoutesName.workShopTransfer:
+    case RoutesName.workShopTransfer:
       return buildFadeRoute(
         page: const WorkShopTransferView(),
         settings: settings,
       );
-      case RoutesName.pendingRequest:
+    case RoutesName.pendingRequest:
       return buildFadeRoute(
         page: const PendingTransferView(),
         settings: settings,
       );
-      case RoutesName.acceptRequestView:
+    case RoutesName.acceptRequestView:
       return buildFadeRoute(
         page: const AcceptRequestView(),
         settings: settings,
       );
-      case RoutesName.rejectRequestView :
+    case RoutesName.rejectRequestView:
       return buildFadeRoute(
         page: const RejectRequestView(),
         settings: settings,
       );
-       case RoutesName.chatbotScreen :
+    case RoutesName.chatbotScreen:
       return buildFadeRoute(
         page: const ChatBotView(),
         settings: settings,

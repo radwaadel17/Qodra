@@ -2,7 +2,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 class SharedPrefs {
   static late SharedPreferences instance;
- 
+
   static Future<void> init() async {
     instance = await SharedPreferences.getInstance();
   }
@@ -18,5 +18,4 @@ class SharedPrefs {
   static Future<bool> clear() async {
     return await instance.clear();
   }
-
 }

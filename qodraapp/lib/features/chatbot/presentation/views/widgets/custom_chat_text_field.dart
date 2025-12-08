@@ -7,11 +7,12 @@ class CustomChatTextField extends StatefulWidget {
   const CustomChatTextField({
     super.key,
     required this.txt,
-    this.textEditingController, this.onChanged,
+    this.textEditingController,
+    this.onChanged,
   });
   final String txt;
-  final TextEditingController? textEditingController ; 
-  final void Function(String)? onChanged ; 
+  final TextEditingController? textEditingController;
+  final void Function(String)? onChanged;
   @override
   State<CustomChatTextField> createState() => _CustomChatTextFieldState();
 }
@@ -23,16 +24,15 @@ class _CustomChatTextFieldState extends State<CustomChatTextField> {
       controller: widget.textEditingController,
       onChanged: widget.onChanged,
       decoration: InputDecoration(
-        contentPadding: EdgeInsets.all(8.r),
-        hintText: widget.txt,
-        hintStyle: AppTextStyles.text14Regular,
-        enabledBorder: styleTextField(),
-        focusedBorder: styleTextField(),
-        disabledBorder: styleTextField(),
-        errorBorder: styleTextField(), 
-        focusedErrorBorder: styleTextField(),
-        errorStyle: AppTextStyles.text12Regular
-      ),
+          contentPadding: EdgeInsets.all(8.r),
+          hintText: widget.txt,
+          hintStyle: AppTextStyles.text14Regular,
+          enabledBorder: styleTextField(),
+          focusedBorder: styleTextField(),
+          disabledBorder: styleTextField(),
+          errorBorder: styleTextField(),
+          focusedErrorBorder: styleTextField(),
+          errorStyle: AppTextStyles.text12Regular),
     );
   }
 }

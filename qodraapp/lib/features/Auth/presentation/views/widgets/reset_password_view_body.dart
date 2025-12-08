@@ -37,7 +37,12 @@ class _ResetPasswordViewBodyState extends State<ResetPasswordViewBody> {
       physics: const BouncingScrollPhysics(),
       child: Column(
         children: [
-          CustomAppBar(txt: S.of(context).resetPassword , onTap: (){Navigator.pop(context);},),
+          CustomAppBar(
+            txt: S.of(context).resetPassword,
+            onTap: () {
+              Navigator.pop(context);
+            },
+          ),
           SizedBox(height: 32.h),
           Image.asset(Assets.imagesResetPassword, height: 100.h, width: 100.w),
           SizedBox(height: 32.h),
@@ -105,8 +110,8 @@ class _ResetPasswordViewBodyState extends State<ResetPasswordViewBody> {
         RoutesName.signInScreen,
         //مش كل مرة هيرجع للتسجيل لا - لو هو اصلا مسجل جوة يبقى هيرجع ل ال settings
         // تقريبا هنعمل بوب مرتين
-       (route) => false,   
-       );
+        (route) => false,
+      );
     }, txt: S.of(context).password_changed);
   }
 }

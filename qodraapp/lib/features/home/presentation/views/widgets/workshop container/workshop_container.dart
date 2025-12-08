@@ -12,35 +12,47 @@ class WorkShopContainer extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return  Padding(
+    return Padding(
       padding: EdgeInsets.symmetric(horizontal: 16.w),
       child: Container(
-       decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(10.r),
-        boxShadow: const [AppShadows.dropShadow] , 
-        color: AppColors.white,
-       ),
-       child: Padding(
-         padding: EdgeInsets.symmetric(vertical:32.h , horizontal: 5.h),
-         child: Row(
-          mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-          children: [
-            SizedBox(
-              height: 40.h,
-              width: 40.w,
-              child: Image.asset(Assets.imagesWorkshop , fit: BoxFit.contain,)),
-            SizedBox(width: 5.w,),
-            const NameAndAdressOfWorkShop(name:'ورشة أوتو فيكس للخدمات' , address: 'مدينة نصر، القاهرة',) , 
-            SizedBox(width: 15.w,),
-            DetailsAndOpeninigOfWorkshop(isOpen: true, onTap: (){
-             Navigator.pushNamed(context, RoutesName.workshopDetailsScreen );
-            } ,)
-          ],
-         ),
-       ),
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(10.r),
+          boxShadow: const [AppShadows.dropShadow],
+          color: AppColors.white,
+        ),
+        child: Padding(
+          padding: EdgeInsets.symmetric(vertical: 32.h, horizontal: 5.h),
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+            children: [
+              SizedBox(
+                  height: 40.h,
+                  width: 40.w,
+                  child: Image.asset(
+                    Assets.imagesWorkshop,
+                    fit: BoxFit.contain,
+                  )),
+              SizedBox(
+                width: 5.w,
+              ),
+              const NameAndAdressOfWorkShop(
+                name: 'ورشة أوتو فيكس للخدمات',
+                address: 'مدينة نصر، القاهرة',
+              ),
+              SizedBox(
+                width: 15.w,
+              ),
+              DetailsAndOpeninigOfWorkshop(
+                isOpen: true,
+                onTap: () {
+                  Navigator.pushNamed(
+                      context, RoutesName.workshopDetailsScreen);
+                },
+              )
+            ],
+          ),
+        ),
       ),
     );
   }
 }
-
-

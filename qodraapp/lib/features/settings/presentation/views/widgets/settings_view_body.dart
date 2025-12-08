@@ -23,11 +23,10 @@ class SettingsViewBody extends StatelessWidget {
     return BlocBuilder<LocalizationCubit, LocalizationType>(
       builder: (context, state) {
         bool iSLoading = false;
-        if(state is LoadingLocalization){
-        iSLoading = true ;
-        }
-        else {
-        iSLoading = false;
+        if (state is LoadingLocalization) {
+          iSLoading = true;
+        } else {
+          iSLoading = false;
         }
         return Skeletonizer(
           enabled: iSLoading,
@@ -60,7 +59,6 @@ class SettingsViewBody extends StatelessWidget {
                     text: S.of(context).logout,
                     onPressed: () {
                       logout(context);
-                      
                     },
                     isOutlined: true,
                   ),

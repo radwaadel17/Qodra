@@ -49,7 +49,10 @@ class _OnBoardingViewBodyState extends State<OnBoardingViewBody> {
                   },
                 ),
               ),
-              CustomDotsIndicator(currentPage: currentPage  , dotsCount: 3,),
+              CustomDotsIndicator(
+                currentPage: currentPage,
+                dotsCount: 3,
+              ),
             ],
           ),
           Positioned(

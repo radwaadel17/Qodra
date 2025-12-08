@@ -64,7 +64,8 @@ class _TransferContainerState extends State<TransferContainer> {
               ),
               CustomTextFieldTransfer(
                 txt: S.of(context).search_workshop_placeholder,
-                suffixImage: Assets.imagesSearch, maxLines: 1,
+                suffixImage: Assets.imagesSearch,
+                maxLines: 1,
               ),
               SizedBox(
                 height: 30.h,
@@ -72,7 +73,8 @@ class _TransferContainerState extends State<TransferContainer> {
               CustomTextFieldTransfer(
                 txt: S.of(context).reason_placeholder,
                 edgeInsets:
-                    EdgeInsets.symmetric(horizontal: 16.w, vertical: 40.h), maxLines: 2,
+                    EdgeInsets.symmetric(horizontal: 16.w, vertical: 40.h),
+                maxLines: 2,
               ),
               SizedBox(
                 height: 30.h,

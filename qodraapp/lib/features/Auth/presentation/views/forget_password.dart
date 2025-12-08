@@ -9,12 +9,13 @@ class ForgetPasswordView extends StatelessWidget {
   Widget build(BuildContext context) {
     // ignore: deprecated_member_use
     return WillPopScope(
-      onWillPop: () async { 
-         Navigator.pushNamedAndRemoveUntil(context, RoutesName.signInScreen,(routes)=>false);
-         return false ;
-       },
+      onWillPop: () async {
+        Navigator.pushNamedAndRemoveUntil(
+            context, RoutesName.signInScreen, (routes) => false);
+        return false;
+      },
       child: const Scaffold(
-      body: ForgetPasswordBody(),
+        body: ForgetPasswordBody(),
       ),
     );
   }

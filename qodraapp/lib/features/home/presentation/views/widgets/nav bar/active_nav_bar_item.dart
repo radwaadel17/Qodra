@@ -37,4 +37,3 @@ class ActiveNavBarIcon extends StatelessWidget {
     );
   }
 }
-

@@ -34,4 +34,3 @@ class WorkShopInfoListTile extends StatelessWidget {
         ));
   }
 }
-

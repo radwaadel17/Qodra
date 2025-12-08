@@ -39,32 +39,44 @@ class _OtpVerificationBodyState extends State<OtpVerificationBody> {
     return SingleChildScrollView(
         child: Column(
       children: [
-        CustomAppBar(txt: S.of(context).resetPassword , onTap: (){Navigator.pop(context);},),
+        CustomAppBar(
+          txt: S.of(context).resetPassword,
+          onTap: () {
+            Navigator.pop(context);
+          },
+        ),
         SizedBox(height: 32.h),
         Image.asset(Assets.imagesResetPassword, height: 100.h, width: 100.w),
         SizedBox(height: 32.h),
         SubTitleText(txt: S.of(context).enterVerificationCode),
         SizedBox(height: 16.h),
         OtpRowCodes(textEditingControllerList: textEditingControllerList),
-        SizedBox( height: 16.h,),
+        SizedBox(
+          height: 16.h,
+        ),
         ResendCodeText(seconds: seconds),
         SizedBox(height: 32.h),
         CustomTextButton(
-            text: S.of(context).reenterCode  ,
+            text: S.of(context).reenterCode,
             onPressed: () {
-              if(seconds != 0 ){
-               buildErrorBar(context, S.of(context).waitUntilTimerEnds);
-              }
-              else {
+              if (seconds != 0) {
+                buildErrorBar(context, S.of(context).waitUntilTimerEnds);
+              } else {
                 clearData(textEditingControllerList);
               }
             }),
-         const SizedBox(height: 16,) ,
-         CustomTextButton(text: S.of(context).confirm, onPressed: (){
-            String code =  codeCalc(textEditingControllerList);
+        const SizedBox(
+          height: 16,
+        ),
+        CustomTextButton(
+          text: S.of(context).confirm,
+          onPressed: () {
+            String code = codeCalc(textEditingControllerList);
             debugPrint(code);
             Navigator.pushNamed(context, RoutesName.resetPasswordScreen);
-         } , isOutlined:  true,) 
+          },
+          isOutlined: true,
+        )
       ],
     ));
   }
@@ -85,6 +97,7 @@ class _OtpVerificationBodyState extends State<OtpVerificationBody> {
       }
     });
   }
+
   @override
   void dispose() {
     for (final controller in textEditingControllerList) {

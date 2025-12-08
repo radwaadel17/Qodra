@@ -21,18 +21,17 @@ class _NotificationViewBodyState extends State<NotificationViewBody> {
               isSelected = idx;
               setState(() {});
             }),
-          Expanded(
-            child: ListView.builder(
+        Expanded(
+          child: ListView.builder(
               physics: const BouncingScrollPhysics(),
-              padding: EdgeInsets .zero,
+              padding: EdgeInsets.zero,
               itemCount: 5,
-              itemBuilder: (context , index){
-                return const NotificationItem(txt: 'حان وقت تغيير الزيت! حافظ على أداء محركك المثالي.');
+              itemBuilder: (context, index) {
+                return const NotificationItem(
+                    txt: 'حان وقت تغيير الزيت! حافظ على أداء محركك المثالي.');
               }),
-          )
+        )
       ],
     );
   }
 }
-
-

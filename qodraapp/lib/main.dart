@@ -26,7 +26,7 @@ void main() async {
       enabled: !kReleaseMode,
       builder: (context) => BlocProvider(
         create: (context) => LocalizationCubit(),
-        child:  const Qodra(),
+        child: const Qodra(),
       ), // Wrap your app
     ),
   );
@@ -42,7 +42,7 @@ class Qodra extends StatelessWidget {
       minTextAdapt: true,
       child: BlocBuilder<LocalizationCubit, LocalizationType>(
         builder: (context, state) {
-          Locale locale = const Locale("ar"); 
+          Locale locale = const Locale("ar");
           if (state is LoadedLocalization) {
             locale = state.locale;
           }
@@ -63,8 +63,7 @@ class Qodra extends StatelessWidget {
             onGenerateRoute: onGenerateRoute,
             initialRoute: RoutesName.splashScreen,
           );
-          
-        } ,
+        },
       ),
     );
   }
