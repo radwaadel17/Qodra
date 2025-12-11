@@ -4,7 +4,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:qodraapp/core/services/service_locator.dart';
 import 'package:qodraapp/core/widgets/custom_nav_bar.dart';
 import 'package:qodraapp/features/chatbot/presentation/views/chatbot_view.dart';
-import 'package:qodraapp/features/home/data/repos/fetch_data_repo_imp.dart';
+import 'package:qodraapp/features/home/data/repos/HomeRepoImp.dart';
 import 'package:qodraapp/features/home/presentation/manager/userInfoCubit/userInfoCubit.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/home_view_body.dart';
 import 'package:qodraapp/features/notifications/presentation/views/widgets/notification_view_body.dart';

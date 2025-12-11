@@ -1,5 +1,6 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:hive/hive.dart';
 import 'package:qodraapp/core/cubits/localization_cubit/localization_cubit.dart';
 import 'package:qodraapp/core/cubits/localization_cubit/localization_cubit_states.dart';
 import 'package:qodraapp/core/functions/show_warning_dialog.dart';
@@ -81,6 +82,7 @@ class SettingsViewBody extends StatelessWidget {
 
   //-----------------------------------
   void logout(BuildContext context) {
+    var box = Hive.box(userInfoDataKeyBox);
     showWarningDialog(
       context,
       reject: () {
@@ -90,6 +92,7 @@ class SettingsViewBody extends StatelessWidget {
         Navigator.pushNamedAndRemoveUntil(
             context, RoutesName.signInScreen, (routes) => false);
         SecurePrefs.clear();
+        box.clear();
       },
       txt: S.of(context).logout_confirm,
     );

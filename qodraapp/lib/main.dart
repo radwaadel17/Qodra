@@ -12,14 +12,18 @@ import 'package:qodraapp/core/services/service_locator.dart';
 import 'package:qodraapp/core/services/shared_perefrences.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
+import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/generated/l10n.dart';
 import 'package:device_preview/device_preview.dart';
+import 'package:hive_flutter/hive_flutter.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   setup();
   await SharedPrefs.init();
   await SecurePrefs.init();
+  await Hive.initFlutter();
+  await Hive.openBox(userInfoDataKeyBox);
   Bloc.observer = MyBlocObserver();
   runApp(
     DevicePreview(

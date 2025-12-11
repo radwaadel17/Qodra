@@ -1,17 +1,24 @@
 import 'package:dartz/dartz.dart';
 import 'package:dio/dio.dart';
 import 'package:qodraapp/core/errors/faluire.dart';
+import 'package:qodraapp/features/home/data/data%20sources/local_data_source.dart';
 import 'package:qodraapp/features/home/data/data%20sources/remote_data_source.dart';
 import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
 import 'package:qodraapp/features/home/domain/repos/home_repo.dart';
 
 class HomeRepoImp implements HomeRepo {
-  RemoteDataSource remoteDataSource;
-  HomeRepoImp({required this.remoteDataSource});
+  HomeRemoteDataSource remoteDataSource;
+  HomeLocalDataSource localDataSource;
+  HomeRepoImp({required this.remoteDataSource , required this.localDataSource});
+
   @override
   Future<Either<Faluire, UserInfoEntity>> getUserInfo(
       {required String id}) async {
     try {
+      UserInfoEntity? localResult =  localDataSource.fetchUserInfo();
+      if(localResult !=null){
+        return Right(localResult);
+      }
       UserInfoEntity result = await remoteDataSource.getUserInfo(id: id);
       return Right(result);
     } catch (e) {
