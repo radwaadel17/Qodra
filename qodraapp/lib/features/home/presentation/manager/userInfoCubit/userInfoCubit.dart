@@ -1,0 +1,19 @@
+// ignore: file_names
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:qodraapp/features/home/domain/repos/home_repo.dart';
+import 'package:qodraapp/features/home/presentation/manager/userInfoCubit/userInfoStates.dart';
+
+class SubjectCubit extends Cubit<Userinfostates> {
+  SubjectCubit(this.homeRepo) : super(UserInfoInitialState());
+  HomeRepo homeRepo;
+
+  Future<void> fetchUserInfo({required String id}) async {
+    emit(UserInfoLoadingState());
+    var result = await homeRepo.getUserInfo(id: id);
+    result.fold((faluire) {
+      emit(UserInfoErrorState(faluire.errorMessage));
+    }, (sucsess) {
+      emit(UserInfoSucsessState(sucsess));
+    });
+  }
+}
