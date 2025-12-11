@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:qodraapp/core/services/service_locator.dart';
 import 'package:qodraapp/core/widgets/custom_nav_bar.dart';
 import 'package:qodraapp/features/chatbot/presentation/views/chatbot_view.dart';
+import 'package:qodraapp/features/home/data/repos/fetch_data_repo_imp.dart';
+import 'package:qodraapp/features/home/presentation/manager/userInfoCubit/userInfoCubit.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/home_view_body.dart';
 import 'package:qodraapp/features/notifications/presentation/views/widgets/notification_view_body.dart';
 import 'package:qodraapp/features/settings/presentation/views/widgets/settings_view_body.dart';
@@ -24,29 +28,33 @@ class _HomeViewState extends State<HomeView> {
   @override
   Widget build(BuildContext context) {
     // ignore: deprecated_member_use
-    return WillPopScope(
-      onWillPop: navLogic,
-      child: Scaffold(
-        body: AnimatedSwitcher(
-          duration: const Duration(milliseconds: 300),
-          transitionBuilder: (child, animation) {
-            return FadeTransition(
-              opacity: animation,
-              child: child,
-            );
-          },
-          child: IndexedStack(
-            key: ValueKey(isSelected),
-            index: isSelected,
-            children: screenPage,
+    return BlocProvider(
+      create: (context) =>UserInfoCubit(getIt<HomeRepoImp>()),
+      // ignore: deprecated_member_use
+      child: WillPopScope(
+        onWillPop: navLogic,
+        child: Scaffold(
+          body: AnimatedSwitcher(
+            duration: const Duration(milliseconds: 300),
+            transitionBuilder: (child, animation) {
+              return FadeTransition(
+                opacity: animation,
+                child: child,
+              );
+            },
+            child: IndexedStack(
+              key: ValueKey(isSelected),
+              index: isSelected,
+              children: screenPage,
+            ),
           ),
-        ),
-        bottomNavigationBar: CustomNavBar(
-          currentIndex: isSelected,
-          changePage: (idx) {
-            isSelected = idx;
-            setState(() {});
-          },
+          bottomNavigationBar: CustomNavBar(
+            currentIndex: isSelected,
+            changePage: (idx) {
+              isSelected = idx;
+              setState(() {});
+            },
+          ),
         ),
       ),
     );
