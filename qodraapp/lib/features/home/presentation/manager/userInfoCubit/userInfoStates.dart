@@ -1,4 +1,4 @@
-import 'package:qodraapp/features/home/domain/entities/user_entity.dart';
+import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
 
 abstract class Userinfostates {}
 

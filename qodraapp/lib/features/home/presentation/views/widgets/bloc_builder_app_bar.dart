@@ -1,6 +1,6 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:qodraapp/features/home/domain/entities/user_entity.dart';
+import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
 import 'package:qodraapp/features/home/presentation/manager/userInfoCubit/userInfoCubit.dart';
 import 'package:qodraapp/features/home/presentation/manager/userInfoCubit/userInfoStates.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/custom_home_bar.dart';

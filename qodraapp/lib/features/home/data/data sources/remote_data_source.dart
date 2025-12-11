@@ -1,7 +1,7 @@
 import 'package:dio/dio.dart';
 import 'package:qodraapp/core/services/api_services.dart';
 import 'package:qodraapp/features/home/data/models/user_info_model.dart';
-import 'package:qodraapp/features/home/domain/entities/user_entity.dart';
+import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
 
 abstract class RemoteDataSource {
   Future<UserInfoEntity> getUserInfo({required String id});

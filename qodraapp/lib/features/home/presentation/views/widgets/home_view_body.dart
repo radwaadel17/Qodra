@@ -109,6 +109,7 @@ class _HomeViewBodyState extends State<HomeViewBody> {
   fetchUserData() async {
     String id = await SecurePrefs.getString(userIdSecureKey) ?? "";
     if (id.isNotEmpty) {
+      // ignore: use_build_context_synchronously
       BlocProvider.of<UserInfoCubit>(context).fetchUserInfo(id: id);
     }
   }

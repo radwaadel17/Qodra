@@ -1,11 +1,13 @@
-import 'package:qodraapp/features/home/domain/entities/user_entity.dart';
-
+import 'package:hive/hive.dart';
+import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
+@HiveType(typeId: 0)
 class UserInfoModel extends UserInfoEntity {
 	String? email;
 	String? phone;
 	String? whats;
 	String? notes;
 	int? rankId;
+
 
 	UserInfoModel({
 		required  this.email, 
