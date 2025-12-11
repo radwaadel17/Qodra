@@ -1,5 +1,6 @@
-class UserInfoModel {
-	String? name;
+import 'package:qodraapp/features/home/domain/entities/user_entity.dart';
+
+class UserInfoModel extends UserInfoEntity {
 	String? email;
 	String? phone;
 	String? whats;
@@ -7,12 +8,11 @@ class UserInfoModel {
 	int? rankId;
 
 	UserInfoModel({
-		required this.name, 
 		required  this.email, 
 		required  this.phone, 
 		required  this.whats, 
 		required  this.notes, 
-		required  this.rankId, 
+		required  this.rankId, required super.name, 
 	});
 
 

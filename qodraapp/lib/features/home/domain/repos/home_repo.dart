@@ -1,7 +1,7 @@
 import 'package:dartz/dartz.dart';
 import 'package:qodraapp/core/errors/faluire.dart';
-import 'package:qodraapp/features/home/data/models/user_info_model.dart';
+import 'package:qodraapp/features/home/domain/entities/user_entity.dart';
 
 abstract class HomeRepo{
-  Future<Either<Faluire , UserInfoModel>> getUserInfo() ; 
+  Future<Either<Faluire , UserInfoEntity>> getUserInfo({required String id}) ; 
 }
