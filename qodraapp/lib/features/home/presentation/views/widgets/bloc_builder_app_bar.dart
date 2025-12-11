@@ -23,6 +23,7 @@ class BlocBuilderCustomAppBar extends StatelessWidget {
       } else if (state is UserInfoLoadingState) {
         enabled = true;
       }
+
       return Skeletonizer(
         enabled: enabled,
         child: CustomHomebar(
