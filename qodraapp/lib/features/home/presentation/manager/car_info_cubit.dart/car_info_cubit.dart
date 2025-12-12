@@ -6,9 +6,9 @@ class CarInfoCubit extends Cubit<CarInfoState> {
   CarInfoCubit(this.homeRepo) : super(CarInfoInitial());
   HomeRepo homeRepo;
 
-  Future<void> getCarsInfo({required String token, required String id}) async {
+  Future<void> getCarsInfo({required String token, required String id , bool?isRefresh}) async {
     emit(CarInfoLoading());
-    final result = await homeRepo.getCarsInfo(customerId: id, token: token);
+    final result = await homeRepo.getCarsInfo(customerId: id, token: token , isRefresh: isRefresh);
     result.fold(
       (failure) {
         emit(CarInfoError(message: failure.errorMessage));

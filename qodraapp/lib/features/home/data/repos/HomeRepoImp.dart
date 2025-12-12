@@ -31,9 +31,12 @@ class HomeRepoImp implements HomeRepo {
   }
 
   @override
-  Future<Either<Faluire, List<CarsInfoEntity>>> getCarsInfo({required String customerId , required String token}) async{
+  Future<Either<Faluire, List<CarsInfoEntity>>> getCarsInfo({required String customerId , required String token , bool?isRefresh}) async{
     try {
- 
+      List<CarsInfoEntity>? localResult = localDataSource.fetchCarsInfo();
+      if ((isRefresh == false || isRefresh == null) && localResult != null && localResult.isNotEmpty) {
+        return Right(localResult);
+      }
       List<CarsInfoEntity> result = await remoteDataSource.getCarsInfo(customerId: customerId , token: token);
       return Right(result);
     } catch (e) {

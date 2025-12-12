@@ -7,5 +7,5 @@ abstract class HomeRepo {
   Future<Either<Faluire, UserInfoEntity>> getUserInfo({required String id });
 
   Future<Either<Faluire, List<CarsInfoEntity>>> getCarsInfo(
-      {required String customerId, required String token});
+      {required String customerId, required String token  , bool? isRefresh} );
 }

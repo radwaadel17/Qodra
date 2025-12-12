@@ -49,7 +49,7 @@ class _BlocBuilderCarsInfoState extends State<BlocBuilderCarsInfo> {
                         height: 16.h,
                       ),
                       CustomDotsIndicator(
-                        currentPage: currentPage,
+                        currentPage: currentPage >= carsList.length ? 0 : currentPage,
                         dotsCount: carsList.isEmpty ? 1 : carsList.length,
                       ),
                     ],
