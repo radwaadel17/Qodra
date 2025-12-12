@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
+import 'package:qodraapp/core/services/shared_perefrences.dart';
+import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/features/splash_screen/presentation/helpers/splash_animation.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
@@ -104,6 +106,16 @@ class _SplashViewBodyState extends State<SplashViewBody>
 
   _navigate() async {
     await Future.delayed(const Duration(seconds: 5), () {
+      bool isLoggedIn = SharedPrefs.getBool(isLoggedInKey);
+      bool viewedOnboarding = SharedPrefs.getBool(viewOnboarding);
+      if(isLoggedIn){
+        Navigator.pushReplacementNamed(context, RoutesName.homeScreen);
+        return ;
+      }
+      else if(viewedOnboarding){
+        Navigator.pushReplacementNamed(context, RoutesName.signInScreen);
+        return ;
+      }
       Navigator.pushReplacementNamed(context, RoutesName.onboardingScreen);
     });
   }

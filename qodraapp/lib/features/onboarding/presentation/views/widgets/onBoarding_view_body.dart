@@ -87,6 +87,7 @@ class _OnBoardingViewBodyState extends State<OnBoardingViewBody> {
         curve: Curves.easeInOut,
       );
     } else {
+      
       Navigator.pushReplacementNamed(context, RoutesName.welcomeScreen);
     }
   }

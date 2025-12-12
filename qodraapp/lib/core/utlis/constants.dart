@@ -18,3 +18,5 @@ const String userIdToken =
 const String userInfoDataKeyBox = 'userInfoDataKey';
 const String userInfoDataKey = 'userInfoDataKey';
 const String carsInfoDataKeyBox = 'carsInfoDataBox';
+const String isLoggedInKey = 'isLoggedInKey';
+const String viewOnboarding = 'viewOnboarding';

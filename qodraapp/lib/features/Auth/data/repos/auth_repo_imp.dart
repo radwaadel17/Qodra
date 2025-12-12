@@ -2,6 +2,7 @@ import 'package:dartz/dartz.dart';
 import 'package:dio/dio.dart';
 import 'package:qodraapp/core/errors/faluire.dart';
 import 'package:qodraapp/core/services/secure_prefs.dart';
+import 'package:qodraapp/core/services/shared_perefrences.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/features/Auth/data/data%20sources/remote_data_source.dart';
 import 'package:qodraapp/features/Auth/domain/repos/auth_repo.dart';
@@ -19,6 +20,7 @@ class AuthRepoImp implements AuthRepo {
       await SecurePrefs.setString(tokenSecureKey, token);
       String userId = JwtDecoder.decode(token)[userIdToken];
       await SecurePrefs.setString(userIdSecureKey, userId);
+      await SharedPrefs.setBool(isLoggedInKey, true);
       return right(token);
     } catch (e) {
       if (e is DioException) {
