@@ -26,9 +26,13 @@ class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
     var box = Hive.box<UserInfoEntity>(userInfoDataKeyBox);
     Map<String, dynamic> data = response.data['message'];
     UserInfoModel userInfoModel = UserInfoModel.fromJson(data);
+    await box.clear();
     box.put(userInfoDataKey, userInfoModel);
     return userInfoModel;
   }
+
+  //--------------------------------------------------------
+
   @override
   Future<List<CarsInfoEntity>> getCarsInfo({required String customerId , required String token})  async{
     Response response = await apiServices.getData(
@@ -37,8 +41,13 @@ class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
         'UserId' : customerId
       },
       endPoint: '/api/Car/GetAllCarsForUser');
+     var box = Hive.box<CarsInfoEntity>(carsInfoDataKeyBox);
      List<dynamic> data = response.data['data'];
-     List<CarsInfoEntity> cars = getCarsData(data);  
+     List<CarsInfoEntity> cars = getCarsData(data); 
+     await box.clear();
+     for (var car in cars) {
+       box.add(car);
+     }
      return cars ;    
   }
 }

@@ -1,9 +1,18 @@
+import 'package:hive_flutter/hive_flutter.dart';
+part 'cars_info_entity.g.dart';
+@HiveType(typeId:1)
 class CarsInfoEntity {
+  @HiveField(0)
   final int id;
+  @HiveField(1)
   final String carModel;
+  @HiveField(2)
   final String make;
+  @HiveField(3)
   final int year;
+  @HiveField(4)
   final String plateNumber;
+  @HiveField(5)
   final String oilType;
   CarsInfoEntity(
    {
@@ -15,3 +24,4 @@ class CarsInfoEntity {
     required this.year,
   });
 }
+//flutter packages pub run build_runner build

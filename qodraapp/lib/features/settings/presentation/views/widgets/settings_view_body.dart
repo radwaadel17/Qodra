@@ -8,6 +8,7 @@ import 'package:qodraapp/core/services/secure_prefs.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
+import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/rank%20container/rank_container.dart';
 import 'package:qodraapp/features/settings/presentation/views/widgets/app_rights_and_version.dart';
@@ -83,7 +84,8 @@ class SettingsViewBody extends StatelessWidget {
 
   //-----------------------------------
   void logout(BuildContext context) {
-    var box = Hive.box<UserInfoEntity>(userInfoDataKeyBox);
+    var userBox = Hive.box<UserInfoEntity>(userInfoDataKeyBox);
+    var carBox = Hive.box<CarsInfoEntity>(carsInfoDataKeyBox);
     showWarningDialog(
       context,
       reject: () {
@@ -93,7 +95,8 @@ class SettingsViewBody extends StatelessWidget {
         Navigator.pushNamedAndRemoveUntil(
             context, RoutesName.signInScreen, (routes) => false);
         SecurePrefs.clear();
-        box.clear();
+        userBox.clear();
+        carBox.clear();
       },
       txt: S.of(context).logout_confirm,
     );
