@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/services/secure_prefs.dart';
+import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/features/home/presentation/manager/car_info_cubit.dart/car_info_cubit.dart';
 import 'package:qodraapp/features/home/presentation/manager/userInfoCubit/userInfoCubit.dart';
@@ -26,60 +27,65 @@ class _HomeViewBodyState extends State<HomeViewBody> {
     fetchUserData();
     fetchCarsData();
   }
-
+ 
   @override
   Widget build(BuildContext context) {
     return SafeArea(
-      child: CustomScrollView(
-        physics: const BouncingScrollPhysics(),
-        slivers: [
-          const BlocBuilderCustomAppBar(),
-          SliverToBoxAdapter(
-            child: SizedBox(
-              height: 16.h,
+      child: RefreshIndicator(
+        color: AppColors.main,
+        backgroundColor: AppColors.white,
+        onRefresh: onRefresh,
+        child: CustomScrollView(
+          physics: const BouncingScrollPhysics(),
+          slivers: [
+            const BlocBuilderCustomAppBar(),
+            SliverToBoxAdapter(
+              child: SizedBox(
+                height: 16.h,
+              ),
             ),
-          ),
-          const SliverToBoxAdapter(
-            child: WorkShopContainer(),
-          ),
-          SliverToBoxAdapter(
-            child: SizedBox(
-              height: 16.h,
+            const SliverToBoxAdapter(
+              child: WorkShopContainer(),
             ),
-          ),
-         const  BlocBuilderCarsInfo(),
-          SliverToBoxAdapter(
-            child: SizedBox(
-              height: 16.h,
+            SliverToBoxAdapter(
+              child: SizedBox(
+                height: 16.h,
+              ),
             ),
-          ),
-          const SliverToBoxAdapter(
-            child: OilChangeReminderContainer(txt: 'يومين'),
-          ),
-          SliverToBoxAdapter(
-            child: SizedBox(
-              height: 16.h,
+           const  BlocBuilderCarsInfo(),
+            SliverToBoxAdapter(
+              child: SizedBox(
+                height: 16.h,
+              ),
             ),
-          ),
-          const SliverToBoxAdapter(
-            child: LatestServices(),
-          ),
-          SliverToBoxAdapter(
-            child: SizedBox(
-              height: 16.h,
+            const SliverToBoxAdapter(
+              child: OilChangeReminderContainer(txt: 'يومين'),
             ),
-          ),
-          const SliverToBoxAdapter(
-            child: RankContainer(
-              noOfVisits: '5',
+            SliverToBoxAdapter(
+              child: SizedBox(
+                height: 16.h,
+              ),
             ),
-          ),
-          SliverToBoxAdapter(
-            child: SizedBox(
-              height: 16.h,
+            const SliverToBoxAdapter(
+              child: LatestServices(),
             ),
-          ),
-        ],
+            SliverToBoxAdapter(
+              child: SizedBox(
+                height: 16.h,
+              ),
+            ),
+            const SliverToBoxAdapter(
+              child: RankContainer(
+                noOfVisits: '5',
+              ),
+            ),
+            SliverToBoxAdapter(
+              child: SizedBox(
+                height: 16.h,
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }
@@ -98,5 +104,9 @@ class _HomeViewBodyState extends State<HomeViewBody> {
      // ignore: use_build_context_synchronously
       BlocProvider.of<CarInfoCubit>(context).getCarsInfo(token: token, id: id);
     }
+  }
+   Future<void> onRefresh()async{
+    await fetchUserData();
+    await fetchCarsData();
   }
 }
