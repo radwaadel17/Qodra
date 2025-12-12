@@ -31,8 +31,15 @@ class HomeRepoImp implements HomeRepo {
   }
 
   @override
-  Future<Either<Faluire, List<CarsInfoEntity>>> getCarsInfo({required String customerId , required String token}) {
-    // TODO: implement getCarsInfo
-    throw UnimplementedError();
+  Future<Either<Faluire, List<CarsInfoEntity>>> getCarsInfo({required String customerId , required String token}) async{
+    try {
+      List<CarsInfoEntity> result = await remoteDataSource.getCarsInfo(customerId: customerId , token: token);
+      return Right(result);
+    } catch (e) {
+      if (e is DioException) {
+        return Left(ServerFailure.FromDioError(e));
+      }
+      return Left(ServerFailure(errorMessage: e.toString()));
+    }
   }
 }

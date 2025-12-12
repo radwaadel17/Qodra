@@ -2,12 +2,14 @@ import 'package:dio/dio.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 import 'package:qodraapp/core/services/api_services.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
+import 'package:qodraapp/features/home/data/models/cars_info_model.dart';
 import 'package:qodraapp/features/home/data/models/user_info_model.dart';
+import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
 
 abstract class HomeRemoteDataSource {
   Future<UserInfoEntity> getUserInfo({required String id});
-  Future<List<UserInfoEntity>> getCarsInfo({required String customerId , required String token});
+  Future<List<CarsInfoEntity>> getCarsInfo({required String customerId , required String token});
 }
 
 class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
@@ -27,9 +29,8 @@ class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
     box.put(userInfoDataKey, userInfoModel);
     return userInfoModel;
   }
-  
   @override
-  Future<List<UserInfoEntity>> getCarsInfo({required String customerId , required String token})  async{
+  Future<List<CarsInfoEntity>> getCarsInfo({required String customerId , required String token})  async{
     Response response = await apiServices.getData(
       token: token,
       queryParameters: {
@@ -37,15 +38,15 @@ class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
       },
       endPoint: '/api/Car/GetAllCarsForUser');
      List<Map<String , dynamic>> data = response.data['data'];
-     List<UserInfoEntity> cars = getCarsData(data);  
+     List<CarsInfoEntity> cars = getCarsData(data);  
      return cars ;    
   }
 }
 //-----------------------------------------------------------------------
-List<UserInfoEntity> getCarsData(List<Map<String , dynamic>> data) {
-    List<UserInfoEntity> cars = [];
+List<CarsInfoModel> getCarsData(List<Map<String , dynamic>> data) {
+    List<CarsInfoModel> cars = [];
      for(int i = 0 ; i < data.length ; i++) {
-        cars.add(UserInfoModel.fromJson(data[i]));
+        cars.add(CarsInfoModel.fromJson(data[i]));
      }
   return cars;
 }
