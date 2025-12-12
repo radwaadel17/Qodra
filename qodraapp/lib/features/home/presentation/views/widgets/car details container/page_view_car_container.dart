@@ -21,10 +21,10 @@ class PageViewOfCarDetails extends StatelessWidget {
           controller: pageController,
           clipBehavior: Clip.none,
           scrollDirection: Axis.horizontal,
-          itemCount: cars.length,
+          itemCount: cars.isEmpty ? 1 : cars.length,
           itemBuilder: (context, index) {
             return  CarContainer(
-                carsInfoEntity: cars[index],);
+                carsInfoEntity: cars.isEmpty ? CarsInfoEntity(id: 1 , make: '', carModel: '', plateNumber: '', oilType: '', year: 2020) : cars[index],);
           }),
     );
   }

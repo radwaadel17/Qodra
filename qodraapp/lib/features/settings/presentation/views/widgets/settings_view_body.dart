@@ -8,6 +8,7 @@ import 'package:qodraapp/core/services/secure_prefs.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
+import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/rank%20container/rank_container.dart';
 import 'package:qodraapp/features/settings/presentation/views/widgets/app_rights_and_version.dart';
 import 'package:qodraapp/features/settings/presentation/views/widgets/lang_and_addtional_settings_container.dart';
@@ -82,7 +83,7 @@ class SettingsViewBody extends StatelessWidget {
 
   //-----------------------------------
   void logout(BuildContext context) {
-    var box = Hive.box(userInfoDataKeyBox);
+    var box = Hive.box<UserInfoEntity>(userInfoDataKeyBox);
     showWarningDialog(
       context,
       reject: () {
