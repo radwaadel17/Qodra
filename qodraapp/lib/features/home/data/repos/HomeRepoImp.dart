@@ -9,14 +9,14 @@ import 'package:qodraapp/features/home/domain/repos/home_repo.dart';
 class HomeRepoImp implements HomeRepo {
   HomeRemoteDataSource remoteDataSource;
   HomeLocalDataSource localDataSource;
-  HomeRepoImp({required this.remoteDataSource , required this.localDataSource});
+  HomeRepoImp({required this.remoteDataSource, required this.localDataSource});
 
   @override
   Future<Either<Faluire, UserInfoEntity>> getUserInfo(
       {required String id}) async {
     try {
-      UserInfoEntity? localResult =  localDataSource.fetchUserInfo();
-      if(localResult !=null){
+      UserInfoEntity? localResult = localDataSource.fetchUserInfo();
+      if (localResult != null) {
         return Right(localResult);
       }
       UserInfoEntity result = await remoteDataSource.getUserInfo(id: id);

@@ -29,7 +29,7 @@ class _HomeViewState extends State<HomeView> {
   Widget build(BuildContext context) {
     // ignore: deprecated_member_use
     return BlocProvider(
-      create: (context) =>UserInfoCubit(getIt<HomeRepoImp>()),
+      create: (context) => UserInfoCubit(getIt<HomeRepoImp>()),
       // ignore: deprecated_member_use
       child: WillPopScope(
         onWillPop: navLogic,

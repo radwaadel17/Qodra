@@ -14,8 +14,8 @@ class BlocBuilderCustomAppBar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return SliverToBoxAdapter(child: BlocBuilder<UserInfoCubit, Userinfostates>(
-        builder: (context, state) {
+    return SliverToBoxAdapter(child:
+        BlocBuilder<UserInfoCubit, Userinfostates>(builder: (context, state) {
       UserInfoEntity userInfoEntity = UserInfoEntity(name: '');
       bool enabled = false;
       if (state is UserInfoSucsessState) {

@@ -13,5 +13,7 @@ void setup() {
   getIt.registerSingleton<AuthRepoImp>(
       AuthRepoImp(RemoteDataSourceImp(ApiServices(Dio()))));
   getIt.registerSingleton<HomeRepoImp>(HomeRepoImp(
-      remoteDataSource: HomeRemoteDataSourceImpl(apiServices: ApiServices(Dio())), localDataSource: HomeLocalDataSourceImpl()));
+      remoteDataSource:
+          HomeRemoteDataSourceImpl(apiServices: ApiServices(Dio())),
+      localDataSource: HomeLocalDataSourceImpl()));
 }

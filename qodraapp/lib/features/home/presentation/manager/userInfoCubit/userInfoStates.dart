@@ -7,7 +7,7 @@ class UserInfoInitialState extends Userinfostates {}
 class UserInfoLoadingState extends Userinfostates {}
 
 class UserInfoSucsessState extends Userinfostates {
-  UserInfoEntity userInfoEntity ; 
+  UserInfoEntity userInfoEntity;
   UserInfoSucsessState(this.userInfoEntity);
 }
 

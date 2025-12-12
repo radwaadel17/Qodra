@@ -21,6 +21,8 @@ class CarRowDatails extends StatelessWidget {
             style: textStyle ?? AppTextStyles.text12Regular),
         Expanded(
             child: Text(
+                overflow: TextOverflow.ellipsis,
+                maxLines: 1,
                 textAlign: TextAlign.end,
                 txt2,
                 style: textStyle != null

@@ -10,12 +10,13 @@ abstract class HomeRemoteDataSource {
 }
 
 class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
-  ApiServices apiServices ; 
+  ApiServices apiServices;
   HomeRemoteDataSourceImpl({required this.apiServices});
   @override
   Future<UserInfoEntity> getUserInfo({required String id}) async {
-    Response response = await apiServices.getData(endPoint: '/api/User/GetUserById?userId=$id');
-    var box = Hive.box<UserInfoEntity>(userInfoDataKeyBox) ; 
+    Response response =
+        await apiServices.getData(endPoint: '/api/User/GetUserById?userId=$id');
+    var box = Hive.box<UserInfoEntity>(userInfoDataKeyBox);
     Map<String, dynamic> data = response.data['message'];
     UserInfoModel userInfoModel = UserInfoModel.fromJson(data);
     box.put(userInfoDataKey, userInfoModel);

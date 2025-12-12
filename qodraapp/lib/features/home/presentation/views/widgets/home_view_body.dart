@@ -12,7 +12,6 @@ import 'package:qodraapp/features/home/presentation/views/widgets/car%20details%
 import 'package:qodraapp/features/home/presentation/views/widgets/rank%20container/rank_container.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20container/workshop_container.dart';
 
-
 class HomeViewBody extends StatefulWidget {
   const HomeViewBody({super.key});
 
@@ -114,4 +113,3 @@ class _HomeViewBodyState extends State<HomeViewBody> {
     }
   }
 }
-

@@ -38,15 +38,11 @@ class _LoginViewBodyState extends State<LoginViewBody> {
             isLoading = true;
           });
         } else if (state is AuthFaluire) {
-          setState(() {
-            isLoading = false;
-          });
+          isLoading = false;
           final String msg = getErrorMessage(state.errorMessage, context);
           buildErrorBar(context, msg);
         } else {
-          setState(() {
-            isLoading = false;
-          });
+          isLoading = false;
           buildSuccessBar(context, S.of(context).login_success);
           Navigator.pushNamed(context, RoutesName.homeScreen);
         }

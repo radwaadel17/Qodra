@@ -47,7 +47,7 @@ class CarContainer extends StatelessWidget {
               SizedBox(
                 height: 10.h,
               ),
-              CarRowDatails(txt1: S.of(context).oilStatus, txt2: 'جيدة'),
+              CarRowDatails(txt1: S.of(context).oilType, txt2: 'جيدة'),
               const Spacer(),
               DetalisText(
                 onTap: () {
