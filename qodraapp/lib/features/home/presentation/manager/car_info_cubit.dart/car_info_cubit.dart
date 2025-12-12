@@ -2,8 +2,8 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:qodraapp/features/home/domain/repos/home_repo.dart';
 import 'package:qodraapp/features/home/presentation/manager/car_info_cubit.dart/car_info_states.dart';
 
-class SubjectCubit extends Cubit<CarInfoState> {
-  SubjectCubit(this.homeRepo) : super(CarInfoInitial());
+class CarInfoCubit extends Cubit<CarInfoState> {
+  CarInfoCubit(this.homeRepo) : super(CarInfoInitial());
   HomeRepo homeRepo;
 
   Future<void> getCarsInfo({required String token, required String id}) async {

@@ -5,6 +5,7 @@ import 'package:qodraapp/core/services/service_locator.dart';
 import 'package:qodraapp/core/widgets/custom_nav_bar.dart';
 import 'package:qodraapp/features/chatbot/presentation/views/chatbot_view.dart';
 import 'package:qodraapp/features/home/data/repos/HomeRepoImp.dart';
+import 'package:qodraapp/features/home/presentation/manager/car_info_cubit.dart/car_info_cubit.dart';
 import 'package:qodraapp/features/home/presentation/manager/userInfoCubit/userInfoCubit.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/home_view_body.dart';
 import 'package:qodraapp/features/notifications/presentation/views/widgets/notification_view_body.dart';
@@ -28,8 +29,16 @@ class _HomeViewState extends State<HomeView> {
   @override
   Widget build(BuildContext context) {
     // ignore: deprecated_member_use
-    return BlocProvider(
-      create: (context) => UserInfoCubit(getIt<HomeRepoImp>()),
+    return MultiBlocProvider(
+      providers: [
+        BlocProvider<UserInfoCubit>(
+          create: (context) => UserInfoCubit(getIt<HomeRepoImp>()),
+        ),
+        BlocProvider<CarInfoCubit>(
+          create: (context) => CarInfoCubit(getIt<HomeRepoImp>()),
+        ),
+      ],
+     
       // ignore: deprecated_member_use
       child: WillPopScope(
         onWillPop: navLogic,

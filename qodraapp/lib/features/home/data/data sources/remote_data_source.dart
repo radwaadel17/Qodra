@@ -37,13 +37,13 @@ class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
         'UserId' : customerId
       },
       endPoint: '/api/Car/GetAllCarsForUser');
-     List<Map<String , dynamic>> data = response.data['data'];
+     List<dynamic> data = response.data['data'];
      List<CarsInfoEntity> cars = getCarsData(data);  
      return cars ;    
   }
 }
 //-----------------------------------------------------------------------
-List<CarsInfoModel> getCarsData(List<Map<String , dynamic>> data) {
+List<CarsInfoModel> getCarsData(List<dynamic> data) {
     List<CarsInfoModel> cars = [];
      for(int i = 0 ; i < data.length ; i++) {
         cars.add(CarsInfoModel.fromJson(data[i]));
