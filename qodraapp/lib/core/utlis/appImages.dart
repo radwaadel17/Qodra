@@ -1,7 +1,7 @@
 // ignore_for_file: prefer_single_quotes
 class Assets {
   Assets._();
-
+  
   /// Assets for imagesAi
   /// assets/images/ai.png
   static const String imagesAi = "assets/images/ai.png";
@@ -64,8 +64,7 @@ class Assets {
 
   /// Assets for imagesEyeIconDisabled
   /// assets/images/eyeIconDisabled.png
-  static const String imagesEyeIconDisabled =
-      "assets/images/eyeIconDisabled.png";
+  static const String imagesEyeIconDisabled = "assets/images/eyeIconDisabled.png";
 
   /// Assets for imagesGold
   /// assets/images/gold.png
@@ -95,15 +94,21 @@ class Assets {
   /// assets/images/LogoImage.png
   static const String imagesLogoImage = "assets/images/LogoImage.png";
 
+  /// Assets for imagesNoDataError
+  /// assets/images/NoDataError.svg
+  static const String imagesNoDataError = "assets/images/NoDataError.svg";
+
   /// Assets for imagesNotificationsActive
   /// assets/images/notificationsActive.svg
-  static const String imagesNotificationsActive =
-      "assets/images/notificationsActive.svg";
+  static const String imagesNotificationsActive = "assets/images/notificationsActive.svg";
 
   /// Assets for imagesNotificationsInactive
   /// assets/images/notificationsInactive.svg
-  static const String imagesNotificationsInactive =
-      "assets/images/notificationsInactive.svg";
+  static const String imagesNotificationsInactive = "assets/images/notificationsInactive.svg";
+
+  /// Assets for imagesOccurError
+  /// assets/images/OccurError.svg
+  static const String imagesOccurError = "assets/images/OccurError.svg";
 
   /// Assets for imagesOffers
   /// assets/images/offers.svg
@@ -111,18 +116,15 @@ class Assets {
 
   /// Assets for imagesOnboardingImageOne
   /// assets/images/OnboardingImageOne.svg
-  static const String imagesOnboardingImageOne =
-      "assets/images/OnboardingImageOne.svg";
+  static const String imagesOnboardingImageOne = "assets/images/OnboardingImageOne.svg";
 
   /// Assets for imagesOnboardingImageThree
   /// assets/images/OnboardingImageThree.svg
-  static const String imagesOnboardingImageThree =
-      "assets/images/OnboardingImageThree.svg";
+  static const String imagesOnboardingImageThree = "assets/images/OnboardingImageThree.svg";
 
   /// Assets for imagesOnboardingImageTwo
   /// assets/images/OnboardingImageTwo.svg
-  static const String imagesOnboardingImageTwo =
-      "assets/images/OnboardingImageTwo.svg";
+  static const String imagesOnboardingImageTwo = "assets/images/OnboardingImageTwo.svg";
 
   /// Assets for imagesOnline
   /// assets/images/online.svg
@@ -154,8 +156,7 @@ class Assets {
 
   /// Assets for imagesSettingsInactive
   /// assets/images/SettingsInactive.svg
-  static const String imagesSettingsInactive =
-      "assets/images/SettingsInactive.svg";
+  static const String imagesSettingsInactive = "assets/images/SettingsInactive.svg";
 
   /// Assets for imagesSetttingsArrow
   /// assets/images/setttingsArrow.svg
@@ -193,3 +194,4 @@ class Assets {
   /// assets/images/workshop.png
   static const String imagesWorkshop = "assets/images/workshop.png";
 }
+
