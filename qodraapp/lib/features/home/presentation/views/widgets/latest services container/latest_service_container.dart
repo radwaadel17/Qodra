@@ -54,10 +54,13 @@ class LatestServices extends StatelessWidget {
             SizedBox(
               height: 16.h,
             ),
-            const LastVisitSummaryContainer(
-                serviceInfo: 'تغيير زيت كامل + فلتر',
-                price: '150 ر.س',
-                dateOfService: '10/10/2022'),
+            const Visibility(
+              visible: true,
+              child:LastVisitSummaryContainer(
+                  serviceInfo: 'تغيير زيت كامل + فلتر',
+                  price: '150 ر.س',
+                  dateOfService: '10/10/2022'),
+            ),
             SizedBox(
               height: 16.h,
             ),
