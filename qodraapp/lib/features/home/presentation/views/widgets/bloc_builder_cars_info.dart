@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:qodraapp/core/services/secure_prefs.dart';
+import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
 import 'package:qodraapp/features/home/presentation/manager/car_info_cubit.dart/car_info_cubit.dart';
 import 'package:qodraapp/features/home/presentation/manager/car_info_cubit.dart/car_info_states.dart';
@@ -26,6 +28,7 @@ class _BlocBuilderCarsInfoState extends State<BlocBuilderCarsInfo> {
           } else if (state is CarInfoError) {
             return FetchDataError(
               msg: state.message,
+              onPressed: onPressed,
             );
           } else if (state is CarInfoLoading) {
             isLoading = true;
@@ -35,5 +38,9 @@ class _BlocBuilderCarsInfoState extends State<BlocBuilderCarsInfo> {
       ),
     );
   }
+  onPressed() async {
+    String id = await SecurePrefs.getString(userIdSecureKey) ?? "";
+    String token = await SecurePrefs.getString(tokenSecureKey) ?? "";
+    BlocProvider.of<CarInfoCubit>(context).getCarsInfo(token: token, id: id);
+  }
 }
-

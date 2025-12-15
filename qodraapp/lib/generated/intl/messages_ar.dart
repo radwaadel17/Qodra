@@ -41,6 +41,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "EGP": MessageLookupByLibrary.simpleMessage(" ج.م"),
     "LatestServices": MessageLookupByLibrary.simpleMessage("آخر الخدمات"),
+    "NoInternetConnection": MessageLookupByLibrary.simpleMessage(
+      "لا يوجد اتصال بالإنترنت",
+    ),
     "NotificationSettings": MessageLookupByLibrary.simpleMessage(
       "إعدادات الإشعارات",
     ),

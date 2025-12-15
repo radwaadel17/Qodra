@@ -135,6 +135,8 @@
   "connection_error": "Connection error, please try again",
   "no_internet": "No internet connection",
   "unexpected_error": "Unexpected error, please try again",
-  "general_server_error": "Oops, there was an error, please try again"
+  "general_server_error": "Oops, there was an error, please try again" , 
+  "NoInternetConnection": "No Internet Connection"
+  
 }
    

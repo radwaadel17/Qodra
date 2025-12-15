@@ -1,3 +1,4 @@
+import 'package:connectivity_plus/connectivity_plus.dart';
 import 'package:dartz/dartz.dart';
 import 'package:dio/dio.dart';
 import 'package:qodraapp/core/errors/faluire.dart';
@@ -37,13 +38,22 @@ class HomeRepoImp implements HomeRepo {
       if ((isRefresh == false || isRefresh == null) && localResult != null && localResult.isNotEmpty) {
         return Right(localResult);
       }
+      var connectivityResult = await Connectivity().checkConnectivity();
+      if(connectivityResult == ConnectivityResult.none){
+        if(localResult != null && localResult.isNotEmpty){
+          return Right(localResult);
+        }else{
+          return Left(ServerFailure(errorMessage: "No Internet Connection"));
+        }
+      }
       List<CarsInfoEntity> result = await remoteDataSource.getCarsInfo(customerId: customerId , token: token);
       return Right(result);
     } catch (e) {
       if (e is DioException) {
         return Left(ServerFailure.FromDioError(e));
       }
-      return Left(ServerFailure(errorMessage: e.toString()));
+            print('Request failed: ${e.toString()}');
+      return Left(ServerFailure(errorMessage: 'Request failed: ${e.toString()}'));
     }
   }
 }
