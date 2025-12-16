@@ -109,7 +109,7 @@ class _SplashViewBodyState extends State<SplashViewBody>
       bool isLoggedIn = SharedPrefs.getBool(isLoggedInKey);
       bool viewedOnboarding = SharedPrefs.getBool(viewOnboarding);
       bool iSselectedLang = SharedPrefs.getBool(selectedLang);
-      if(isLoggedIn){
+       if(isLoggedIn){
         Navigator.pushReplacementNamed(context, RoutesName.homeScreen);
         return ;
       }
@@ -120,7 +120,7 @@ class _SplashViewBodyState extends State<SplashViewBody>
       else if (viewedOnboarding && iSselectedLang == false){
         Navigator.pushReplacementNamed(context, RoutesName.welcomeScreen);
         return ;
-      }
+      } 
       Navigator.pushReplacementNamed(context, RoutesName.onboardingScreen);
     });
   }
