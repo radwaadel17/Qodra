@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/features/onboarding/domain/entities/on_boarding_entity.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/widgets/page_view_item.dart';
+import 'package:qodraapp/generated/l10n.dart';
 
 class CustomPageView extends StatelessWidget {
   const CustomPageView({
@@ -21,21 +22,21 @@ class CustomPageView extends StatelessWidget {
         PageViewItem(
             onBoardingEntity: OnBoardingEntity(
                 img: Assets.imagesOnboardingImageOne,
-                title: 'حافظ على جاهزية سيارتك دايمًا',
+                title: S.of(context).onboarding_title_1,
                 subtitle:
-                    ' تابع مواعيد الصيانة وتأكد إن سيارتك دايمًا في أفضل أداء.')),
+                    S.of(context).onboarding_subtitle_1)),
         PageViewItem(
             onBoardingEntity: OnBoardingEntity(
                 img: Assets.imagesOnboardingImageTwo,
-                title: 'اعرف كل تفاصيل سيارتك في لحظة',
+                title: S.of(context).onboarding_title_2,
                 subtitle:
-                    ' شوف الكيلومترات، نوع الزيت، وحالة السيارة بسهولة وفي أي وقت.')),
+                    S.of(context).onboarding_subtitle_2)),
         PageViewItem(
             onBoardingEntity: OnBoardingEntity(
                 img: Assets.imagesOnboardingImageThree,
-                title: 'تذكيرات ذكية وعروض مميزة',
+                title: S.of(context).onboarding_title_3,
                 subtitle:
-                    'استقبل تنبيهات قبل موعد تغيير الزيت واستفد من عروض الولاء الخاصة بيك.')),
+                    S.of(context).onboarding_subtitle_3)),
       ],
     );
   }

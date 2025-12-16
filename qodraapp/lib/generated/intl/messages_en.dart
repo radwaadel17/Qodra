@@ -154,6 +154,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "model": MessageLookupByLibrary.simpleMessage("Model"),
     "news": MessageLookupByLibrary.simpleMessage("News"),
     "news_desc": MessageLookupByLibrary.simpleMessage("Receive daily news"),
+    "next": MessageLookupByLibrary.simpleMessage("Next"),
     "nextChangeAfter": MessageLookupByLibrary.simpleMessage(
       "Next Change After",
     ),
@@ -176,6 +177,24 @@ class MessageLookup extends MessageLookupByLibrary {
     "oilStatus": MessageLookupByLibrary.simpleMessage("Oil Status"),
     "oilType": MessageLookupByLibrary.simpleMessage("Oil Type"),
     "ok": MessageLookupByLibrary.simpleMessage("Done"),
+    "onboarding_subtitle_1": MessageLookupByLibrary.simpleMessage(
+      "Track maintenance schedules and make sure your car is always performing at its best.",
+    ),
+    "onboarding_subtitle_2": MessageLookupByLibrary.simpleMessage(
+      "View mileage, oil type, and car status easily at any time.",
+    ),
+    "onboarding_subtitle_3": MessageLookupByLibrary.simpleMessage(
+      "Receive alerts before oil change dates and benefit from special loyalty offers.",
+    ),
+    "onboarding_title_1": MessageLookupByLibrary.simpleMessage(
+      "Keep your car always ready",
+    ),
+    "onboarding_title_2": MessageLookupByLibrary.simpleMessage(
+      "Know every detail about your car instantly",
+    ),
+    "onboarding_title_3": MessageLookupByLibrary.simpleMessage(
+      "Smart reminders and exclusive offers",
+    ),
     "openNow": MessageLookupByLibrary.simpleMessage("Open Now"),
     "order_review_message": MessageLookupByLibrary.simpleMessage(
       "The request is under review\nYou will be notified once the request is processed. This may take 24 to 48 hours.",

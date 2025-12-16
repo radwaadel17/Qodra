@@ -1,4 +1,12 @@
 {
+  "onboarding_title_1": "Keep your car always ready",
+  "onboarding_subtitle_1": "Track maintenance schedules and make sure your car is always performing at its best.",
+  "onboarding_title_2": "Know every detail about your car instantly",
+  "onboarding_subtitle_2": "View mileage, oil type, and car status easily at any time.",
+  "onboarding_title_3": "Smart reminders and exclusive offers",
+  "onboarding_subtitle_3": "Receive alerts before oil change dates and benefit from special loyalty offers." ,
+  "next": "Next" , 
+
   "AppBarLogin": "Login",
   "phoneNumber": "Phone Number",
   "Password": "Password",

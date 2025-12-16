@@ -10,6 +10,7 @@ import 'package:qodraapp/features/onboarding/presentation/views/widgets/arrow_ic
 import 'package:qodraapp/core/widgets/custom_dots_indicator.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/widgets/custom_page_view.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/widgets/skip_text.dart';
+import 'package:qodraapp/generated/l10n.dart';
 
 class OnBoardingViewBody extends StatefulWidget {
   const OnBoardingViewBody({super.key});
@@ -64,7 +65,7 @@ class _OnBoardingViewBodyState extends State<OnBoardingViewBody> {
             child: Padding(
               padding: EdgeInsets.symmetric(horizontal: 16.w),
               child: CustomTextButton(
-                  text: 'التالي',
+                  text: S.of(context).next,
                   onPressed: () {
                     _logicOfPageView();
                   }),

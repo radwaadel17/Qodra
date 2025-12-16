@@ -155,6 +155,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "news_desc": MessageLookupByLibrary.simpleMessage(
       "استقبال الأخبار اليومية",
     ),
+    "next": MessageLookupByLibrary.simpleMessage("التالي"),
     "nextChangeAfter": MessageLookupByLibrary.simpleMessage(
       "التغيير القادم بعد",
     ),
@@ -175,6 +176,24 @@ class MessageLookup extends MessageLookupByLibrary {
     "oilStatus": MessageLookupByLibrary.simpleMessage("حالة الزيت"),
     "oilType": MessageLookupByLibrary.simpleMessage("نوع الزيت"),
     "ok": MessageLookupByLibrary.simpleMessage("تم"),
+    "onboarding_subtitle_1": MessageLookupByLibrary.simpleMessage(
+      " تابع مواعيد الصيانة وتأكد إن سيارتك دايمًا في أفضل أداء.",
+    ),
+    "onboarding_subtitle_2": MessageLookupByLibrary.simpleMessage(
+      " شوف الكيلومترات، نوع الزيت، وحالة السيارة بسهولة وفي أي وقت.",
+    ),
+    "onboarding_subtitle_3": MessageLookupByLibrary.simpleMessage(
+      "استقبل تنبيهات قبل موعد تغيير الزيت واستفد من عروض الولاء الخاصة بيك.",
+    ),
+    "onboarding_title_1": MessageLookupByLibrary.simpleMessage(
+      "حافظ على جاهزية سيارتك دايمًا",
+    ),
+    "onboarding_title_2": MessageLookupByLibrary.simpleMessage(
+      "اعرف كل تفاصيل سيارتك في لحظة",
+    ),
+    "onboarding_title_3": MessageLookupByLibrary.simpleMessage(
+      "تذكيرات ذكية وعروض مميزة",
+    ),
     "openNow": MessageLookupByLibrary.simpleMessage("مفتوح الآن"),
     "order_review_message": MessageLookupByLibrary.simpleMessage(
       "الطلب قيد المراجعة\nسيتم إشعارك عند معالجة الطلب. قد يستغرق الأمر من 24 إلى 48 ساعة.",

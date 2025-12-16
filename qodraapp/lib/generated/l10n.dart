@@ -55,6 +55,71 @@ class S {
     return Localizations.of<S>(context, S);
   }
 
+  /// `Keep your car always ready`
+  String get onboarding_title_1 {
+    return Intl.message(
+      'Keep your car always ready',
+      name: 'onboarding_title_1',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Track maintenance schedules and make sure your car is always performing at its best.`
+  String get onboarding_subtitle_1 {
+    return Intl.message(
+      'Track maintenance schedules and make sure your car is always performing at its best.',
+      name: 'onboarding_subtitle_1',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Know every detail about your car instantly`
+  String get onboarding_title_2 {
+    return Intl.message(
+      'Know every detail about your car instantly',
+      name: 'onboarding_title_2',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `View mileage, oil type, and car status easily at any time.`
+  String get onboarding_subtitle_2 {
+    return Intl.message(
+      'View mileage, oil type, and car status easily at any time.',
+      name: 'onboarding_subtitle_2',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Smart reminders and exclusive offers`
+  String get onboarding_title_3 {
+    return Intl.message(
+      'Smart reminders and exclusive offers',
+      name: 'onboarding_title_3',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Receive alerts before oil change dates and benefit from special loyalty offers.`
+  String get onboarding_subtitle_3 {
+    return Intl.message(
+      'Receive alerts before oil change dates and benefit from special loyalty offers.',
+      name: 'onboarding_subtitle_3',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Next`
+  String get next {
+    return Intl.message('Next', name: 'next', desc: '', args: []);
+  }
+
   /// `Login`
   String get AppBarLogin {
     return Intl.message('Login', name: 'AppBarLogin', desc: '', args: []);
