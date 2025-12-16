@@ -108,12 +108,17 @@ class _SplashViewBodyState extends State<SplashViewBody>
     await Future.delayed(const Duration(seconds: 5), () {
       bool isLoggedIn = SharedPrefs.getBool(isLoggedInKey);
       bool viewedOnboarding = SharedPrefs.getBool(viewOnboarding);
+      bool iSselectedLang = SharedPrefs.getBool(selectedLang);
       if(isLoggedIn){
         Navigator.pushReplacementNamed(context, RoutesName.homeScreen);
         return ;
       }
-      else if(viewedOnboarding){
+      else if(viewedOnboarding && iSselectedLang == true){
         Navigator.pushReplacementNamed(context, RoutesName.signInScreen);
+        return ;
+      }
+      else if (viewedOnboarding && iSselectedLang == false){
+        Navigator.pushReplacementNamed(context, RoutesName.welcomeScreen);
         return ;
       }
       Navigator.pushReplacementNamed(context, RoutesName.onboardingScreen);

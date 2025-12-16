@@ -17,7 +17,7 @@ class _AiBubbleState extends State<AiBubble> {
   late bool isArabic;
   @override
   void initState() {
-    isArabic = SharedPrefs.getBool(arabicPrefsKey);
+    isArabic = SharedPrefs.getString(selectedLanguageType) == 'ar';
     super.initState();
   }
 

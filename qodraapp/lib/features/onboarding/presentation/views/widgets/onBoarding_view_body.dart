@@ -1,7 +1,9 @@
 // ignore: file_names
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:qodraapp/core/services/shared_perefrences.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
+import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/core/utlis/screen_size.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/widgets/arrow_icon.dart';
@@ -71,6 +73,7 @@ class _OnBoardingViewBodyState extends State<OnBoardingViewBody> {
           const ArrowIcon(),
           SkipText(
             onTap: () {
+              SharedPrefs.setBool(viewOnboarding, true);
               Navigator.pushReplacementNamed(context, RoutesName.welcomeScreen);
             },
           ),
@@ -78,6 +81,7 @@ class _OnBoardingViewBodyState extends State<OnBoardingViewBody> {
       ),
     );
   }
+
   //___________________________________________________________
 
   void _logicOfPageView() {
@@ -87,7 +91,7 @@ class _OnBoardingViewBodyState extends State<OnBoardingViewBody> {
         curve: Curves.easeInOut,
       );
     } else {
-      
+      SharedPrefs.setBool(viewOnboarding, true);
       Navigator.pushReplacementNamed(context, RoutesName.welcomeScreen);
     }
   }

@@ -3,7 +3,6 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_shadow.dart';
 
-const String arabicPrefsKey = 'lang';
 final EdgeInsets edgeInsets = EdgeInsets.symmetric(horizontal: 16.w);
 final BoxDecoration boxDecoration = BoxDecoration(
   borderRadius: BorderRadius.circular(10.r),
@@ -20,3 +19,5 @@ const String userInfoDataKey = 'userInfoDataKey';
 const String carsInfoDataKeyBox = 'carsInfoDataBox';
 const String isLoggedInKey = 'isLoggedInKey';
 const String viewOnboarding = 'viewOnboarding';
+const String selectedLang= 'selectedLang';
+const String selectedLanguageType = 'selectedLanguageType';

@@ -25,7 +25,7 @@ class _CustomPopUpMenuState extends State<CustomPopUpMenu> {
   late String type;
   @override
   void initState() {
-    isArabic = SharedPrefs.getBool(arabicPrefsKey);
+    isArabic = SharedPrefs.getString(selectedLanguageType) == 'ar';
     txt1 = isArabic ? "العربية" : "English";
     txt2 = isArabic ? "English" : "العربية";
     super.initState();
@@ -79,7 +79,7 @@ class _CustomPopUpMenuState extends State<CustomPopUpMenu> {
   }
 
   void changeLang() {
-    SharedPrefs.setBool(arabicPrefsKey, type == "ar");
+    SharedPrefs.setString(selectedLanguageType, type);
     BlocProvider.of<LocalizationCubit>(context).changeLan(Locale(type));
   }
 }

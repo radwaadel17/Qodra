@@ -68,7 +68,6 @@ class _WelcomeViewBodyState extends State<WelcomeViewBody> {
                   onPressed: () {
                     setState(() {
                       isArabic = true;
-                      SharedPrefs.setBool(arabicPrefsKey, true);
                     });
                   },
                   isOutlined: true,
@@ -83,7 +82,6 @@ class _WelcomeViewBodyState extends State<WelcomeViewBody> {
                   text: 'English',
                   onPressed: () {
                     isArabic = false;
-                    SharedPrefs.setBool(arabicPrefsKey, false);
                     setState(() {});
                   },
                   isOutlined: true,
@@ -101,10 +99,10 @@ class _WelcomeViewBodyState extends State<WelcomeViewBody> {
                     return;
                   }
                   String langType = isArabic == true ? 'ar' : 'en';
+                  SharedPrefs.setString(selectedLanguageType, langType);
                   BlocProvider.of<LocalizationCubit>(context)
                       .changeLan(Locale(langType));
-                  SharedPrefs.setBool(viewOnboarding, true);
-                  Navigator.pushReplacementNamed(
+                  Navigator.pushNamed(
                       context, RoutesName.signInScreen);
                 })
           ],

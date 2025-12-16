@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:qodraapp/core/services/shared_perefrences.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
@@ -104,6 +105,7 @@ class _LoginFormState extends State<LoginForm> {
                     BlocProvider.of<AuthCubit>(context).signIn(
                         phoneNum: textEditingControllerPhoneNum.text,
                         password: textEditingControllerPassword.text);
+                    SharedPrefs.setBool(selectedLang , true) ; 
                   } else {
                     setState(() {
                       autovalidateMode = AutovalidateMode.always;
