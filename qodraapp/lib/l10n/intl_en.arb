@@ -7,6 +7,14 @@
   "onboarding_subtitle_3": "Receive alerts before oil change dates and benefit from special loyalty offers." ,
   "next": "Next" , 
 
+  "welcome": "Welcome",
+  "welcome_subtitle": "Ready to start your journey with Qodra? Stay informed about every detail of your car.",
+  "choose_language": "Choose the language to continue",
+  "language_ar": "Arabic",
+  "language_en": "English",
+  "continue_button": "Continue" ,
+  "errorlangselect": "Please select a language first" ,
+
   "AppBarLogin": "Login",
   "phoneNumber": "Phone Number",
   "Password": "Password",

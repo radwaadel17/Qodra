@@ -91,6 +91,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "changePassword": MessageLookupByLibrary.simpleMessage("تغيير كلمة السر"),
     "change_password": MessageLookupByLibrary.simpleMessage("تغيير كلمة السر"),
+    "choose_language": MessageLookupByLibrary.simpleMessage(
+      "اختر اللغة للاستمرار",
+    ),
     "closedNow": MessageLookupByLibrary.simpleMessage("مغلق الآن"),
     "confirm": MessageLookupByLibrary.simpleMessage("تأكيد رمز التحقق"),
     "confirmPassword": MessageLookupByLibrary.simpleMessage("تأكيد كلمة السر"),
@@ -103,6 +106,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "contact_support": MessageLookupByLibrary.simpleMessage(
       "للتواصل مع الدعم الفني",
     ),
+    "continue_button": MessageLookupByLibrary.simpleMessage("استمرار"),
     "currentKilometers": MessageLookupByLibrary.simpleMessage(
       "عدد الكيلومترات الحالي",
     ),
@@ -113,6 +117,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "enterVerificationCode": MessageLookupByLibrary.simpleMessage(
       "ادخل رمز التحقق",
+    ),
+    "errorlangselect": MessageLookupByLibrary.simpleMessage(
+      "يرجى اختيار اللغة أولاً",
     ),
     "forgetPassword": MessageLookupByLibrary.simpleMessage(
       "هل نسيت كلمة السر؟",
@@ -130,6 +137,8 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "kilometersCount": MessageLookupByLibrary.simpleMessage("عدد الكيلومترات"),
     "language": MessageLookupByLibrary.simpleMessage("اللغة"),
+    "language_ar": MessageLookupByLibrary.simpleMessage("العربية"),
+    "language_en": MessageLookupByLibrary.simpleMessage("English"),
     "lastOilChange": MessageLookupByLibrary.simpleMessage("آخر تغيير زيت"),
     "levelBronze": MessageLookupByLibrary.simpleMessage("برونز"),
     "levelCopper": MessageLookupByLibrary.simpleMessage("نحاسي"),
@@ -271,7 +280,11 @@ class MessageLookup extends MessageLookupByLibrary {
       "برجاء الانتظار حتى انتهاء العد التنازلي",
     ),
     "warning": MessageLookupByLibrary.simpleMessage("تحذير ⚠️"),
+    "welcome": MessageLookupByLibrary.simpleMessage("مرحبًا بك"),
     "welcomeHomeAppBar": m5,
+    "welcome_subtitle": MessageLookupByLibrary.simpleMessage(
+      "جاهز تبدأ رحلتك مع قدرة؟ خليك على علم بكل تفاصيل سيارتك.",
+    ),
     "whatsapp": MessageLookupByLibrary.simpleMessage("واتساب"),
     "workingHours": MessageLookupByLibrary.simpleMessage("ساعات العمل"),
     "workshopDetails": MessageLookupByLibrary.simpleMessage("تفاصيل الورشة"),

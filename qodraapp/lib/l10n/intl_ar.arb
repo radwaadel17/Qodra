@@ -7,6 +7,14 @@
   "onboarding_subtitle_3": "استقبل تنبيهات قبل موعد تغيير الزيت واستفد من عروض الولاء الخاصة بيك.",
   "next": "التالي" ,
 
+  "welcome": "مرحبًا بك",
+  "welcome_subtitle": "جاهز تبدأ رحلتك مع قدرة؟ خليك على علم بكل تفاصيل سيارتك.",
+  "choose_language": "اختر اللغة للاستمرار",
+  "language_ar": "العربية",
+  "language_en": "English",
+  "continue_button": "استمرار" ,
+  "errorlangselect": "يرجى اختيار اللغة أولاً" ,
+
   
   "AppBarLogin": "تسجيل الدخول",
   "phoneNumber": "رقم الهاتف",

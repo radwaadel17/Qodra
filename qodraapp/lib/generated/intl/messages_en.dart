@@ -90,6 +90,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "changePassword": MessageLookupByLibrary.simpleMessage("Change Password"),
     "change_password": MessageLookupByLibrary.simpleMessage("Change Password"),
+    "choose_language": MessageLookupByLibrary.simpleMessage(
+      "Choose the language to continue",
+    ),
     "closedNow": MessageLookupByLibrary.simpleMessage("Closed Now"),
     "confirm": MessageLookupByLibrary.simpleMessage(
       "Confirm verification code",
@@ -104,6 +107,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "contact_support": MessageLookupByLibrary.simpleMessage(
       "Contact Technical Support",
     ),
+    "continue_button": MessageLookupByLibrary.simpleMessage("Continue"),
     "currentKilometers": MessageLookupByLibrary.simpleMessage(
       "Current Kilometers",
     ),
@@ -114,6 +118,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "enterVerificationCode": MessageLookupByLibrary.simpleMessage(
       "Enter the verification code",
+    ),
+    "errorlangselect": MessageLookupByLibrary.simpleMessage(
+      "Please select a language first",
     ),
     "forgetPassword": MessageLookupByLibrary.simpleMessage(
       "Forgot your password?",
@@ -133,6 +140,8 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "kilometersCount": MessageLookupByLibrary.simpleMessage("Kilometers Count"),
     "language": MessageLookupByLibrary.simpleMessage("Language"),
+    "language_ar": MessageLookupByLibrary.simpleMessage("Arabic"),
+    "language_en": MessageLookupByLibrary.simpleMessage("English"),
     "lastOilChange": MessageLookupByLibrary.simpleMessage("Last Oil Change"),
     "levelBronze": MessageLookupByLibrary.simpleMessage("Bronze"),
     "levelCopper": MessageLookupByLibrary.simpleMessage("Copper"),
@@ -276,7 +285,11 @@ class MessageLookup extends MessageLookupByLibrary {
       "Please wait until the timer ends",
     ),
     "warning": MessageLookupByLibrary.simpleMessage("Warning ⚠️"),
+    "welcome": MessageLookupByLibrary.simpleMessage("Welcome"),
     "welcomeHomeAppBar": m5,
+    "welcome_subtitle": MessageLookupByLibrary.simpleMessage(
+      "Ready to start your journey with Qodra? Stay informed about every detail of your car.",
+    ),
     "whatsapp": MessageLookupByLibrary.simpleMessage("WhatsApp"),
     "workingHours": MessageLookupByLibrary.simpleMessage("Working Hours"),
     "workshopDetails": MessageLookupByLibrary.simpleMessage("Workshop Details"),

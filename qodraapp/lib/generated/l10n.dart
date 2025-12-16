@@ -120,6 +120,61 @@ class S {
     return Intl.message('Next', name: 'next', desc: '', args: []);
   }
 
+  /// `Welcome`
+  String get welcome {
+    return Intl.message('Welcome', name: 'welcome', desc: '', args: []);
+  }
+
+  /// `Ready to start your journey with Qodra? Stay informed about every detail of your car.`
+  String get welcome_subtitle {
+    return Intl.message(
+      'Ready to start your journey with Qodra? Stay informed about every detail of your car.',
+      name: 'welcome_subtitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Choose the language to continue`
+  String get choose_language {
+    return Intl.message(
+      'Choose the language to continue',
+      name: 'choose_language',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Arabic`
+  String get language_ar {
+    return Intl.message('Arabic', name: 'language_ar', desc: '', args: []);
+  }
+
+  /// `English`
+  String get language_en {
+    return Intl.message('English', name: 'language_en', desc: '', args: []);
+  }
+
+  /// `Continue`
+  String get continue_button {
+    return Intl.message(
+      'Continue',
+      name: 'continue_button',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please select a language first`
+  String get errorlangselect {
+    return Intl.message(
+      'Please select a language first',
+      name: 'errorlangselect',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Login`
   String get AppBarLogin {
     return Intl.message('Login', name: 'AppBarLogin', desc: '', args: []);

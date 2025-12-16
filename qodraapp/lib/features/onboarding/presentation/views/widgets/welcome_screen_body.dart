@@ -10,6 +10,7 @@ import 'package:qodraapp/core/utlis/app_text_styles.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/core/utlis/screen_size.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
+import 'package:qodraapp/generated/l10n.dart';
 
 class WelcomeViewBody extends StatefulWidget {
   const WelcomeViewBody({super.key});
@@ -37,7 +38,7 @@ class _WelcomeViewBodyState extends State<WelcomeViewBody> {
               height: 24.h,
             ),
             Text(
-              'مرحبًا بك',
+              S.of(context).welcome,
               style: AppTextStyles.text22Medium,
             ),
             SizedBox(
@@ -46,7 +47,7 @@ class _WelcomeViewBodyState extends State<WelcomeViewBody> {
             SizedBox(
               width: context.screenWidth * 0.9,
               child: Text(
-                '” جاهز تبدأ رحلتك مع قدرة؟ خليك على علم بكل تفاصيل سيارتك.”',
+                S.of(context).welcome_subtitle,
                 style: AppTextStyles.text18Regular.copyWith(height: 1.3.h),
                 textAlign: TextAlign.center,
               ),
@@ -55,7 +56,7 @@ class _WelcomeViewBodyState extends State<WelcomeViewBody> {
               height: 64.h,
             ),
             Text(
-              'اختر اللغة للأستمرار',
+              S.of(context).choose_language,
               style: AppTextStyles.text16Medium,
             ),
             SizedBox(
@@ -64,7 +65,7 @@ class _WelcomeViewBodyState extends State<WelcomeViewBody> {
             SizedBox(
                 width: context.screenWidth * 0.9,
                 child: CustomTextButton(
-                  text: 'العربية',
+                  text: S.of(context).language_ar,
                   onPressed: () {
                     setState(() {
                       isArabic = true;
@@ -79,7 +80,7 @@ class _WelcomeViewBodyState extends State<WelcomeViewBody> {
             SizedBox(
                 width: context.screenWidth * 0.9,
                 child: CustomTextButton(
-                  text: 'English',
+                  text: S.of(context).language_en,
                   onPressed: () {
                     isArabic = false;
                     setState(() {});
@@ -91,11 +92,11 @@ class _WelcomeViewBodyState extends State<WelcomeViewBody> {
               height: 32.h,
             ),
             CustomTextButton(
-                text: 'استمرار',
+                text: S.of(context).continue_button,
                 onPressed: () {
                   if (isArabic == null) {
                     buildErrorBar(context,
-                        'يرجى اختيار اللغة أولاً — Please select a language first');
+                        S.of(context).errorlangselect);
                     return;
                   }
                   String langType = isArabic == true ? 'ar' : 'en';
