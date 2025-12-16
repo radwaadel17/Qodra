@@ -17,7 +17,7 @@ class CustomPageView extends StatelessWidget {
     return PageView(
       controller: pageController,
       onPageChanged: onPageChanged,
-      reverse: true,
+      reverse:  Directionality.of(context) == TextDirection.rtl, 
       children: [
         PageViewItem(
             onBoardingEntity: OnBoardingEntity(

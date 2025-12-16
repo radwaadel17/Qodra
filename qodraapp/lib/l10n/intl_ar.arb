@@ -14,6 +14,7 @@
   "language_en": "English",
   "continue_button": "استمرار" ,
   "errorlangselect": "يرجى اختيار اللغة أولاً" ,
+  "skip" : "تخطي",
 
   
   "AppBarLogin": "تسجيل الدخول",

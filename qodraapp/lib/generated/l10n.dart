@@ -175,6 +175,11 @@ class S {
     );
   }
 
+  /// `Skip`
+  String get skip {
+    return Intl.message('Skip', name: 'skip', desc: '', args: []);
+  }
+
   /// `Login`
   String get AppBarLogin {
     return Intl.message('Login', name: 'AppBarLogin', desc: '', args: []);

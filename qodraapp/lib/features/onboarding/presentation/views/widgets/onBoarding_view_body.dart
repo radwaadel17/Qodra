@@ -21,6 +21,7 @@ class OnBoardingViewBody extends StatefulWidget {
 
 class _OnBoardingViewBodyState extends State<OnBoardingViewBody> {
   PageController pageController = PageController();
+  
   int currentPage = 0;
 
   @override
@@ -34,6 +35,7 @@ class _OnBoardingViewBodyState extends State<OnBoardingViewBody> {
     bool isSmallScreen =
         context.screenHeight < 600 || context.screenHeight < 350;
     double screenHeight = context.screenHeight;
+
     return SafeArea(
       child: Stack(
         children: [
@@ -71,13 +73,17 @@ class _OnBoardingViewBodyState extends State<OnBoardingViewBody> {
                   }),
             ),
           ),
-          const ArrowIcon(),
-          SkipText(
-            onTap: () {
-              SharedPrefs.setBool(viewOnboarding, true);
-              Navigator.pushReplacementNamed(context, RoutesName.welcomeScreen);
-            },
-          ),
+         Positioned (
+          top: 16.h,
+          right: 16.w,
+          left: 16.w,
+          child: const Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            ArrowIcon(),
+            SkipText(),
+          ],
+        )),
         ],
       ),
     );

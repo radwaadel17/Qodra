@@ -14,6 +14,7 @@
   "language_en": "English",
   "continue_button": "Continue" ,
   "errorlangselect": "Please select a language first" ,
+  "skip" : "Skip",
 
   "AppBarLogin": "Login",
   "phoneNumber": "Phone Number",

@@ -241,6 +241,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Send timeout with API server",
     ),
     "settings": MessageLookupByLibrary.simpleMessage("Settings"),
+    "skip": MessageLookupByLibrary.simpleMessage("Skip"),
     "smartAssistant": MessageLookupByLibrary.simpleMessage("Smart Assistant"),
     "special_offers": MessageLookupByLibrary.simpleMessage(
       "Special Offers & Discounts",

@@ -238,6 +238,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "انتهت مهلة إرسال البيانات إلى خادم الـ API",
     ),
     "settings": MessageLookupByLibrary.simpleMessage("الإعدادات"),
+    "skip": MessageLookupByLibrary.simpleMessage("تخطي"),
     "smartAssistant": MessageLookupByLibrary.simpleMessage("المساعد الذكي"),
     "special_offers": MessageLookupByLibrary.simpleMessage("العروض والخصومات"),
     "special_offers_desc": MessageLookupByLibrary.simpleMessage(
