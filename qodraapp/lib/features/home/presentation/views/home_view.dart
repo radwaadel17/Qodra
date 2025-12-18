@@ -6,6 +6,7 @@ import 'package:qodraapp/core/widgets/custom_nav_bar.dart';
 import 'package:qodraapp/features/chatbot/presentation/views/chatbot_view.dart';
 import 'package:qodraapp/features/home/data/repos/HomeRepoImp.dart';
 import 'package:qodraapp/features/home/presentation/manager/car_info_cubit.dart/car_info_cubit.dart';
+import 'package:qodraapp/features/home/presentation/manager/latest_services_cubit.dart/latest_services_cubit.dart';
 import 'package:qodraapp/features/home/presentation/manager/userInfoCubit/userInfoCubit.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/home_view_body.dart';
 import 'package:qodraapp/features/notifications/presentation/views/widgets/notification_view_body.dart';
@@ -37,6 +38,7 @@ class _HomeViewState extends State<HomeView> {
         BlocProvider<CarInfoCubit>(
           create: (context) => CarInfoCubit(getIt<HomeRepoImp>()),
         ),
+        BlocProvider(create: (context)=> LatestServicesCubit(getIt<HomeRepoImp>())),
       ],
 
       // ignore: deprecated_member_use

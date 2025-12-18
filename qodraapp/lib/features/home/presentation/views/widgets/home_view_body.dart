@@ -5,10 +5,11 @@ import 'package:qodraapp/core/services/secure_prefs.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/features/home/presentation/manager/car_info_cubit.dart/car_info_cubit.dart';
+import 'package:qodraapp/features/home/presentation/manager/latest_services_cubit.dart/latest_services_cubit.dart';
 import 'package:qodraapp/features/home/presentation/manager/userInfoCubit/userInfoCubit.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/bloc_builder_app_bar.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/bloc_builder_cars_info.dart';
-import 'package:qodraapp/features/home/presentation/views/widgets/latest%20services%20container/latest_service_container.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/latest%20services%20container/bloc_builder_latest_services.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/oil_change_reminder.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/rank%20container/rank_container.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20container/workshop_container.dart';
@@ -26,6 +27,7 @@ class _HomeViewBodyState extends State<HomeViewBody> {
     super.initState();
     fetchUserData();
     fetchCarsData();
+    fetchLatestServicesData();
   }
 
   @override
@@ -67,7 +69,7 @@ class _HomeViewBodyState extends State<HomeViewBody> {
               ),
             ),
             const SliverToBoxAdapter(
-              child: LatestServices(),
+              child: BlocBuilderLatestServices(),
             ),
             SliverToBoxAdapter(
               child: SizedBox(
@@ -105,6 +107,15 @@ class _HomeViewBodyState extends State<HomeViewBody> {
       // ignore: use_build_context_synchronously
       BlocProvider.of<CarInfoCubit>(context)
           .getCarsInfo(token: token, id: id, isRefresh: isRefresh);
+    }
+  }
+  fetchLatestServicesData() async {
+    String id = await SecurePrefs.getString(userIdSecureKey) ?? "";
+    String token = await SecurePrefs.getString(tokenSecureKey) ?? "";
+
+    if (id.isNotEmpty && token.isNotEmpty) {
+      // ignore: use_build_context_synchronously
+     BlocProvider.of<LatestServicesCubit>(context).getLatestServicesInfo(userId: id) ; 
     }
   }
 

@@ -1,6 +1,6 @@
 import 'package:qodraapp/features/home/domain/entities/lastest_services_entity.dart';
 
-class LatesServicesData extends LastServisesEntity {
+class LatesServicesModel extends LastServisesEntity {
   int id;
   String userName;
   bool filterChanged;
@@ -9,7 +9,7 @@ class LatesServicesData extends LastServisesEntity {
   String? description;
   String workShopId;
 
-  LatesServicesData({
+  LatesServicesModel({
     required this.id,
     required this.userName,
     required this.filterChanged,
@@ -25,8 +25,8 @@ class LatesServicesData extends LastServisesEntity {
     required super.cost,
   });
 
-  factory LatesServicesData.fromJson(Map<String , dynamic > data) {
-    return LatesServicesData(
+  factory LatesServicesModel.fromJson(Map<String , dynamic > data) {
+    return LatesServicesModel(
       id: data['id'] as int,
       date: data['date'],
       userName: data['userName'] as String,

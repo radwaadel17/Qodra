@@ -77,10 +77,10 @@ List<CarsInfoModel> getCarsData(List<dynamic> data) {
   return cars;
 }
 
-List<LatesServicesData> getLatestServicesList(List<dynamic> data){
-  List<LatesServicesData> sessions = [] ;
+List<LatesServicesModel> getLatestServicesList(List<dynamic> data){
+  List<LatesServicesModel> sessions = [] ;
   for(int i = 0 ; i < data.length; i++){
-    sessions.add(LatesServicesData.fromJson(data[i]));
+    sessions.add(LatesServicesModel.fromJson(data[i]));
   } 
   return sessions ;
 }
