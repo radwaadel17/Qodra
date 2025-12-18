@@ -59,11 +59,11 @@ class LatestServices extends StatelessWidget {
               ),
               if (sessionsList.isNotEmpty)
                 LastVisitSummaryContainer(
-                  serviceInfo: sessionsList[sessionsList.length - 1].description,
+                  serviceInfo: sessionsList[sessionsList.length - 1].description!,
                   price:
-                      '${sessionsList[0].cost.toStringAsFixed(2)} ${S.of(context).EGP}',
+                      '${sessionsList[0].cost!.toStringAsFixed(2)} ${S.of(context).EGP}',
                   dateOfService: DateFormat('yMMMMd')
-                      .format(DateTime.parse(sessionsList[0].date)),
+                      .format(DateTime.parse(sessionsList[0].date!)),
                 ),
               SizedBox(
                 height: 16.h,
@@ -71,11 +71,11 @@ class LatestServices extends StatelessWidget {
               sessionsList.isNotEmpty
                   ? (sessionsList.length > 1
                       ? LastVisitSummaryContainer(
-                          serviceInfo: sessionsList[sessionsList.length - 2].description,
+                          serviceInfo: sessionsList[sessionsList.length - 2].description!,
                           price:
-                              '${sessionsList[sessionsList.length - 2].cost.toStringAsFixed(2)} ${S.of(context).EGP}',
+                              '${sessionsList[sessionsList.length - 2].cost!.toStringAsFixed(2)} ${S.of(context).EGP}',
                           dateOfService: DateFormat('yMMMMd')
-                              .format(DateTime.parse(sessionsList[1].date)),
+                              .format(DateTime.parse(sessionsList[1].date!)),
                         )
                       : const SizedBox.shrink())
                   : const SizedBox.shrink(),

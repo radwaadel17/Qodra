@@ -1,12 +1,12 @@
 class ServiceEntity {
-  final String carModel;
-  final double cost;
-  final String oilType;
-  final String date;
-  List<String> additionalServices;
-  int numberOfKilometers;
-  final String description;
-  bool filterChanged;
+  final String? carModel;
+  final double? cost;
+  final String? oilType;
+  final String? date;
+  List<String>? additionalServices;
+  int? numberOfKilometers;
+  final String? description;
+  bool? filterChanged;
 
 
 

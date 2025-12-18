@@ -26,7 +26,7 @@ class PriceContainer extends StatelessWidget {
       ),
       child: Center(
           child: Text(
-          '${serviceEntity.cost.toStringAsFixed(2)} ${S.of(context).EGP}' ,
+          '${serviceEntity.cost!.toStringAsFixed(2)} ${S.of(context).EGP}' ,
         style: AppTextStyles.text16Medium,
       )),
     );

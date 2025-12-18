@@ -29,20 +29,20 @@ class ServiceHistoryItem extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  CarName(txt: serviceEntity.carModel),
+                  CarName(txt: serviceEntity.carModel!),
                   SizedBox(
                     height: 24.h,
                   ),
                   Flexible(
                     child: Text(
-                     serviceEntity.description,
+                     serviceEntity.description!,
                       style: AppTextStyles.text16Medium,
                     ),
                   ),
                   SizedBox(
                     height: 16.h,
                   ),
-                  serviceEntity.filterChanged
+                  serviceEntity.filterChanged!
                       ? OilTypeAndKMColumn(
                           serviceNum: serviceNum,
                           serviceEntity: serviceEntity,
