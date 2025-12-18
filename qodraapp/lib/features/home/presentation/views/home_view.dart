@@ -38,7 +38,7 @@ class _HomeViewState extends State<HomeView> {
           create: (context) => CarInfoCubit(getIt<HomeRepoImp>()),
         ),
       ],
-     
+
       // ignore: deprecated_member_use
       child: WillPopScope(
         onWillPop: navLogic,

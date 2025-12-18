@@ -9,7 +9,8 @@ import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
 
 abstract class HomeRemoteDataSource {
   Future<UserInfoEntity> getUserInfo({required String id});
-  Future<List<CarsInfoEntity>> getCarsInfo({required String customerId , required String token});
+  Future<List<CarsInfoEntity>> getCarsInfo(
+      {required String customerId, required String token});
 }
 
 class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
@@ -17,12 +18,8 @@ class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
   HomeRemoteDataSourceImpl({required this.apiServices});
   @override
   Future<UserInfoEntity> getUserInfo({required String id}) async {
-    Response response =
-        await apiServices.getData(
-          queryParameters: {
-            'userId' : id
-          } ,
-          endPoint: '/api/User/GetUserById');
+    Response response = await apiServices.getData(
+        queryParameters: {'userId': id}, endPoint: '/api/User/GetUserById');
     var box = Hive.box<UserInfoEntity>(userInfoDataKeyBox);
     Map<String, dynamic> data = response.data['message'];
     UserInfoModel userInfoModel = UserInfoModel.fromJson(data);
@@ -34,28 +31,28 @@ class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
   //--------------------------------------------------------
 
   @override
-  Future<List<CarsInfoEntity>> getCarsInfo({required String customerId , required String token})  async{
+  Future<List<CarsInfoEntity>> getCarsInfo(
+      {required String customerId, required String token}) async {
     Response response = await apiServices.getData(
-      token: token,
-      queryParameters: {
-        'UserId' : customerId
-      },
-      endPoint: '/api/Car/GetAllCarsForUser');
-     var box = Hive.box<CarsInfoEntity>(carsInfoDataKeyBox);
-     List<dynamic> data = response.data['data'];
-     List<CarsInfoEntity> cars = getCarsData(data); 
-     await box.clear();
-     for (var car in cars) {
-       box.add(car);
-     }
-     return cars ;    
+        token: token,
+        queryParameters: {'UserId': customerId},
+        endPoint: '/api/Car/GetAllCarsForUser');
+    var box = Hive.box<CarsInfoEntity>(carsInfoDataKeyBox);
+    List<dynamic> data = response.data['data'];
+    List<CarsInfoEntity> cars = getCarsData(data);
+    await box.clear();
+    for (var car in cars) {
+      box.add(car);
+    }
+    return cars;
   }
 }
+
 //-----------------------------------------------------------------------
 List<CarsInfoModel> getCarsData(List<dynamic> data) {
-    List<CarsInfoModel> cars = [];
-     for(int i = 0 ; i < data.length ; i++) {
-        cars.add(CarsInfoModel.fromJson(data[i]));
-     }
+  List<CarsInfoModel> cars = [];
+  for (int i = 0; i < data.length; i++) {
+    cars.add(CarsInfoModel.fromJson(data[i]));
+  }
   return cars;
 }

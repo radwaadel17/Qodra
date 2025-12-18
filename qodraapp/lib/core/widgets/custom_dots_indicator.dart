@@ -14,7 +14,7 @@ class CustomDotsIndicator extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return DotsIndicator(
-      reversed: Directionality.of(context) == TextDirection.rtl, 
+      reversed: Directionality.of(context) == TextDirection.rtl,
       dotsCount: dotsCount,
       position: currentPage.toDouble(),
       decorator: DotsDecorator(

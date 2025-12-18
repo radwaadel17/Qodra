@@ -56,7 +56,7 @@ class LatestServices extends StatelessWidget {
             ),
             const Visibility(
               visible: true,
-              child:LastVisitSummaryContainer(
+              child: LastVisitSummaryContainer(
                   serviceInfo: 'تغيير زيت كامل + فلتر',
                   price: '150 ر.س',
                   dateOfService: '10/10/2022'),

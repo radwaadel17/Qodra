@@ -105,7 +105,7 @@ class _LoginFormState extends State<LoginForm> {
                     BlocProvider.of<AuthCubit>(context).signIn(
                         phoneNum: textEditingControllerPhoneNum.text,
                         password: textEditingControllerPassword.text);
-                    SharedPrefs.setBool(selectedLang , true) ; 
+                    SharedPrefs.setBool(selectedLang, true);
                   } else {
                     setState(() {
                       autovalidateMode = AutovalidateMode.always;

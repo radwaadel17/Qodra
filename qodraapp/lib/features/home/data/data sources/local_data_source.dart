@@ -14,12 +14,10 @@ class HomeLocalDataSourceImpl implements HomeLocalDataSource {
     var UserInfobox = Hive.box<UserInfoEntity>(userInfoDataKeyBox);
     return UserInfobox.get(userInfoDataKey);
   }
-  
+
   @override
   List<CarsInfoEntity>? fetchCarsInfo() {
     var CarsInfobox = Hive.box<CarsInfoEntity>(carsInfoDataKeyBox);
     return CarsInfobox.values.toList();
   }
-  
-  
 }

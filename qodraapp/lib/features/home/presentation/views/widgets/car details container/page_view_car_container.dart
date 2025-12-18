@@ -5,10 +5,13 @@ import 'package:qodraapp/features/home/presentation/views/widgets/car%20details%
 
 class PageViewOfCarDetails extends StatelessWidget {
   const PageViewOfCarDetails(
-      {super.key, required this.pageController, this.onPageChanged, required this.cars});
+      {super.key,
+      required this.pageController,
+      this.onPageChanged,
+      required this.cars});
   final PageController pageController;
   final Function(int)? onPageChanged;
-  final List<CarsInfoEntity> cars ; 
+  final List<CarsInfoEntity> cars;
   @override
   Widget build(BuildContext context) {
     // ignore: deprecated_member_use
@@ -23,8 +26,17 @@ class PageViewOfCarDetails extends StatelessWidget {
           scrollDirection: Axis.horizontal,
           itemCount: cars.isEmpty ? 1 : cars.length,
           itemBuilder: (context, index) {
-            return  CarContainer(
-                carsInfoEntity: cars.isEmpty ? CarsInfoEntity(id: 1 , make: '', carModel: '', plateNumber: '', oilType: '', year: 2020) : cars[index],);
+            return CarContainer(
+              carsInfoEntity: cars.isEmpty
+                  ? CarsInfoEntity(
+                      id: 1,
+                      make: '',
+                      carModel: '',
+                      plateNumber: '',
+                      oilType: '',
+                      year: 2020)
+                  : cars[index],
+            );
           }),
     );
   }

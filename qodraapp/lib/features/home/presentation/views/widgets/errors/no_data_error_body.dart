@@ -14,27 +14,28 @@ class NoDataErrorBody extends StatelessWidget {
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
         SizedBox(
-          height:200.h,
-          width:200.w,
-          child: SvgPicture.asset(Assets.imagesNoDataError)) , 
-         SizedBox(height:5.h,) , 
-         Padding(
-           padding: EdgeInsets.symmetric(horizontal: 30.w),
-           child: Center(
-             child: Row(
-               children: [
-                 Expanded(
-                   child: Text(
-                    textAlign: TextAlign.center,
-                     'لا توجد بيانات متاحة حالياً  يرجى المحاولة لاحقاً او التواصل مع', 
-                    style: AppTextStyles.text16Regular.copyWith(color: AppColors.main)
-                   ),
-                 ), 
-               ],
-             ),
-             
-           ),
-         ) , 
+            height: 200.h,
+            width: 200.w,
+            child: SvgPicture.asset(Assets.imagesNoDataError)),
+        SizedBox(
+          height: 5.h,
+        ),
+        Padding(
+          padding: EdgeInsets.symmetric(horizontal: 30.w),
+          child: Center(
+            child: Row(
+              children: [
+                Expanded(
+                  child: Text(
+                      textAlign: TextAlign.center,
+                      'لا توجد بيانات متاحة حالياً  يرجى المحاولة لاحقاً او التواصل مع',
+                      style: AppTextStyles.text16Regular
+                          .copyWith(color: AppColors.main)),
+                ),
+              ],
+            ),
+          ),
+        ),
       ],
     );
   }

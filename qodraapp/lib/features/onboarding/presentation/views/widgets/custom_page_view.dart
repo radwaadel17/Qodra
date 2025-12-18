@@ -17,26 +17,23 @@ class CustomPageView extends StatelessWidget {
     return PageView(
       controller: pageController,
       onPageChanged: onPageChanged,
-      reverse:  Directionality.of(context) == TextDirection.rtl, 
+      reverse: Directionality.of(context) == TextDirection.rtl,
       children: [
         PageViewItem(
             onBoardingEntity: OnBoardingEntity(
                 img: Assets.imagesOnboardingImageOne,
                 title: S.of(context).onboarding_title_1,
-                subtitle:
-                    S.of(context).onboarding_subtitle_1)),
+                subtitle: S.of(context).onboarding_subtitle_1)),
         PageViewItem(
             onBoardingEntity: OnBoardingEntity(
                 img: Assets.imagesOnboardingImageTwo,
                 title: S.of(context).onboarding_title_2,
-                subtitle:
-                    S.of(context).onboarding_subtitle_2)),
+                subtitle: S.of(context).onboarding_subtitle_2)),
         PageViewItem(
             onBoardingEntity: OnBoardingEntity(
                 img: Assets.imagesOnboardingImageThree,
                 title: S.of(context).onboarding_title_3,
-                subtitle:
-                    S.of(context).onboarding_subtitle_3)),
+                subtitle: S.of(context).onboarding_subtitle_3)),
       ],
     );
   }

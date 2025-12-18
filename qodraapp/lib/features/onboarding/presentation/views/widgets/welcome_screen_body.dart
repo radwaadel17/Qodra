@@ -120,10 +120,8 @@ class _WelcomeViewBodyState extends State<WelcomeViewBody> {
                       String langType = isArabic == true ? 'ar' : 'en';
                       SharedPrefs.setString(selectedLanguageType, langType);
                       BlocProvider.of<LocalizationCubit>(context)
-                      .changeLan(Locale(langType));
-                        Navigator.pushNamed(context, RoutesName.signInScreen);
-                      
-                          
+                          .changeLan(Locale(langType));
+                      Navigator.pushNamed(context, RoutesName.signInScreen);
                     })
               ],
             ),

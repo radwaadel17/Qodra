@@ -14,6 +14,7 @@ class SharedPrefs {
   static bool getBool(String key) {
     return instance.getBool(key) ?? false;
   }
+
   static Future<bool> setString(String key, String value) async {
     return instance.setString(key, value);
   }

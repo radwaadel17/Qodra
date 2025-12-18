@@ -7,7 +7,7 @@ import 'package:qodraapp/core/utlis/constants.dart';
 class FetchDataError extends StatelessWidget {
   const FetchDataError({super.key, required this.msg, this.onPressed});
   final String msg;
-  final void Function()? onPressed ; 
+  final void Function()? onPressed;
   @override
   Widget build(BuildContext context) {
     return Padding(
@@ -15,12 +15,15 @@ class FetchDataError extends StatelessWidget {
       child: Container(
         decoration: boxDecoration,
         child: Padding(
-          padding:  EdgeInsets.symmetric(horizontal: 16.w),
+          padding: EdgeInsets.symmetric(horizontal: 16.w),
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
               IconButton(
-                icon: const Icon(Icons.refresh , color: AppColors.main,),
+                icon: const Icon(
+                  Icons.refresh,
+                  color: AppColors.main,
+                ),
                 onPressed: onPressed,
               ),
               SizedBox(
@@ -32,12 +35,15 @@ class FetchDataError extends StatelessWidget {
                     child: Text(
                       textAlign: TextAlign.center,
                       msg,
-                      style: AppTextStyles.text12Regular.copyWith(color: AppColors.main , height: 1.5.h),
+                      style: AppTextStyles.text12Regular
+                          .copyWith(color: AppColors.main, height: 1.5.h),
                     ),
                   ),
                 ],
               ),
-              SizedBox(height: 15.h,),
+              SizedBox(
+                height: 15.h,
+              ),
             ],
           ),
         ),

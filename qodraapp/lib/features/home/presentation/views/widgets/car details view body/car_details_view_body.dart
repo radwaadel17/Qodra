@@ -14,9 +14,9 @@ class CarDetailsViewBody extends StatelessWidget {
     return RefreshIndicator(
       color: AppColors.main,
       backgroundColor: AppColors.white,
-      onRefresh: () { 
+      onRefresh: () {
         return Future.delayed(const Duration(seconds: 2));
-       },
+      },
       child: SingleChildScrollView(
         physics: const AlwaysScrollableScrollPhysics(),
         child: Column(

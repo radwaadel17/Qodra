@@ -6,15 +6,19 @@ class ApiServices {
   ApiServices(this.dio);
 
   Future<Response> getData(
-      {String? token , required String endPoint, Map<String, dynamic>? queryParameters}) async {
+      {String? token,
+      required String endPoint,
+      Map<String, dynamic>? queryParameters}) async {
     Response response = await dio.get(
       '$baseUrl$endPoint',
       queryParameters: queryParameters,
-      options: token != null ? Options(
-        headers: {
-          'Authorization': 'Bearer $token',
-        },
-      ) : null ,
+      options: token != null
+          ? Options(
+              headers: {
+                'Authorization': 'Bearer $token',
+              },
+            )
+          : null,
     );
     return response;
   }

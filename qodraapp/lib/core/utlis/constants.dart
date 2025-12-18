@@ -19,5 +19,5 @@ const String userInfoDataKey = 'userInfoDataKey';
 const String carsInfoDataKeyBox = 'carsInfoDataBox';
 const String isLoggedInKey = 'isLoggedInKey';
 const String viewOnboarding = 'viewOnboarding';
-const String selectedLang= 'selectedLang';
+const String selectedLang = 'selectedLang';
 const String selectedLanguageType = 'selectedLanguageType';

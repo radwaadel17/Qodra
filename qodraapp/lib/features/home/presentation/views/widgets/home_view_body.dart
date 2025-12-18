@@ -27,7 +27,7 @@ class _HomeViewBodyState extends State<HomeViewBody> {
     fetchUserData();
     fetchCarsData();
   }
- 
+
   @override
   Widget build(BuildContext context) {
     return SafeArea(
@@ -52,7 +52,7 @@ class _HomeViewBodyState extends State<HomeViewBody> {
                 height: 16.h,
               ),
             ),
-           const  BlocBuilderCarsInfo(),
+            const BlocBuilderCarsInfo(),
             SliverToBoxAdapter(
               child: SizedBox(
                 height: 16.h,
@@ -97,15 +97,18 @@ class _HomeViewBodyState extends State<HomeViewBody> {
       BlocProvider.of<UserInfoCubit>(context).fetchUserInfo(id: id);
     }
   }
+
   fetchCarsData({bool? isRefresh}) async {
     String id = await SecurePrefs.getString(userIdSecureKey) ?? "";
     String token = await SecurePrefs.getString(tokenSecureKey) ?? "";
     if (id.isNotEmpty && token.isNotEmpty) {
-     // ignore: use_build_context_synchronously
-      BlocProvider.of<CarInfoCubit>(context).getCarsInfo(token: token, id: id , isRefresh: isRefresh);
+      // ignore: use_build_context_synchronously
+      BlocProvider.of<CarInfoCubit>(context)
+          .getCarsInfo(token: token, id: id, isRefresh: isRefresh);
     }
   }
-   Future<void> onRefresh()async{
+
+  Future<void> onRefresh() async {
     await fetchUserData();
     await fetchCarsData(isRefresh: true);
   }

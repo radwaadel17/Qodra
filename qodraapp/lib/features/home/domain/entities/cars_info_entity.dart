@@ -1,6 +1,7 @@
 import 'package:hive_flutter/hive_flutter.dart';
 part 'cars_info_entity.g.dart';
-@HiveType(typeId:1)
+
+@HiveType(typeId: 1)
 class CarsInfoEntity {
   @HiveField(0)
   final int id;
@@ -14,9 +15,8 @@ class CarsInfoEntity {
   final String plateNumber;
   @HiveField(5)
   final String oilType;
-  CarsInfoEntity(
-   {
-    required  this.id,
+  CarsInfoEntity({
+    required this.id,
     required this.make,
     required this.carModel,
     required this.plateNumber,

@@ -51,7 +51,6 @@ class Qodra extends StatelessWidget {
       minTextAdapt: true,
       child: BlocBuilder<LocalizationCubit, LocalizationType>(
         builder: (context, state) {
-          
           Locale locale = const Locale('ar');
           if (state is LoadedLocalization) {
             locale = state.locale;
