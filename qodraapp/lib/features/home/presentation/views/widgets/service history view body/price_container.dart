@@ -3,7 +3,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_shadow.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
-import 'package:qodraapp/features/home/domain/entities/service_entity.dart';
+import 'package:qodraapp/features/home/domain/entities/lastest_services_entity.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 class PriceContainer extends StatelessWidget {
@@ -26,7 +26,7 @@ class PriceContainer extends StatelessWidget {
       ),
       child: Center(
           child: Text(
-        '${serviceEntity.price}${S.of(context).EGP}',
+          '${serviceEntity.cost.toStringAsFixed(2)} ${S.of(context).EGP}' ,
         style: AppTextStyles.text16Medium,
       )),
     );

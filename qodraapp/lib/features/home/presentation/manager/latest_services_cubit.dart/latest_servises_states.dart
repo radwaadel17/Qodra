@@ -7,7 +7,7 @@ class LatesServicesInitial extends LatesServicesInfoState {}
 class LatesServicesLoading extends LatesServicesInfoState {}
 
 class LatesServicesSucsess extends LatesServicesInfoState {
-  final List<LastServisesEntity> sessionsList;
+  final List<ServiceEntity> sessionsList;
   LatesServicesSucsess(this.sessionsList);
 }
 

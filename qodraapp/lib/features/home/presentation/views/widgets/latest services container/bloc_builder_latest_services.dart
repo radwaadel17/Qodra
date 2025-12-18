@@ -15,7 +15,7 @@ class BlocBuilderLatestServices extends StatelessWidget {
     return BlocBuilder<LatestServicesCubit, LatesServicesInfoState>(
       builder: (context, state) {
         bool isLoading = false;
-        List<LastServisesEntity> sessionsList = [];
+        List<ServiceEntity> sessionsList = [];
         if (state is LatesServicesLoading) {
           isLoading = true;
         } else if (state is LatesServicesError) {

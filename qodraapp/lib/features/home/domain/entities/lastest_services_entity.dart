@@ -1,15 +1,17 @@
-class LastServisesEntity {
+class ServiceEntity {
   final String carModel;
   final double cost;
-  final String? oilType;
+  final String oilType;
   final String date;
   List<String> additionalServices;
-  int? numberOfKilometers;
+  int numberOfKilometers;
   final String description;
+  bool filterChanged;
 
 
 
-  LastServisesEntity(
+
+  ServiceEntity(
       {
       required this.additionalServices,
       required this.numberOfKilometers , 
@@ -17,6 +19,7 @@ class LastServisesEntity {
       required this.date,
       required this.carModel,
       required this.cost,
-      required this.description
+      required this.description , 
+      required this.filterChanged , 
       });
 }

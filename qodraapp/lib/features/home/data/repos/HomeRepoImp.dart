@@ -71,10 +71,10 @@ class HomeRepoImp implements HomeRepo {
   //--------------------------------------------------------
 
   @override
-  Future<Either<Faluire, List<LastServisesEntity>>> getLatestServicesInfo(
+  Future<Either<Faluire, List<ServiceEntity>>> getLatestServicesInfo(
       {required String userId, bool? isRefresh}) async {
     try {
-      List<LastServisesEntity> sessionsList =
+      List<ServiceEntity> sessionsList =
           await remoteDataSource.getLatestServicesInfo(userId: userId);
       return right(sessionsList);
     } catch (e) {

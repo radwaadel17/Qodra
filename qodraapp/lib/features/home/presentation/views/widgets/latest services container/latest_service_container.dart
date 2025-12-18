@@ -18,7 +18,7 @@ class LatestServices extends StatelessWidget {
     required this.sessionsList,
   });
   final bool isLoading;
-  final List<LastServisesEntity> sessionsList;
+  final List<ServiceEntity> sessionsList;
   @override
   Widget build(BuildContext context) {
     return Skeletonizer(
@@ -45,7 +45,7 @@ class LatestServices extends StatelessWidget {
                     const Spacer(),
                     GestureDetector(
                         onTap: () => Navigator.pushNamed(
-                            context, RoutesName.servicesHistoryScreen),
+                            context, RoutesName.servicesHistoryScreen , arguments: sessionsList),
                         child: Text(
                           S.of(context).ViewAll,
                           style: AppTextStyles.text14Medium

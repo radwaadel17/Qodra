@@ -13,7 +13,7 @@ abstract class HomeRemoteDataSource {
   Future<UserInfoEntity> getUserInfo({required String id});
   Future<List<CarsInfoEntity>> getCarsInfo(
       {required String customerId, required String token});
-  Future<List<LastServisesEntity>> getLatestServicesInfo({required String userId}) ; 
+  Future<List<ServiceEntity>> getLatestServicesInfo({required String userId}) ; 
 }
 
 class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
@@ -53,7 +53,7 @@ class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
   //--------------------------------------------------------
 
   @override
-  Future<List<LastServisesEntity>> getLatestServicesInfo({required String userId}) async{
+  Future<List<ServiceEntity>> getLatestServicesInfo({required String userId}) async{
     Response response = await apiServices.getData(
       endPoint: '/api/Session/GetSessionsforUser'  , 
       queryParameters: {
@@ -61,7 +61,7 @@ class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
       }
     );
     List<dynamic> data = response.data['message'] ;
-    List<LastServisesEntity> sessionsList = getLatestServicesList(data);
+    List<ServiceEntity> sessionsList = getLatestServicesList(data);
     return sessionsList ;
   }
 }
