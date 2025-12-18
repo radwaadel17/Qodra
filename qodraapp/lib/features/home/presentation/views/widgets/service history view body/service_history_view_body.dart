@@ -23,6 +23,7 @@ class ServiceHistoryViewBody extends StatelessWidget {
           ),
           ListView.builder(
             shrinkWrap: true,
+            reverse: true,
             physics: const NeverScrollableScrollPhysics(),
             padding: EdgeInsets.zero,
             itemCount: sessionsList.length,

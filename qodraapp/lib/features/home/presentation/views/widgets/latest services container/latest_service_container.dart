@@ -59,7 +59,7 @@ class LatestServices extends StatelessWidget {
               ),
               if (sessionsList.isNotEmpty)
                 LastVisitSummaryContainer(
-                  serviceInfo: sessionsList[0].description,
+                  serviceInfo: sessionsList[sessionsList.length - 1].description,
                   price:
                       '${sessionsList[0].cost.toStringAsFixed(2)} ${S.of(context).EGP}',
                   dateOfService: DateFormat('yMMMMd')
@@ -71,9 +71,9 @@ class LatestServices extends StatelessWidget {
               sessionsList.isNotEmpty
                   ? (sessionsList.length > 1
                       ? LastVisitSummaryContainer(
-                          serviceInfo: sessionsList[1].description,
+                          serviceInfo: sessionsList[sessionsList.length - 2].description,
                           price:
-                              '${sessionsList[1].cost.toStringAsFixed(2)} ${S.of(context).EGP}',
+                              '${sessionsList[sessionsList.length - 2].cost.toStringAsFixed(2)} ${S.of(context).EGP}',
                           dateOfService: DateFormat('yMMMMd')
                               .format(DateTime.parse(sessionsList[1].date)),
                         )
