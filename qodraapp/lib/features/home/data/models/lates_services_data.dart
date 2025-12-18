@@ -25,7 +25,7 @@ class LatesServicesData extends LastServisesEntity {
     required super.cost,
   });
 
-  factory LatesServicesData.fromMap(Map<String, dynamic> data) {
+  factory LatesServicesData.fromJson(Map<String , dynamic > data) {
     return LatesServicesData(
       id: data['id'] as int,
       date: data['date'],

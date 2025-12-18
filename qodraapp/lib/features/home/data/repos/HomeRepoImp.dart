@@ -5,6 +5,7 @@ import 'package:qodraapp/core/errors/faluire.dart';
 import 'package:qodraapp/features/home/data/data%20sources/local_data_source.dart';
 import 'package:qodraapp/features/home/data/data%20sources/remote_data_source.dart';
 import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
+import 'package:qodraapp/features/home/domain/entities/lastest_services_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
 import 'package:qodraapp/features/home/domain/repos/home_repo.dart';
 
@@ -30,6 +31,8 @@ class HomeRepoImp implements HomeRepo {
       return Left(ServerFailure(errorMessage: e.toString()));
     }
   }
+
+  //--------------------------------------------------------
 
   @override
   Future<Either<Faluire, List<CarsInfoEntity>>> getCarsInfo({
@@ -62,6 +65,23 @@ class HomeRepoImp implements HomeRepo {
       }
       return Left(
           ServerFailure(errorMessage: 'Request failed: ${e.toString()}'));
+    }
+  }
+
+  //--------------------------------------------------------
+
+  @override
+  Future<Either<Faluire, List<LastServisesEntity>>> getLatestServicesInfo(
+      {required String userId, bool? isRefresh}) async {
+    try {
+      List<LastServisesEntity> sessionsList =
+          await remoteDataSource.getLatestServicesInfo(userId: userId);
+      return right(sessionsList);
+    } catch (e) {
+      if (e is DioException) {
+        return left(ServerFailure.FromDioError(e));
+      }
+      return left(ServerFailure(errorMessage: e.toString()));
     }
   }
 }

@@ -1,6 +1,7 @@
 import 'package:dartz/dartz.dart';
 import 'package:qodraapp/core/errors/faluire.dart';
 import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
+import 'package:qodraapp/features/home/domain/entities/lastest_services_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
 
 abstract class HomeRepo {
@@ -8,4 +9,6 @@ abstract class HomeRepo {
 
   Future<Either<Faluire, List<CarsInfoEntity>>> getCarsInfo(
       {required String customerId, required String token, bool? isRefresh});
+
+  Future<Either<Faluire , List<LastServisesEntity>>>getLatestServicesInfo({required String userId ,bool? isRefresh });
 }

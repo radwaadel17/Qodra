@@ -3,14 +3,17 @@ import 'package:hive_flutter/hive_flutter.dart';
 import 'package:qodraapp/core/services/api_services.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/features/home/data/models/cars_info_model.dart';
+import 'package:qodraapp/features/home/data/models/lates_services_data.dart';
 import 'package:qodraapp/features/home/data/models/user_info_model.dart';
 import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
+import 'package:qodraapp/features/home/domain/entities/lastest_services_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
 
 abstract class HomeRemoteDataSource {
   Future<UserInfoEntity> getUserInfo({required String id});
   Future<List<CarsInfoEntity>> getCarsInfo(
       {required String customerId, required String token});
+  Future<List<LastServisesEntity>> getLatestServicesInfo({required String userId}) ; 
 }
 
 class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
@@ -46,9 +49,26 @@ class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
     }
     return cars;
   }
+
+  //--------------------------------------------------------
+
+  @override
+  Future<List<LastServisesEntity>> getLatestServicesInfo({required String userId}) async{
+    Response response = await apiServices.getData(
+      endPoint: '/api/Session/GetSessionsforUser'  , 
+      queryParameters: {
+        'userId' : userId ,
+      }
+    );
+    List<dynamic> data = response.data['message'] ;
+    List<LastServisesEntity> sessionsList = getLatestServicesList(data);
+    return sessionsList ;
+  }
 }
 
-//-----------------------------------------------------------------------
+ //--------------------------------------------------------
+
+
 List<CarsInfoModel> getCarsData(List<dynamic> data) {
   List<CarsInfoModel> cars = [];
   for (int i = 0; i < data.length; i++) {
@@ -56,3 +76,12 @@ List<CarsInfoModel> getCarsData(List<dynamic> data) {
   }
   return cars;
 }
+
+List<LatesServicesData> getLatestServicesList(List<dynamic> data){
+  List<LatesServicesData> sessions = [] ;
+  for(int i = 0 ; i < data.length; i++){
+    sessions.add(LatesServicesData.fromJson(data[i]));
+  } 
+  return sessions ;
+}
+
