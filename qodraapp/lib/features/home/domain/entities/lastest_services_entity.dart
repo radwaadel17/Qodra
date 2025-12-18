@@ -5,14 +5,18 @@ class LastServisesEntity {
   final String date;
   List<String> additionalServices;
   int? numberOfKilometers;
+  final String description;
+
 
 
   LastServisesEntity(
-      {required this.additionalServices,
+      {
+      required this.additionalServices,
       required this.numberOfKilometers , 
       required this.oilType,
       required this.date,
       required this.carModel,
       required this.cost,
+      required this.description
       });
 }

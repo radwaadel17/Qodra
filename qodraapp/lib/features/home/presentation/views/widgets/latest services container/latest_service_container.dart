@@ -59,7 +59,7 @@ class LatestServices extends StatelessWidget {
               ),
               if (sessionsList.isNotEmpty)
                 LastVisitSummaryContainer(
-                  serviceInfo: 'تغيير زيت كامل + فلتر',
+                  serviceInfo: sessionsList[0].description,
                   price:
                       '${sessionsList[0].cost.toStringAsFixed(2)} ${S.of(context).EGP}',
                   dateOfService: DateFormat('yMMMMd')
@@ -71,7 +71,7 @@ class LatestServices extends StatelessWidget {
               sessionsList.isNotEmpty
                   ? (sessionsList.length > 1
                       ? LastVisitSummaryContainer(
-                          serviceInfo: 'تغيير زيت كامل + فلتر',
+                          serviceInfo: sessionsList[1].description,
                           price:
                               '${sessionsList[1].cost.toStringAsFixed(2)} ${S.of(context).EGP}',
                           dateOfService: DateFormat('yMMMMd')
