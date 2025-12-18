@@ -4,9 +4,9 @@ class LatesServicesData extends LastServisesEntity {
   int id;
   String userName;
   bool filterChanged;
-  int kmReading;
+  int? kmReading;
   int? nextChange;
-  String description;
+  String? description;
   String workShopId;
 
   LatesServicesData({
@@ -30,17 +30,17 @@ class LatesServicesData extends LastServisesEntity {
       id: data['id'] as int,
       date: data['date'],
       userName: data['userName'] as String,
-      kmReading: data['kmReading'] as int,
+      kmReading: data['kmReading'] as int?,
       numberOfKilometers: data['numberOfKilometers'] as int?,
       filterChanged: data['filterChanged'] as bool,
       additionalServices:
           List<String>.from(data['additionalServices'] as List<dynamic>? ?? []),
       nextChange: data['nextChange'] as int?,
-      description: data['description'] as String,
-      cost: data['const'],
+      description: data['description'] as String?,
+      cost: data['cost'],
       carModel: data['carModel'],
       workShopId: data['workShopId'] as String,
-      oilType: data['oilType'] as String? ?? '',
+      oilType: data['oilType'] as String?,
     );
   }
 }
