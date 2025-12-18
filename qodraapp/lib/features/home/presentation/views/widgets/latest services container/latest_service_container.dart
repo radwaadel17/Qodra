@@ -9,13 +9,16 @@ import 'package:qodraapp/features/home/domain/entities/lastest_services_entity.d
 import 'package:qodraapp/features/home/presentation/views/widgets/latest%20services%20container/last_visits_summary_container.dart';
 import 'package:qodraapp/generated/l10n.dart';
 import 'package:skeletonizer/skeletonizer.dart';
+import 'package:intl/intl.dart';
 
 class LatestServices extends StatelessWidget {
   const LatestServices({
-    super.key, required this.isLoading, required this.sessionsList,
+    super.key,
+    required this.isLoading,
+    required this.sessionsList,
   });
-  final bool isLoading ; 
-  final List<LastServisesEntity> sessionsList ; 
+  final bool isLoading;
+  final List<LastServisesEntity> sessionsList;
   @override
   Widget build(BuildContext context) {
     return Skeletonizer(
@@ -32,8 +35,7 @@ class LatestServices extends StatelessWidget {
             mainAxisSize: MainAxisSize.min,
             children: [
               Padding(
-                padding:
-                    EdgeInsets.symmetric(horizontal: 16.w, vertical: 16.h),
+                padding: EdgeInsets.symmetric(horizontal: 16.w, vertical: 16.h),
                 child: Row(
                   children: [
                     Text(
@@ -55,23 +57,28 @@ class LatestServices extends StatelessWidget {
               SizedBox(
                 height: 16.h,
               ),
-              const LastVisitSummaryContainer(
+              if (sessionsList.isNotEmpty)
+                LastVisitSummaryContainer(
                   serviceInfo: 'تغيير زيت كامل + فلتر',
-                  price: '150 ر.س',
-                  dateOfService: '10/10/2022'),
+                  price:
+                      '${sessionsList[0].cost.toStringAsFixed(2)} ${S.of(context).EGP}',
+                  dateOfService: DateFormat('yMMMMd')
+                      .format(DateTime.parse(sessionsList[0].date)),
+                ),
               SizedBox(
                 height: 16.h,
               ),
-              const Visibility(
-                visible: true,
-                child: LastVisitSummaryContainer(
-                    serviceInfo: 'تغيير زيت كامل + فلتر',
-                    price: '150 ر.س',
-                    dateOfService: '10/10/2022'),
-              ),
-              SizedBox(
-                height: 16.h,
-              ),
+              sessionsList.isNotEmpty
+                  ? (sessionsList.length > 1
+                      ? LastVisitSummaryContainer(
+                          serviceInfo: 'تغيير زيت كامل + فلتر',
+                          price:
+                              '${sessionsList[1].cost.toStringAsFixed(2)} ${S.of(context).EGP}',
+                          dateOfService: DateFormat('yMMMMd')
+                              .format(DateTime.parse(sessionsList[1].date)),
+                        )
+                      : const SizedBox.shrink())
+                  : const SizedBox.shrink(),
             ],
           ),
         ),
@@ -79,3 +86,5 @@ class LatestServices extends StatelessWidget {
     );
   }
 }
+//pass data to list view
+//cache data
