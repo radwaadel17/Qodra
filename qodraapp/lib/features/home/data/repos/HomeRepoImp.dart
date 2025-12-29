@@ -80,6 +80,7 @@ class HomeRepoImp implements HomeRepo {
           localResult.isNotEmpty) {
         return Right(localResult);
       }
+      print('${localResult == null}');
       bool hasInternet = await InternetConnection().hasInternetAccess;
       if (!hasInternet) {
         return localResult != null && localResult.isNotEmpty

@@ -62,6 +62,11 @@ class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
     );
     List<dynamic> data = response.data['message'] ;
     List<ServiceEntity> sessionsList = getLatestServicesList(data);
+    var box = Hive.box<ServiceEntity>(servicesDataKeyBox);
+    await box.clear() ; 
+    for(var service in sessionsList){
+      box.add(service);
+    }
     return sessionsList ;
   }
 }

@@ -28,6 +28,7 @@ void main() async {
   await Hive.initFlutter();
   Hive.registerAdapter(UserInfoEntityAdapter());
   Hive.registerAdapter(CarsInfoEntityAdapter());
+  Hive.registerAdapter(ServiceEntityAdapter());
   await Hive.openBox<UserInfoEntity>(userInfoDataKeyBox);
   await Hive.openBox<CarsInfoEntity>(carsInfoDataKeyBox);
   await Hive.openBox<ServiceEntity>(servicesDataKeyBox);

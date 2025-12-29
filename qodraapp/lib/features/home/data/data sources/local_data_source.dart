@@ -7,7 +7,7 @@ import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
 abstract class HomeLocalDataSource {
   UserInfoEntity? fetchUserInfo();
   List<CarsInfoEntity>? fetchCarsInfo();
-   List<ServiceEntity>? fetchServicesInfo();
+  List<ServiceEntity>? fetchServicesInfo();
 }
 
 class HomeLocalDataSourceImpl implements HomeLocalDataSource {
@@ -22,7 +22,7 @@ class HomeLocalDataSourceImpl implements HomeLocalDataSource {
     var CarsInfobox = Hive.box<CarsInfoEntity>(carsInfoDataKeyBox);
     return CarsInfobox.values.toList();
   }
-  
+  @override
   List<ServiceEntity>? fetchServicesInfo(){
     var servicesInfoBox = Hive.box<ServiceEntity>(servicesDataKeyBox);
     return servicesInfoBox.values.toList();
