@@ -153,7 +153,9 @@
   "no_internet": "No internet connection",
   "unexpected_error": "Unexpected error, please try again",
   "general_server_error": "Oops, there was an error, please try again" , 
-  "NoInternetConnection": "No Internet Connection"
+  "NoInternetConnection": "No Internet Connection",
+   
+  "Km" : "Km"
   
 }
    

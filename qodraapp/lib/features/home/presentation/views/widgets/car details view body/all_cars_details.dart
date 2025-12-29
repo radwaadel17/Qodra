@@ -1,15 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:intl/intl.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_shadow.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
+import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/car_name.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/car_row_details.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 class AllCarDetails extends StatelessWidget {
-  const AllCarDetails({super.key});
+  const AllCarDetails({super.key, required this.carsInfoEntity});
+  final CarsInfoEntity carsInfoEntity ; 
 
   @override
   Widget build(BuildContext context) {
@@ -26,13 +29,13 @@ class AllCarDetails extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.end,
             children: [
-              const CarName(txt: ' تويوتا كورولا'),
+              CarName(txt: carsInfoEntity.carModel!),
               SizedBox(
                 height: 20.h,
               ),
               CarRowDatails(
                 txt1: S.of(context).model,
-                txt2: '2020',
+                txt2: carsInfoEntity.make!,
                 textStyle: AppTextStyles.text16Medium,
               ),
               SizedBox(
@@ -40,42 +43,36 @@ class AllCarDetails extends StatelessWidget {
               ),
               CarRowDatails(
                   txt1: S.of(context).plateNumber,
-                  txt2: 'XYZ-123',
-                  textStyle: AppTextStyles.text16Medium),
-              SizedBox(
-                height: 20.h,
-              ),
-              CarRowDatails(
-                  txt1: S.of(context).oilStatus,
-                  txt2: 'جيدة',
+                  txt2: carsInfoEntity.plateNumber!,
                   textStyle: AppTextStyles.text16Medium),
               SizedBox(
                 height: 20.h,
               ),
               CarRowDatails(
                   txt1: S.of(context).currentKilometers,
-                  txt2: '65,000 كم',
+                  txt2: '${carsInfoEntity.currentKm}' , 
                   textStyle: AppTextStyles.text16Medium),
               SizedBox(
                 height: 20.h,
               ),
               CarRowDatails(
                   txt1: S.of(context).oilType,
-                  txt2: '5W-30 Synthetic',
+                  txt2: carsInfoEntity.oilType,
                   textStyle: AppTextStyles.text16Medium),
               SizedBox(
                 height: 20.h,
               ),
               CarRowDatails(
                   txt1: S.of(context).lastOilChange,
-                  txt2: '65,000 كم',
+                  txt2: DateFormat('yMMMMd').format(DateTime.parse(
+                      carsInfoEntity.lastChange!)),
                   textStyle: AppTextStyles.text16Medium),
               SizedBox(
                 height: 20.h,
               ),
               CarRowDatails(
                   txt1: S.of(context).nextChangeAfter,
-                  txt2: '15 سبتمبر 2025',
+                  txt2: '${carsInfoEntity.nextChange}',
                   textStyle: AppTextStyles.text16Medium),
               SizedBox(
                 height: 20.h,

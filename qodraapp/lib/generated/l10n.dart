@@ -1234,6 +1234,11 @@ class S {
       args: [],
     );
   }
+
+  /// `Km`
+  String get Km {
+    return Intl.message('Km', name: 'Km', desc: '', args: []);
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

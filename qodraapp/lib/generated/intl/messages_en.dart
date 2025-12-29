@@ -39,6 +39,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Car Details",
     ),
     "EGP": MessageLookupByLibrary.simpleMessage(" EGP"),
+    "Km": MessageLookupByLibrary.simpleMessage("Km"),
     "LatestServices": MessageLookupByLibrary.simpleMessage("Latest Services"),
     "NoInternetConnection": MessageLookupByLibrary.simpleMessage(
       "No Internet Connection",

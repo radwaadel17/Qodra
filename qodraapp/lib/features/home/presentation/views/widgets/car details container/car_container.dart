@@ -44,7 +44,7 @@ class CarContainer extends StatelessWidget {
               ),
               CarRowDatails(
                   txt1: S.of(context).plateNumber,
-                  txt2: carsInfoEntity.plateNumber),
+                  txt2: carsInfoEntity.plateNumber!),
               SizedBox(
                 height: 10.h,
               ),
@@ -53,7 +53,7 @@ class CarContainer extends StatelessWidget {
               const Spacer(),
               DetalisText(
                 onTap: () {
-                  Navigator.pushNamed(context, RoutesName.carDetailsScreen);
+                  Navigator.pushNamed(context, RoutesName.carDetailsScreen , arguments: carsInfoEntity);
                 },
                 mainAxisAlignment: MainAxisAlignment.end,
               )

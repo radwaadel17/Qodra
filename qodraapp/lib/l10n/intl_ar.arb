@@ -153,7 +153,9 @@
   "no_internet": "لا يوجد اتصال بالإنترنت",
   "unexpected_error": "حدث خطأ غير متوقع، يرجى المحاولة مرة أخرى",
   "general_server_error": "عذراً، حدث خطأ ما، يرجى المحاولة مرة أخرى" , 
-  "NoInternetConnection": "لا يوجد اتصال بالإنترنت"
+  "NoInternetConnection": "لا يوجد اتصال بالإنترنت" ,
+
+  "Km" : "كم"
    
 
 }

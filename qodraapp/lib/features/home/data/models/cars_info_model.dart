@@ -1,8 +1,8 @@
 import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
 
 class CarsInfoModel extends CarsInfoEntity {
-  final int currentKm;
   final String customerId;
+
   CarsInfoModel({
     required super.id,
     required super.carModel,
@@ -10,8 +10,10 @@ class CarsInfoModel extends CarsInfoEntity {
     required super.year,
     required super.plateNumber,
     required super.oilType,
-    required this.currentKm,
+    required super.currentKm,
     required this.customerId,
+    required super.nextChange,
+    required super.lastChange,
   });
 
   @override
@@ -29,6 +31,8 @@ class CarsInfoModel extends CarsInfoEntity {
       currentKm: json['currentKm'],
       oilType: json['oilType'],
       customerId: json['customerId'],
+      nextChange: json['nextChange'], 
+      lastChange: json['lastChange'] , 
     );
   }
 }
