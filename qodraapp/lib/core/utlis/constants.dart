@@ -14,10 +14,17 @@ const String tokenSecureKey = 'userToken';
 const String userIdSecureKey = 'UserId';
 const String userIdToken =
     'http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier';
+
+//---------------------------------------------------------
 const String userInfoDataKeyBox = 'userInfoDataKey';
 const String userInfoDataKey = 'userInfoDataKey';
 const String carsInfoDataKeyBox = 'carsInfoDataBox';
+const String servicesDataKeyBox = 'servicesDataKeyBox';
+//---------------------------------------------------------
+
 const String isLoggedInKey = 'isLoggedInKey';
 const String viewOnboarding = 'viewOnboarding';
 const String selectedLang = 'selectedLang';
 const String selectedLanguageType = 'selectedLanguageType';
+
+

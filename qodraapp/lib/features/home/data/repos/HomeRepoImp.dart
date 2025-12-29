@@ -74,6 +74,18 @@ class HomeRepoImp implements HomeRepo {
   Future<Either<Faluire, List<ServiceEntity>>> getLatestServicesInfo(
       {required String userId, bool? isRefresh}) async {
     try {
+      List<ServiceEntity>? localResult = localDataSource.fetchServicesInfo();
+      if ((isRefresh == false || isRefresh == null) &&
+          localResult != null &&
+          localResult.isNotEmpty) {
+        return Right(localResult);
+      }
+      bool hasInternet = await InternetConnection().hasInternetAccess;
+      if (!hasInternet) {
+        return localResult != null && localResult.isNotEmpty
+            ? Right(localResult)
+            : Left(ServerFailure(errorMessage: "No Internet Connection"));
+      }
       List<ServiceEntity> sessionsList =
           await remoteDataSource.getLatestServicesInfo(userId: userId);
       return right(sessionsList);

@@ -109,18 +109,21 @@ class _HomeViewBodyState extends State<HomeViewBody> {
           .getCarsInfo(token: token, id: id, isRefresh: isRefresh);
     }
   }
-  fetchLatestServicesData() async {
+
+  fetchLatestServicesData({bool? isRefresh}) async {
     String id = await SecurePrefs.getString(userIdSecureKey) ?? "";
     String token = await SecurePrefs.getString(tokenSecureKey) ?? "";
 
     if (id.isNotEmpty && token.isNotEmpty) {
       // ignore: use_build_context_synchronously
-     BlocProvider.of<LatestServicesCubit>(context).getLatestServicesInfo(userId: id) ; 
+      BlocProvider.of<LatestServicesCubit>(context)
+          .getLatestServicesInfo(userId: id, isRefresh: isRefresh);
     }
   }
 
   Future<void> onRefresh() async {
     await fetchUserData();
     await fetchCarsData(isRefresh: true);
+    await fetchLatestServicesData(isRefresh: true);
   }
 }
