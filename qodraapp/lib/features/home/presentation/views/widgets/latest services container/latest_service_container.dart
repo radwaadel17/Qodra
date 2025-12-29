@@ -19,6 +19,7 @@ class LatestServices extends StatelessWidget {
   });
   final bool isLoading;
   final List<ServiceEntity> sessionsList;
+
   @override
   Widget build(BuildContext context) {
     return Skeletonizer(
@@ -45,7 +46,8 @@ class LatestServices extends StatelessWidget {
                     const Spacer(),
                     GestureDetector(
                         onTap: () => Navigator.pushNamed(
-                            context, RoutesName.servicesHistoryScreen , arguments: sessionsList),
+                            context, RoutesName.servicesHistoryScreen,
+                            arguments: sessionsList),
                         child: Text(
                           S.of(context).ViewAll,
                           style: AppTextStyles.text14Medium
@@ -59,11 +61,12 @@ class LatestServices extends StatelessWidget {
               ),
               if (sessionsList.isNotEmpty)
                 LastVisitSummaryContainer(
-                  serviceInfo: sessionsList[sessionsList.length - 1].description!,
+                  serviceInfo:
+                      sessionsList[sessionsList.length - 1].description!,
                   price:
                       '${sessionsList[0].cost!.toStringAsFixed(2)} ${S.of(context).EGP}',
-                  dateOfService: DateFormat('yMMMMd')
-                      .format(DateTime.parse(sessionsList[0].date!)),
+                  dateOfService: DateFormat('yMMMMd').format(DateTime.parse(
+                      sessionsList[sessionsList.length - 1].date!)),
                 ),
               SizedBox(
                 height: 16.h,
@@ -71,11 +74,13 @@ class LatestServices extends StatelessWidget {
               sessionsList.isNotEmpty
                   ? (sessionsList.length > 1
                       ? LastVisitSummaryContainer(
-                          serviceInfo: sessionsList[sessionsList.length - 2].description!,
+                          serviceInfo: sessionsList[sessionsList.length - 2]
+                              .description!,
                           price:
                               '${sessionsList[sessionsList.length - 2].cost!.toStringAsFixed(2)} ${S.of(context).EGP}',
-                          dateOfService: DateFormat('yMMMMd')
-                              .format(DateTime.parse(sessionsList[1].date!)),
+                          dateOfService: DateFormat('yMMMMd').format(
+                              DateTime.parse(
+                                  sessionsList[sessionsList.length - 2].date!)),
                         )
                       : const SizedBox.shrink())
                   : const SizedBox.shrink(),
@@ -86,5 +91,7 @@ class LatestServices extends StatelessWidget {
     );
   }
 }
+
+
 //pass data to list view
 //cache data

@@ -8,11 +8,37 @@ import 'package:qodraapp/features/home/presentation/views/widgets/service%20hist
 import 'package:qodraapp/features/home/presentation/views/widgets/service%20history%20view%20body/price_container.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/service%20history%20view%20body/service_date_and_num.dart';
 
-class ServiceHistoryItem extends StatelessWidget {
+class ServiceHistoryItem extends StatefulWidget {
   const ServiceHistoryItem(
       {super.key, required this.serviceEntity, required this.serviceNum});
   final ServiceEntity serviceEntity;
   final int serviceNum;
+
+  @override
+  State<ServiceHistoryItem> createState() => _ServiceHistoryItemState();
+}
+
+class _ServiceHistoryItemState extends State<ServiceHistoryItem> {
+  List<String> serviceNameList = [];
+  String serviceName = ' ';
+
+  String getServiceName() {
+    if (widget.serviceEntity.filterChanged == true) {
+      serviceNameList.add('تغيير زيت المحرك');
+    }
+    List<String>? additionalServices = widget.serviceEntity.additionalServices;
+    if (additionalServices != null) {
+      serviceNameList.addAll(widget.serviceEntity.additionalServices!);
+    }
+    serviceName = serviceNameList.join(' + ');
+    return serviceName;
+  }
+  @override
+  void initState() {
+    // TODO: implement initState
+    super.initState();
+    getServiceName() ;
+  }
   @override
   Widget build(BuildContext context) {
     return Padding(
@@ -29,29 +55,29 @@ class ServiceHistoryItem extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  CarName(txt: serviceEntity.carModel!),
+                  CarName(txt: widget.serviceEntity.carModel!),
                   SizedBox(
                     height: 24.h,
                   ),
                   Flexible(
                     child: Text(
-                     serviceEntity.description!,
+                      serviceName,
                       style: AppTextStyles.text16Medium,
                     ),
                   ),
                   SizedBox(
                     height: 16.h,
                   ),
-                  serviceEntity.filterChanged!
+                  widget.serviceEntity.filterChanged!
                       ? OilTypeAndKMColumn(
-                          serviceNum: serviceNum,
-                          serviceEntity: serviceEntity,
+                          serviceNum: widget.serviceNum,
+                          serviceEntity: widget.serviceEntity,
                         )
                       : ServiceDateAndNum(
-                          serviceNum: serviceNum,
-                          serviceEntity: serviceEntity,
+                          serviceNum: widget.serviceNum,
+                          serviceEntity: widget.serviceEntity,
                         ),
-                  PriceContainer(serviceEntity: serviceEntity),
+                  PriceContainer(serviceEntity: widget.serviceEntity),
                   SizedBox(
                     height: 16.h,
                   ),
