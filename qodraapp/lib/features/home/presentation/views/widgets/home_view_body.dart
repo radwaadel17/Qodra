@@ -10,7 +10,6 @@ import 'package:qodraapp/features/home/presentation/manager/userInfoCubit/userIn
 import 'package:qodraapp/features/home/presentation/views/widgets/bloc_builder_app_bar.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/bloc_builder_cars_info.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/latest%20services%20container/bloc_builder_latest_services.dart';
-import 'package:qodraapp/features/home/presentation/views/widgets/oil_change_reminder.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/rank%20container/rank_container.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20container/workshop_container.dart';
 
@@ -55,14 +54,7 @@ class _HomeViewBodyState extends State<HomeViewBody> {
               ),
             ),
             const BlocBuilderCarsInfo(),
-            SliverToBoxAdapter(
-              child: SizedBox(
-                height: 16.h,
-              ),
-            ),
-            const SliverToBoxAdapter(
-              child: OilChangeReminderContainer(txt: 'يومين'),
-            ),
+            
             SliverToBoxAdapter(
               child: SizedBox(
                 height: 16.h,
