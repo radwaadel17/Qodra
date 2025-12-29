@@ -3,7 +3,9 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
+import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20container/details_opening_of_workshop.dart';
 
 class NameAndAdressOfWorkShop extends StatelessWidget {
   const NameAndAdressOfWorkShop({
@@ -43,6 +45,15 @@ class NameAndAdressOfWorkShop extends StatelessWidget {
                 style: AppTextStyles.text12Regular
                     .copyWith(color: AppColors.darkGray),
               )),
+              Expanded(
+                child: DetailsAndOpeninigOfWorkshop(
+                  onTap: () {
+                    Navigator.pushNamed(
+                        context, RoutesName.workshopDetailsScreen);
+                  },
+                ),
+              ),
+              
             ],
           ),
         ],

@@ -25,7 +25,6 @@ class WorkShopInfoContainer extends StatelessWidget {
           children: [
             const NameAndOpeningRow(
               workshopName: 'ورشة أوتو فيكس للخدمات',
-              isOpenNow: false,
             ),
             SizedBox(
               height: 16.h,
