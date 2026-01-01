@@ -3,12 +3,15 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/services/shared_perefrences.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
+import 'package:qodraapp/features/chatbot/domain/entities/messageEntity.dart';
 import 'package:qodraapp/features/chatbot/presentation/views/widgets/customBubble.dart';
 import 'package:qodraapp/features/chatbot/presentation/views/widgets/ai_photo.dart';
 
 class AiBubble extends StatefulWidget {
-  const AiBubble({super.key, required this.msg});
+  const AiBubble({super.key, required this.msg,  this.LoadingWidget, required this.messageEntity});
   final String msg;
+  final Widget? LoadingWidget ; 
+  final MessageEntity messageEntity ; 
   @override
   State<AiBubble> createState() => _AiBubbleState();
 }
@@ -37,6 +40,7 @@ class _AiBubbleState extends State<AiBubble> {
                   child: Align(
                       alignment: AlignmentDirectional.topStart,
                       child: CustomBubble(
+                        messageEntity: widget.messageEntity,
                           isArabic: isArabic,
                           message: widget.msg,
                           isUser: false)))
