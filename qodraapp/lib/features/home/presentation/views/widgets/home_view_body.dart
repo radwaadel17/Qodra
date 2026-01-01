@@ -7,6 +7,7 @@ import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/features/home/presentation/manager/car_info_cubit.dart/car_info_cubit.dart';
 import 'package:qodraapp/features/home/presentation/manager/latest_services_cubit.dart/latest_services_cubit.dart';
 import 'package:qodraapp/features/home/presentation/manager/userInfoCubit/userInfoCubit.dart';
+import 'package:qodraapp/features/home/presentation/manager/workshop_info_cubit/workshop_cubit.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/bloc_builder_app_bar.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/bloc_builder_cars_info.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/latest%20services%20container/bloc_builder_latest_services.dart';
@@ -111,6 +112,13 @@ class _HomeViewBodyState extends State<HomeViewBody> {
           .getLatestServicesInfo(userId: id, isRefresh: isRefresh);
     }
   }
+    fetchWorkShopData({bool? isRefresh}) async {
+    String token = await SecurePrefs.getString(tokenSecureKey) ?? "";
+    if (token.isNotEmpty) {
+      // ignore: use_build_context_synchronously
+      BlocProvider.of<WorkShopCubit>(context).getWorkShopInfo(token: token);
+    }
+   }
 
   Future<void> onRefresh() async {
     await fetchUserData();

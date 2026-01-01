@@ -76,7 +76,9 @@ class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
   @override
   Future<WorkShopEntity> getWorkShopInfo({required String token}) async {
     Response response =
-        await apiServices.getData(endPoint: '/api/User/GetWorkshop');
+        await apiServices.getData(endPoint: '/api/User/GetWorkshop' , 
+        token: token
+        );
     Map<String, dynamic> data = response.data['data'];
     WorkShopEntity workShopEntity = WorkShopEntity.fromJson(data);
     var box = Hive.box<WorkShopEntity>(workShopsDataBox);

@@ -5,8 +5,8 @@ import 'package:qodraapp/features/home/presentation/manager/workshop_info_cubit/
 class WorkShopCubit extends Cubit<WorkShopInfoStates> {
   WorkShopCubit(this.homeRepo) : super(WorkShopInfoInitailState());
   HomeRepo homeRepo;
-  Future<void> getCarsInfo(
-      {required String token, required String id, bool? isRefresh}) async {
+  Future<void> getWorkShopInfo(
+      {required String token ,bool? isRefresh}) async {
     emit(WorkShopInfoLoadingState());
     final result =
         await homeRepo.getWorkShopInfo(token: token, isRefresh: isRefresh);
