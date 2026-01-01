@@ -23,6 +23,8 @@ class _CustomChatTextFieldState extends State<CustomChatTextField> {
     return TextField(
       controller: widget.textEditingController,
       onChanged: widget.onChanged,
+       minLines: 1, 
+       maxLines: 5,
       decoration: InputDecoration(
           contentPadding: EdgeInsets.all(8.r),
           hintText: widget.txt,
