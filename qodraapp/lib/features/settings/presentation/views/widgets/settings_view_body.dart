@@ -86,7 +86,7 @@ class SettingsViewBody extends StatelessWidget {
   //-----------------------------------
   void logout(BuildContext context) {
     var userBox = Hive.box<UserInfoEntity>(userInfoDataKeyBox);
-    var carBox = Hive.box<CarsInfoEntity>(carsInfoDataKeyBox);
+    var carBox = Hive.box<CarsInfoEntity>(carsInfoDataBox);
     showWarningDialog(
       context,
       reject: () {

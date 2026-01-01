@@ -8,12 +8,14 @@ import 'package:qodraapp/features/home/data/models/user_info_model.dart';
 import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/lastest_services_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
+import 'package:qodraapp/features/home/domain/entities/work_shop_entity.dart';
 
 abstract class HomeRemoteDataSource {
   Future<UserInfoEntity> getUserInfo({required String id});
   Future<List<CarsInfoEntity>> getCarsInfo(
       {required String customerId, required String token});
   Future<List<ServiceEntity>> getLatestServicesInfo({required String userId});
+  Future<WorkShopEntity> getWorkShopInfo({required String token});
 }
 
 class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
@@ -40,7 +42,7 @@ class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
         token: token,
         queryParameters: {'UserId': customerId},
         endPoint: '/api/Car/GetAllCarsForUser');
-    var box = Hive.box<CarsInfoEntity>(carsInfoDataKeyBox);
+    var box = Hive.box<CarsInfoEntity>(carsInfoDataBox);
     List<dynamic> data = response.data['data'];
     List<CarsInfoEntity> cars = getCarsData(data);
     await box.clear();
@@ -61,16 +63,28 @@ class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
     });
     List<dynamic> data = response.data['message'];
     List<ServiceEntity> sessionsList = getLatestServicesList(data);
-    var box = Hive.box<ServiceEntity>(servicesDataKeyBox);
+    var box = Hive.box<ServiceEntity>(servicesDataBox);
     await box.clear();
     for (var service in sessionsList) {
       box.add(service);
     }
     return sessionsList;
   }
-}
 
 //--------------------------------------------------------
+
+  @override
+  Future<WorkShopEntity> getWorkShopInfo({required String token}) async {
+    Response response =
+        await apiServices.getData(endPoint: '/api/User/GetWorkshop');
+    Map<String, dynamic> data = response.data['data'];
+    WorkShopEntity workShopEntity = WorkShopEntity.fromJson(data);
+    var box = Hive.box<WorkShopEntity>(workShopsDataBox);
+    await box.clear();
+    box.put(workShopsDataKey, workShopEntity);
+    return workShopEntity;
+  }
+}
 
 List<CarsInfoModel> getCarsData(List<dynamic> data) {
   List<CarsInfoModel> cars = [];

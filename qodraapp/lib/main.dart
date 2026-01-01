@@ -32,9 +32,9 @@ void main() async {
   Hive.registerAdapter(ServiceEntityAdapter());
   Hive.registerAdapter(WorkShopEntityAdapter());
   await Hive.openBox<UserInfoEntity>(userInfoDataKeyBox);
-  await Hive.openBox<CarsInfoEntity>(carsInfoDataKeyBox);
-  await Hive.openBox<ServiceEntity>(servicesDataKeyBox);
-  await Hive.openBox<WorkShopEntity>(workShopsDataKeyBox);
+  await Hive.openBox<CarsInfoEntity>(carsInfoDataBox);
+  await Hive.openBox<ServiceEntity>(servicesDataBox);
+  await Hive.openBox<WorkShopEntity>(workShopsDataBox);
   Bloc.observer = MyBlocObserver();
   runApp(
     DevicePreview(

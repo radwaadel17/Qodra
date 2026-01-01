@@ -3,11 +3,13 @@ import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/lastest_services_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
+import 'package:qodraapp/features/home/domain/entities/work_shop_entity.dart';
 
 abstract class HomeLocalDataSource {
   UserInfoEntity? fetchUserInfo();
   List<CarsInfoEntity>? fetchCarsInfo();
   List<ServiceEntity>? fetchServicesInfo();
+  WorkShopEntity? fetchWorkShopInfo();
 }
 
 class HomeLocalDataSourceImpl implements HomeLocalDataSource {
@@ -19,13 +21,19 @@ class HomeLocalDataSourceImpl implements HomeLocalDataSource {
 
   @override
   List<CarsInfoEntity>? fetchCarsInfo() {
-    var CarsInfobox = Hive.box<CarsInfoEntity>(carsInfoDataKeyBox);
+    var CarsInfobox = Hive.box<CarsInfoEntity>(carsInfoDataBox);
     return CarsInfobox.values.toList();
   }
 
   @override
   List<ServiceEntity>? fetchServicesInfo() {
-    var servicesInfoBox = Hive.box<ServiceEntity>(servicesDataKeyBox);
+    var servicesInfoBox = Hive.box<ServiceEntity>(servicesDataBox);
     return servicesInfoBox.values.toList();
+  }
+
+  @override
+  WorkShopEntity? fetchWorkShopInfo() {
+    var workShopInfoBox = Hive.box<WorkShopEntity>(workShopsDataBox);
+    return workShopInfoBox.get(workShopsDataKey);
   }
 }

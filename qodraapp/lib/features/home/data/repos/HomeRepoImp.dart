@@ -7,6 +7,7 @@ import 'package:qodraapp/features/home/data/data%20sources/remote_data_source.da
 import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/lastest_services_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
+import 'package:qodraapp/features/home/domain/entities/work_shop_entity.dart';
 import 'package:qodraapp/features/home/domain/repos/home_repo.dart';
 
 class HomeRepoImp implements HomeRepo {
@@ -80,7 +81,6 @@ class HomeRepoImp implements HomeRepo {
           localResult.isNotEmpty) {
         return Right(localResult);
       }
-      print('${localResult == null}');
       bool hasInternet = await InternetConnection().hasInternetAccess;
       if (!hasInternet) {
         return localResult != null && localResult.isNotEmpty
@@ -90,6 +90,33 @@ class HomeRepoImp implements HomeRepo {
       List<ServiceEntity> sessionsList =
           await remoteDataSource.getLatestServicesInfo(userId: userId);
       return right(sessionsList);
+    } catch (e) {
+      if (e is DioException) {
+        return left(ServerFailure.FromDioError(e));
+      }
+      return left(ServerFailure(errorMessage: e.toString()));
+    }
+  }
+
+  //--------------------------------------------------------
+
+  @override
+  Future<Either<Faluire, WorkShopEntity>> getWorkShopInfo(
+      {required String token, bool? isRefresh}) async {
+    try {
+      WorkShopEntity? localResult = localDataSource.fetchWorkShopInfo();
+      if ((isRefresh == false || isRefresh == null) && localResult != null) {
+        return Right(localResult);
+      }
+      bool hasInternet = await InternetConnection().hasInternetAccess;
+      if (!hasInternet) {
+        return localResult != null
+            ? Right(localResult)
+            : Left(ServerFailure(errorMessage: "No Internet Connection"));
+      }
+      WorkShopEntity workShopEntity =
+          await remoteDataSource.getWorkShopInfo(token: token);
+      return right(workShopEntity);
     } catch (e) {
       if (e is DioException) {
         return left(ServerFailure.FromDioError(e));

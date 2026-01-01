@@ -23,13 +23,7 @@ class WorkShopEntity {
     this.workingHours,
     this.serviceTypes,
   });
-
-  @override
-  String toString() {
-    return 'WorkShopEntity(name: $name, address: $address, phoneNumber: $phoneNumber, whats: $whats, workingHours: $workingHours, serviceTypes: $serviceTypes)';
-  }
-
-  factory WorkShopEntity.fromMap(Map<String, dynamic> data) {
+  factory WorkShopEntity.fromJson(Map<String, dynamic> data) {
     return WorkShopEntity(
       name: data['name'] as String?,
       address: data['address'] as String?,

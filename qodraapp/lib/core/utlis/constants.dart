@@ -18,9 +18,12 @@ const String userIdToken =
 //---------------------------------------------------------
 const String userInfoDataKeyBox = 'userInfoDataKey';
 const String userInfoDataKey = 'userInfoDataKey';
-const String carsInfoDataKeyBox = 'carsInfoDataBox';
-const String servicesDataKeyBox = 'servicesDataKeyBox';
-const String workShopsDataKeyBox = 'WorkShopDataKeyBox';
+const String carsInfoDataBox = 'carsInfoDataBox';
+const String servicesDataBox = 'servicesDataBox';
+const String workShopsDataBox = 'WorkShopDataBox';
+const String workShopsDataKey = 'WorkShopDataKey';
+
+
 
 //---------------------------------------------------------
 
