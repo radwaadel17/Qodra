@@ -1,4 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:qodraapp/core/services/service_locator.dart';
+import 'package:qodraapp/features/chatbot/data/repos/ai_repo_imp.dart';
+import 'package:qodraapp/features/chatbot/presentation/manager/ai_cubit/ai_cubit.dart';
 import 'package:qodraapp/features/chatbot/presentation/views/widgets/chatbot_view_body.dart';
 
 class ChatBotView extends StatelessWidget {
@@ -6,8 +10,11 @@ class ChatBotView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Scaffold(
-      body: ChatBotViewBody(),
+    return BlocProvider(
+      create: (context) => AiCubit(getIt<AiRepoImp>()),
+      child: const Scaffold(
+        body: ChatBotViewBody(),
+      ),
     );
   }
 }

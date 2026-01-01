@@ -3,7 +3,7 @@ import 'package:qodraapp/features/chatbot/domain/repos/ai_repo.dart';
 import 'package:qodraapp/features/chatbot/presentation/manager/ai_cubit/ai_states.dart';
 
 class AiCubit extends Cubit<AiStates> {
-  AiCubit({required this.aiRepo}) : super(AiResponseinit());
+  AiCubit( this.aiRepo) : super(AiResponseinit());
   AiRepo aiRepo;
 
   Future<void> getAiResponse({required String msg}) async {

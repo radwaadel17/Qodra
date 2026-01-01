@@ -34,7 +34,7 @@ class _UserBubbleState extends State<UserBubble> {
                   alignment: AlignmentDirectional.topEnd,
                   child: CustomBubble(
                     isArabic: isArabic,
-                    message: widget.msg,
+                    message:widget.msg,
                     isUser: true,
                   ))),
           const ChatPhoto(img: Assets.imagesUser),

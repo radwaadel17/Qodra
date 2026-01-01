@@ -6,7 +6,7 @@ import 'package:qodraapp/features/chatbot/domain/entities/messageEntity.dart';
 import 'package:qodraapp/features/chatbot/domain/repos/ai_repo.dart';
 
 class AiRepoImp implements AiRepo {
-  RemoteDataSource remoteDataSource;
+  RemoteDataSourceAi remoteDataSource;
   AiRepoImp(this.remoteDataSource);
   @override
   Future<Either<Faluire, MessageEntity>> getAiResponse(

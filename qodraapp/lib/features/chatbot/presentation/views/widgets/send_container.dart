@@ -21,7 +21,7 @@ class SendContainer extends StatelessWidget {
           height: 24.h,
           width: 24.w,
           child: TextButton(
-              onPressed: () {},
+              onPressed: onPressed,
               child: SvgPicture.asset(
                 Assets.imagesArrowChat,
                 fit: BoxFit.contain,

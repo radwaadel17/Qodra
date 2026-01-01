@@ -8,7 +8,11 @@ import 'package:qodraapp/generated/l10n.dart';
 class SendTextRow extends StatelessWidget {
   const SendTextRow({
     super.key,
+    this.onPressed,
+    required this.textEditingController,
   });
+  final Function()? onPressed;
+  final TextEditingController textEditingController;
   @override
   Widget build(BuildContext context) {
     return Padding(
@@ -16,12 +20,14 @@ class SendTextRow extends StatelessWidget {
       child: Row(
         children: [
           Expanded(
-              child: CustomChatTextField(txt: S.of(context).input_placeholder)),
+              child: CustomChatTextField(
+                  textEditingController: textEditingController,
+                  txt: S.of(context).input_placeholder)),
           SizedBox(
             width: 5.h,
           ),
           SendContainer(
-            onPressed: () {},
+            onPressed: onPressed,
           ),
         ],
       ),

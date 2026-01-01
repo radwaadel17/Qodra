@@ -1,6 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/widgets.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:qodraapp/features/chatbot/domain/entities/messageEntity.dart';
+import 'package:qodraapp/features/chatbot/presentation/manager/ai_cubit/ai_cubit.dart';
+import 'package:qodraapp/features/chatbot/presentation/manager/ai_cubit/ai_states.dart';
 import 'package:qodraapp/features/chatbot/presentation/views/widgets/ai_bubble.dart';
 import 'package:qodraapp/features/chatbot/presentation/views/widgets/send_text_row.dart';
 import 'package:qodraapp/features/chatbot/presentation/views/widgets/user_bubble.dart';
@@ -13,26 +17,41 @@ class ChatBotViewBody extends StatefulWidget {
 }
 
 class _ChatBotViewBodyState extends State<ChatBotViewBody> {
-  final List<Widget> test = const [
-    AiBubble(
-        msg:
-            'أهلاً بيك! أنا مساعدك الذكي، جاهز أجاوبك على كل الأسئلة المهمة عن سيارتك وخدمات الورشة. مرحبًا! اسألني عن الصيانة، المواعيد، أو العروض المتاحة، وأنا هجاوبك فورًا'),
-    UserBubble(
-      msg: 'ما افضل نوع زيت',
-    ),
-  ];
+  TextEditingController textEditingController = TextEditingController();
+  final List<MessageEntity> messages = [];
   @override
   Widget build(BuildContext context) {
     return Column(
       children: [
-        Expanded(
-            child: ListView.builder(
-          itemCount: test.length,
-          itemBuilder: (context, index) {
-            return test[index];
+        BlocBuilder<AiCubit, AiStates>(
+          builder: (context, state) {
+            if (state is AiResponseSucsess) {
+              messages.add(state.messageEntity);
+            }
+            return Expanded(
+                child: ListView.builder(
+              itemCount: messages.length,
+              itemBuilder: (context, index) {
+                return messages[index].isUser
+                    ? UserBubble(msg: messages[index].message)
+                    : AiBubble(msg: messages[index].message);
+              },
+            ));
           },
-        )),
-        const SendTextRow(),
+        ),
+        SendTextRow(
+          onPressed: () {
+            setState(() {
+              messages.add(MessageEntity(
+                  isUser: true, message: textEditingController.text));
+            });
+            BlocProvider.of<AiCubit>(context)
+                .getAiResponse(msg: textEditingController.text);
+            //  print('${textEditingController.text}');
+            textEditingController.clear();
+          },
+          textEditingController: textEditingController,
+        ),
         SizedBox(
           height: 10.h,
         ),

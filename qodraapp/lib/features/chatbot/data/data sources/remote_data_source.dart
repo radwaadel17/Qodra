@@ -2,17 +2,17 @@ import 'package:dio/dio.dart';
 import 'package:qodraapp/core/services/api_services.dart';
 import 'package:qodraapp/features/chatbot/domain/entities/messageEntity.dart';
 
-abstract class RemoteDataSource {
+abstract class RemoteDataSourceAi {
   Future<MessageEntity>  getAiResponse({required String msg});
 }
 
-class RemoteDataSourceImp implements RemoteDataSource{
+class RemoteDataSourceImpAi implements RemoteDataSourceAi{
   ApiServices apiServices ; 
-  RemoteDataSourceImp(this.apiServices);
+  RemoteDataSourceImpAi(this.apiServices);
   @override
  Future<MessageEntity> getAiResponse({required String msg}) async {
    Response response = await apiServices.postData(
-    endPoint: '/api/Ai/AskA', 
+    endPoint: '/api/Ai/AskAi', 
     queryParameters: {
       'userPrompt' : msg ,
     }, data: null, isFormData: false,
