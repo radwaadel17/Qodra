@@ -9,7 +9,6 @@ class WorkShopCubit extends Cubit<WorkShopInfoStates> {
       {required String token ,bool? isRefresh}) async {
          
     emit(WorkShopInfoLoadingState());
-    await Future.delayed(const Duration(milliseconds: 300));
     final result =
         await homeRepo.getWorkShopInfo(token: token, isRefresh: isRefresh);
     result.fold(
