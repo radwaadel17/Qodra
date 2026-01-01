@@ -20,5 +20,4 @@ class RemoteDataSourceImp implements RemoteDataSource{
    String data = response.data['response'] ;
    return MessageEntity(isUser: false, message: data); 
   }
-
 }
