@@ -92,6 +92,5 @@ class LatestServices extends StatelessWidget {
   }
 }
 
-
 //pass data to list view
 //cache data

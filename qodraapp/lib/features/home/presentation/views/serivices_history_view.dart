@@ -4,11 +4,13 @@ import 'package:qodraapp/features/home/presentation/views/widgets/service%20hist
 
 class ServiceHistoryView extends StatelessWidget {
   const ServiceHistoryView({super.key, required this.sessionsList});
-  final List<ServiceEntity> sessionsList ;
+  final List<ServiceEntity> sessionsList;
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: ServiceHistoryViewBody(sessionsList:sessionsList ,),
+      body: ServiceHistoryViewBody(
+        sessionsList: sessionsList,
+      ),
     );
   }
 }

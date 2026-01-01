@@ -38,7 +38,8 @@ class _HomeViewState extends State<HomeView> {
         BlocProvider<CarInfoCubit>(
           create: (context) => CarInfoCubit(getIt<HomeRepoImp>()),
         ),
-        BlocProvider(create: (context)=> LatestServicesCubit(getIt<HomeRepoImp>())),
+        BlocProvider(
+            create: (context) => LatestServicesCubit(getIt<HomeRepoImp>())),
       ],
 
       // ignore: deprecated_member_use

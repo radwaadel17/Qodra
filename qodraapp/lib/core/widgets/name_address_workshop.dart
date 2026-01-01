@@ -53,7 +53,6 @@ class NameAndAdressOfWorkShop extends StatelessWidget {
                   },
                 ),
               ),
-              
             ],
           ),
         ],

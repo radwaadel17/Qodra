@@ -16,6 +16,7 @@ import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/lastest_services_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
+import 'package:qodraapp/features/home/domain/entities/work_shop_entity.dart';
 import 'package:qodraapp/generated/l10n.dart';
 import 'package:device_preview/device_preview.dart';
 import 'package:hive_flutter/hive_flutter.dart';
@@ -29,9 +30,11 @@ void main() async {
   Hive.registerAdapter(UserInfoEntityAdapter());
   Hive.registerAdapter(CarsInfoEntityAdapter());
   Hive.registerAdapter(ServiceEntityAdapter());
+  Hive.registerAdapter(WorkShopEntityAdapter());
   await Hive.openBox<UserInfoEntity>(userInfoDataKeyBox);
   await Hive.openBox<CarsInfoEntity>(carsInfoDataKeyBox);
   await Hive.openBox<ServiceEntity>(servicesDataKeyBox);
+  await Hive.openBox<WorkShopEntity>(workShopsDataKeyBox);
   Bloc.observer = MyBlocObserver();
   runApp(
     DevicePreview(
@@ -60,7 +63,6 @@ class Qodra extends StatelessWidget {
             SharedPrefs.setString(
                 selectedLanguageType, state.locale.languageCode);
           }
-          print('Selected Language: ${locale.languageCode}');
           return MaterialApp(
             theme: ThemeData(
               scaffoldBackgroundColor: AppColors.white,

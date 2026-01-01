@@ -34,7 +34,10 @@ class PageViewOfCarDetails extends StatelessWidget {
                       carModel: '',
                       plateNumber: '',
                       oilType: '',
-                      year: 2020, nextChange: 1, lastChange: '', currentKm: 0)
+                      year: 2020,
+                      nextChange: 1,
+                      lastChange: '',
+                      currentKm: 0)
                   : cars[index],
             );
           }),

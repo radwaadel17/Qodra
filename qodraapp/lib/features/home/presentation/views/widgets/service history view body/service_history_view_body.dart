@@ -6,8 +6,7 @@ import 'package:qodraapp/generated/l10n.dart';
 
 class ServiceHistoryViewBody extends StatelessWidget {
   const ServiceHistoryViewBody({super.key, required this.sessionsList});
-  final List<ServiceEntity> sessionsList ;
-
+  final List<ServiceEntity> sessionsList;
 
   @override
   Widget build(BuildContext context) {
@@ -28,11 +27,8 @@ class ServiceHistoryViewBody extends StatelessWidget {
             padding: EdgeInsets.zero,
             itemCount: sessionsList.length,
             itemBuilder: (context, index) {
-              return 
-               ServiceHistoryItem(
-                  serviceNum: index + 1,
-                  serviceEntity: sessionsList[index] 
-               ) ;
+              return ServiceHistoryItem(
+                  serviceNum: index + 1, serviceEntity: sessionsList[index]);
             },
           ),
         ],

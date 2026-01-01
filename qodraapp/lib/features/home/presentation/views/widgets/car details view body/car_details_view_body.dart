@@ -8,8 +8,8 @@ import 'package:qodraapp/features/home/presentation/views/widgets/oil_change_rem
 import 'package:qodraapp/generated/l10n.dart';
 
 class CarDetailsViewBody extends StatelessWidget {
-  const CarDetailsViewBody({super.key,required this.carsInfoEntity});
-   final CarsInfoEntity carsInfoEntity ; 
+  const CarDetailsViewBody({super.key, required this.carsInfoEntity});
+  final CarsInfoEntity carsInfoEntity;
 
   @override
   Widget build(BuildContext context) {
@@ -29,11 +29,14 @@ class CarDetailsViewBody extends StatelessWidget {
                 Navigator.pop(context);
               },
             ),
-             AllCarDetails(carsInfoEntity: carsInfoEntity,),
+            AllCarDetails(
+              carsInfoEntity: carsInfoEntity,
+            ),
             SizedBox(
               height: 10.h,
             ),
-             OilChangeReminderContainer(txt: '${carsInfoEntity.nextChange} ${S.of(context).Km}'),
+            OilChangeReminderContainer(
+                txt: '${carsInfoEntity.nextChange} ${S.of(context).Km}'),
             SizedBox(
               height: 20.h,
             ),

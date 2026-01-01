@@ -20,8 +20,9 @@ class ServiceDateAndNum extends StatelessWidget {
       children: [
         Row(
           children: [
-            Text( DateFormat('yMMMMd')
-                              .format(DateTime.parse(serviceEntity.date!)),
+            Text(
+                DateFormat('yMMMMd')
+                    .format(DateTime.parse(serviceEntity.date!)),
                 style: AppTextStyles.text14Regular
                     .copyWith(color: AppColors.darkGray)),
             const Spacer(),

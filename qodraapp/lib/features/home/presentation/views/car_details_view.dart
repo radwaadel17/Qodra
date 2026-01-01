@@ -4,11 +4,13 @@ import 'package:qodraapp/features/home/presentation/views/widgets/car%20details%
 
 class CarDetailsView extends StatelessWidget {
   const CarDetailsView({super.key, required this.carsInfoEntity});
-  final CarsInfoEntity carsInfoEntity ; 
+  final CarsInfoEntity carsInfoEntity;
   @override
   Widget build(BuildContext context) {
-    return  Scaffold(
-      body: CarDetailsViewBody(carsInfoEntity: carsInfoEntity,),
+    return Scaffold(
+      body: CarDetailsViewBody(
+        carsInfoEntity: carsInfoEntity,
+      ),
     );
   }
 }

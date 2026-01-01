@@ -33,12 +33,14 @@ class _ServiceHistoryItemState extends State<ServiceHistoryItem> {
     serviceName = serviceNameList.join(' + ');
     return serviceName;
   }
+
   @override
   void initState() {
     // TODO: implement initState
     super.initState();
-    getServiceName() ;
+    getServiceName();
   }
+
   @override
   Widget build(BuildContext context) {
     return Padding(

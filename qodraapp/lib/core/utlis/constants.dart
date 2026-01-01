@@ -20,11 +20,11 @@ const String userInfoDataKeyBox = 'userInfoDataKey';
 const String userInfoDataKey = 'userInfoDataKey';
 const String carsInfoDataKeyBox = 'carsInfoDataBox';
 const String servicesDataKeyBox = 'servicesDataKeyBox';
+const String workShopsDataKeyBox = 'WorkShopDataKeyBox';
+
 //---------------------------------------------------------
 
 const String isLoggedInKey = 'isLoggedInKey';
 const String viewOnboarding = 'viewOnboarding';
 const String selectedLang = 'selectedLang';
 const String selectedLanguageType = 'selectedLanguageType';
-
-

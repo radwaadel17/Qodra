@@ -1,11 +1,12 @@
 import 'package:hive_flutter/hive_flutter.dart';
 part 'lastest_services_entity.g.dart';
+
 @HiveType(typeId: 2)
 class ServiceEntity {
   @HiveField(0)
   final String? carModel;
   @HiveField(1)
-  final double? cost;
+  final dynamic cost;
   @HiveField(2)
   final String? oilType;
   @HiveField(3)
@@ -13,7 +14,7 @@ class ServiceEntity {
   @HiveField(4)
   List<String>? additionalServices;
   @HiveField(5)
-  int? numberOfKilometers;
+  dynamic numberOfKilometers;
   @HiveField(6)
   final String? description;
   @HiveField(7)

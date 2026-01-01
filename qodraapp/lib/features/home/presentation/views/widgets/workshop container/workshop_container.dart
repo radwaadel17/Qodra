@@ -37,8 +37,6 @@ class WorkShopContainer extends StatelessWidget {
                 name: 'ورشة أوتو فيكس للخدمات',
                 address: 'مدينة نصر، القاهرة',
               ),
-              
-              
             ],
           ),
         ),

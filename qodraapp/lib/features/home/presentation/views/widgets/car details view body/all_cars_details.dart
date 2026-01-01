@@ -12,7 +12,7 @@ import 'package:qodraapp/generated/l10n.dart';
 
 class AllCarDetails extends StatelessWidget {
   const AllCarDetails({super.key, required this.carsInfoEntity});
-  final CarsInfoEntity carsInfoEntity ; 
+  final CarsInfoEntity carsInfoEntity;
 
   @override
   Widget build(BuildContext context) {
@@ -50,7 +50,7 @@ class AllCarDetails extends StatelessWidget {
               ),
               CarRowDatails(
                   txt1: S.of(context).currentKilometers,
-                  txt2: '${carsInfoEntity.currentKm}' , 
+                  txt2: '${carsInfoEntity.currentKm}',
                   textStyle: AppTextStyles.text16Medium),
               SizedBox(
                 height: 20.h,
@@ -64,8 +64,8 @@ class AllCarDetails extends StatelessWidget {
               ),
               CarRowDatails(
                   txt1: S.of(context).lastOilChange,
-                  txt2: DateFormat('yMMMMd').format(DateTime.parse(
-                      carsInfoEntity.lastChange!)),
+                  txt2: DateFormat('yMMMMd')
+                      .format(DateTime.parse(carsInfoEntity.lastChange!)),
                   textStyle: AppTextStyles.text16Medium),
               SizedBox(
                 height: 20.h,

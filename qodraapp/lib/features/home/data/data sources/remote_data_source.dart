@@ -13,7 +13,7 @@ abstract class HomeRemoteDataSource {
   Future<UserInfoEntity> getUserInfo({required String id});
   Future<List<CarsInfoEntity>> getCarsInfo(
       {required String customerId, required String token});
-  Future<List<ServiceEntity>> getLatestServicesInfo({required String userId}) ; 
+  Future<List<ServiceEntity>> getLatestServicesInfo({required String userId});
 }
 
 class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
@@ -53,26 +53,24 @@ class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
   //--------------------------------------------------------
 
   @override
-  Future<List<ServiceEntity>> getLatestServicesInfo({required String userId}) async{
-    Response response = await apiServices.getData(
-      endPoint: '/api/Session/GetSessionsforUser'  , 
-      queryParameters: {
-        'userId' : userId ,
-      }
-    );
-    List<dynamic> data = response.data['message'] ;
+  Future<List<ServiceEntity>> getLatestServicesInfo(
+      {required String userId}) async {
+    Response response = await apiServices
+        .getData(endPoint: '/api/Session/GetSessionsforUser', queryParameters: {
+      'userId': userId,
+    });
+    List<dynamic> data = response.data['message'];
     List<ServiceEntity> sessionsList = getLatestServicesList(data);
     var box = Hive.box<ServiceEntity>(servicesDataKeyBox);
-    await box.clear() ; 
-    for(var service in sessionsList){
+    await box.clear();
+    for (var service in sessionsList) {
       box.add(service);
     }
-    return sessionsList ;
+    return sessionsList;
   }
 }
 
- //--------------------------------------------------------
-
+//--------------------------------------------------------
 
 List<CarsInfoModel> getCarsData(List<dynamic> data) {
   List<CarsInfoModel> cars = [];
@@ -82,11 +80,10 @@ List<CarsInfoModel> getCarsData(List<dynamic> data) {
   return cars;
 }
 
-List<LatesServicesModel> getLatestServicesList(List<dynamic> data){
-  List<LatesServicesModel> sessions = [] ;
-  for(int i = 0 ; i < data.length; i++){
+List<LatesServicesModel> getLatestServicesList(List<dynamic> data) {
+  List<LatesServicesModel> sessions = [];
+  for (int i = 0; i < data.length; i++) {
     sessions.add(LatesServicesModel.fromJson(data[i]));
-  } 
-  return sessions ;
+  }
+  return sessions;
 }
-

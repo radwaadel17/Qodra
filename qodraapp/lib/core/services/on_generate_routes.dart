@@ -72,15 +72,17 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
         settings: settings,
       );
     case RoutesName.carDetailsScreen:
-      final cardetails = settings.arguments as CarsInfoEntity ;
+      final cardetails = settings.arguments as CarsInfoEntity;
       return buildFadeRoute(
-        page: CarDetailsView(carsInfoEntity:cardetails,),
+        page: CarDetailsView(
+          carsInfoEntity: cardetails,
+        ),
         settings: settings,
       );
     case RoutesName.servicesHistoryScreen:
-      final sessionsList = settings.arguments as List<ServiceEntity>  ;
+      final sessionsList = settings.arguments as List<ServiceEntity>;
       return buildFadeRoute(
-        page:  ServiceHistoryView(sessionsList: sessionsList),
+        page: ServiceHistoryView(sessionsList: sessionsList),
         settings: settings,
       );
     case RoutesName.workShopTransfer:

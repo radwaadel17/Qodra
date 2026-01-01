@@ -22,10 +22,10 @@ class HomeLocalDataSourceImpl implements HomeLocalDataSource {
     var CarsInfobox = Hive.box<CarsInfoEntity>(carsInfoDataKeyBox);
     return CarsInfobox.values.toList();
   }
+
   @override
-  List<ServiceEntity>? fetchServicesInfo(){
+  List<ServiceEntity>? fetchServicesInfo() {
     var servicesInfoBox = Hive.box<ServiceEntity>(servicesDataKeyBox);
     return servicesInfoBox.values.toList();
   }
-
 }

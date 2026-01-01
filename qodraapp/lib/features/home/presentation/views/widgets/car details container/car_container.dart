@@ -53,7 +53,8 @@ class CarContainer extends StatelessWidget {
               const Spacer(),
               DetalisText(
                 onTap: () {
-                  Navigator.pushNamed(context, RoutesName.carDetailsScreen , arguments: carsInfoEntity);
+                  Navigator.pushNamed(context, RoutesName.carDetailsScreen,
+                      arguments: carsInfoEntity);
                 },
                 mainAxisAlignment: MainAxisAlignment.end,
               )

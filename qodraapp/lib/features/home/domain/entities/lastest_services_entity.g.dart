@@ -18,11 +18,11 @@ class ServiceEntityAdapter extends TypeAdapter<ServiceEntity> {
     };
     return ServiceEntity(
       additionalServices: (fields[4] as List?)?.cast<String>(),
-      numberOfKilometers: fields[5] as int?,
+      numberOfKilometers: fields[5] as dynamic,
       oilType: fields[2] as String?,
       date: fields[3] as String?,
       carModel: fields[0] as String?,
-      cost: fields[1] as double?,
+      cost: fields[1] as dynamic,
       description: fields[6] as String?,
       filterChanged: fields[7] as bool?,
     );

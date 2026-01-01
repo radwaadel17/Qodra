@@ -31,8 +31,8 @@ class CarsInfoModel extends CarsInfoEntity {
       currentKm: json['currentKm'],
       oilType: json['oilType'],
       customerId: json['customerId'],
-      nextChange: json['nextChange'], 
-      lastChange: json['lastChange'] , 
+      nextChange: json['nextChange'],
+      lastChange: json['lastChange'],
     );
   }
 }

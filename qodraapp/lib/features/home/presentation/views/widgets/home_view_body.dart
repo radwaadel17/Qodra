@@ -54,7 +54,6 @@ class _HomeViewBodyState extends State<HomeViewBody> {
               ),
             ),
             const BlocBuilderCarsInfo(),
-            
             SliverToBoxAdapter(
               child: SizedBox(
                 height: 16.h,

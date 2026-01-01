@@ -1,10 +1,10 @@
 import 'package:qodraapp/features/home/domain/entities/lastest_services_entity.dart';
 
 class LatesServicesModel extends ServiceEntity {
-  int? id;
+  dynamic id;
   String? userName;
-  int? kmReading;
-  int? nextChange;
+  dynamic kmReading;
+  dynamic nextChange;
   String? workShopId;
 
   LatesServicesModel({
@@ -18,22 +18,24 @@ class LatesServicesModel extends ServiceEntity {
     required super.oilType,
     required super.numberOfKilometers,
     required super.carModel,
-    required super.cost, required super.description, required super.filterChanged,
+    required super.cost,
+    required super.description,
+    required super.filterChanged,
   });
 
-  factory LatesServicesModel.fromJson(Map<String , dynamic > data) {
+  factory LatesServicesModel.fromJson(Map<String, dynamic> data) {
     return LatesServicesModel(
-      id: data['id'] as int?,
+      id: data['id'] as dynamic,
       date: data['date'] as String?,
       userName: data['userName'] as String?,
-      kmReading: data['kmReading'] as int?,
-      numberOfKilometers: data['numberOfKilometers'] as int?,
+      kmReading: data['kmReading'] as dynamic,
+      numberOfKilometers: data['numberOfKilometers'] as dynamic,
       filterChanged: data['filterChanged'] as bool?,
       additionalServices:
           List<String>.from(data['additionalServices'] as List<dynamic>? ?? []),
-      nextChange: data['nextChange'] as int?,
+      nextChange: data['nextChange'] as dynamic,
       description: data['description'] as String?,
-      cost: data['cost'] as double?,
+      cost: data['cost'] as dynamic,
       carModel: data['carModel'] as String?,
       workShopId: data['workShopId'] as String?,
       oilType: data['oilType'] as String?,
