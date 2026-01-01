@@ -8,6 +8,7 @@ import 'package:qodraapp/features/Auth/presentation/views/reset_password_view.da
 import 'package:qodraapp/features/chatbot/presentation/views/chatbot_view.dart';
 import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/lastest_services_entity.dart';
+import 'package:qodraapp/features/home/domain/entities/work_shop_entity.dart';
 import 'package:qodraapp/features/home/presentation/views/car_details_view.dart';
 import 'package:qodraapp/features/home/presentation/views/home_view.dart';
 import 'package:qodraapp/features/home/presentation/views/serivices_history_view.dart';
@@ -67,8 +68,12 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
         settings: settings,
       );
     case RoutesName.workshopDetailsScreen:
+      final WorkShopEntity workShopEntity =
+          settings.arguments as WorkShopEntity;
       return buildFadeRoute(
-        page: const WorkShopView(),
+        page: WorkShopView(
+          workShopEntity: workShopEntity,
+        ),
         settings: settings,
       );
     case RoutesName.carDetailsScreen:

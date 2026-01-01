@@ -12,7 +12,7 @@ import 'package:qodraapp/features/home/presentation/views/widgets/bloc_builder_a
 import 'package:qodraapp/features/home/presentation/views/widgets/bloc_builder_cars_info.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/latest%20services%20container/bloc_builder_latest_services.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/rank%20container/rank_container.dart';
-import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20container/workshop_container.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20view%20body/bloc_provider_workshop_info.dart';
 
 class HomeViewBody extends StatefulWidget {
   const HomeViewBody({super.key});
@@ -28,6 +28,7 @@ class _HomeViewBodyState extends State<HomeViewBody> {
     fetchUserData();
     fetchCarsData();
     fetchLatestServicesData();
+    fetchWorkShopData();
   }
 
   @override
@@ -46,9 +47,7 @@ class _HomeViewBodyState extends State<HomeViewBody> {
                 height: 16.h,
               ),
             ),
-            const SliverToBoxAdapter(
-              child: WorkShopContainer(),
-            ),
+            const BlocProviderWorkShopInfo(),
             SliverToBoxAdapter(
               child: SizedBox(
                 height: 16.h,
@@ -112,17 +111,20 @@ class _HomeViewBodyState extends State<HomeViewBody> {
           .getLatestServicesInfo(userId: id, isRefresh: isRefresh);
     }
   }
-    fetchWorkShopData({bool? isRefresh}) async {
+
+  fetchWorkShopData({bool? isRefresh}) async {
     String token = await SecurePrefs.getString(tokenSecureKey) ?? "";
     if (token.isNotEmpty) {
       // ignore: use_build_context_synchronously
       BlocProvider.of<WorkShopCubit>(context).getWorkShopInfo(token: token);
     }
-   }
+  }
 
   Future<void> onRefresh() async {
     await fetchUserData();
     await fetchCarsData(isRefresh: true);
     await fetchLatestServicesData(isRefresh: true);
+    await fetchWorkShopData(isRefresh: true);
   }
 }
+

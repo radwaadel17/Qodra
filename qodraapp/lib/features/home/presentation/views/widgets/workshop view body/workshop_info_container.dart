@@ -3,13 +3,34 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_shadow.dart';
+import 'package:qodraapp/features/home/domain/entities/work_shop_entity.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20view%20body/custom_text_button_workshop.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20view%20body/name_opening_workshop%20row.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20view%20body/workshop_info_listTile.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
-class WorkShopInfoContainer extends StatelessWidget {
-  const WorkShopInfoContainer({super.key});
+class WorkShopInfoContainer extends StatefulWidget {
+  const WorkShopInfoContainer({super.key, required this.workShopEntity});
+  final WorkShopEntity workShopEntity;
+
+  @override
+  State<WorkShopInfoContainer> createState() => _WorkShopInfoContainerState();
+}
+
+class _WorkShopInfoContainerState extends State<WorkShopInfoContainer> {
+  String services = '';
+  String getAvaliableServices() {
+    List<dynamic>? list = widget.workShopEntity.serviceTypes;
+    services = list == null ? '' : list.join('_');
+    return services;
+  }
+
+  @override
+  void initState() {
+    // TODO: implement initState
+    super.initState();
+    getAvaliableServices();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -23,35 +44,34 @@ class WorkShopInfoContainer extends StatelessWidget {
         ),
         child: Column(
           children: [
-            const NameAndOpeningRow(
-              workshopName: 'ورشة أوتو فيكس للخدمات',
+            NameAndOpeningRow(
+              workshopName: widget.workShopEntity.name!,
             ),
             SizedBox(
               height: 16.h,
             ),
             WorkShopInfoListTile(
               txt1: S.of(context).address,
-              txt2: 'مدينة نصر، القاهرة',
+              txt2: widget.workShopEntity.address!,
               photo: Assets.imagesLocationBlack,
             ),
             WorkShopInfoListTile(
               txt1: S.of(context).phoneNumber,
-              txt2: '+20123456789',
+              txt2: widget.workShopEntity.phoneNumber!,
               photo: Assets.imagesDeviceBlack,
             ),
             WorkShopInfoListTile(
                 txt1: S.of(context).whatsapp,
-                txt2: '+20123456789',
+                txt2: widget.workShopEntity.whats!,
                 photo: Assets.imagesChatBlack),
             WorkShopInfoListTile(
               txt1: S.of(context).workingHours,
-              txt2: '9:00 ص - 10:00 م',
+              txt2: '${widget.workShopEntity.workingHours}',
               photo: Assets.imagesTimeBlack,
             ),
             WorkShopInfoListTile(
               txt1: S.of(context).availableServices,
-              txt2:
-                  'صيانة شاملة – تغيير زيوت وفلاتر – فحص أعطال – غسيل وتلميع – صيانة تكييف',
+              txt2: services,
               photo: Assets.imagesServicesBlack,
             ),
             SizedBox(

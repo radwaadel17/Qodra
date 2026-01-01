@@ -5,16 +5,15 @@ import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
+import 'package:qodraapp/features/home/domain/entities/work_shop_entity.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20container/details_opening_of_workshop.dart';
 
 class NameAndAdressOfWorkShop extends StatelessWidget {
   const NameAndAdressOfWorkShop({
     super.key,
-    required this.name,
-    required this.address,
+    required this.workShopEntity,
   });
-  final String name;
-  final String address;
+  final WorkShopEntity workShopEntity;
   @override
   Widget build(BuildContext context) {
     return Expanded(
@@ -25,7 +24,7 @@ class NameAndAdressOfWorkShop extends StatelessWidget {
           Text(
             overflow: TextOverflow.ellipsis,
             maxLines: 1,
-            name,
+            workShopEntity.name!,
             style: AppTextStyles.text16Medium,
           ),
           SizedBox(
@@ -41,7 +40,7 @@ class NameAndAdressOfWorkShop extends StatelessWidget {
                   child: Text(
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
-                address,
+                workShopEntity.address!,
                 style: AppTextStyles.text12Regular
                     .copyWith(color: AppColors.darkGray),
               )),
@@ -49,7 +48,8 @@ class NameAndAdressOfWorkShop extends StatelessWidget {
                 child: DetailsAndOpeninigOfWorkshop(
                   onTap: () {
                     Navigator.pushNamed(
-                        context, RoutesName.workshopDetailsScreen);
+                        context, RoutesName.workshopDetailsScreen,
+                        arguments: workShopEntity);
                   },
                 ),
               ),
