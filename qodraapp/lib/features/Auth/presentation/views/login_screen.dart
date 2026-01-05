@@ -19,7 +19,6 @@ class LoginView extends StatelessWidget {
       child: WillPopScope(
         onWillPop: () async {
           bool isSelectedLag = SharedPrefs.getBool(selectedLang);
-          print(isSelectedLag);
           if (isSelectedLag == false) {
             Navigator.pop(context);
             return true;
@@ -28,8 +27,13 @@ class LoginView extends StatelessWidget {
             return false;
           }
         },
-        child: const Scaffold(
-          body: LoginViewBody(),
+        child: GestureDetector(
+          onTap: (){
+           FocusScope.of(context).unfocus();
+          },
+          child: const Scaffold(
+            body: LoginViewBody(),
+          ),
         ),
       ),
     );

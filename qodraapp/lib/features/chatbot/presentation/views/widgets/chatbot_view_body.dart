@@ -42,6 +42,7 @@ class _ChatBotViewBodyState extends State<ChatBotViewBody> {
           builder: (context, state) {
             return Expanded(
               child: ListView.builder(
+                physics: const BouncingScrollPhysics(),
                   controller: scrollController,
                   itemCount: state is AiResponseLoading
                       ? messages.length + 1

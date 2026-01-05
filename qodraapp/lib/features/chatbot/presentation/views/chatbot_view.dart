@@ -12,8 +12,13 @@ class ChatBotView extends StatelessWidget {
   Widget build(BuildContext context) {
     return BlocProvider(
       create: (context) => AiCubit(getIt<AiRepoImp>()),
-      child: const Scaffold(
-        body: ChatBotViewBody(),
+      child: GestureDetector(
+        onTap: (){
+          FocusScope.of(context).unfocus();
+        },
+        child: const Scaffold(
+          body: ChatBotViewBody(),
+        ),
       ),
     );
   }
