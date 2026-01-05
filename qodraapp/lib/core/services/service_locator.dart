@@ -9,18 +9,34 @@ import 'package:qodraapp/features/chatbot/data/repos/ai_repo_imp.dart';
 import 'package:qodraapp/features/home/data/data%20sources/local_data_source.dart';
 import 'package:qodraapp/features/home/data/data%20sources/remote_data_source.dart';
 import 'package:qodraapp/features/home/data/repos/HomeRepoImp.dart';
-
 final getIt = GetIt.instance;
 
 void setup() {
-  getIt.registerSingleton<AuthRepoImp>(
-      AuthRepoImp(RemoteDataSourceImp(ApiServices(Dio()))));
-  
-  getIt.registerSingleton<HomeRepoImp>(HomeRepoImp(
-      remoteDataSource:
-          HomeRemoteDataSourceImpl(apiServices: ApiServices(Dio())),
-      localDataSource: HomeLocalDataSourceImpl(), networkInfo: NetworkInfo()));
+  // ---------- Core ----------
+  getIt.registerLazySingleton<Dio>(() => Dio());
 
-  getIt.registerSingleton<AiRepoImp>(
-      AiRepoImp(RemoteDataSourceImpAi(ApiServices(Dio()))));
+  getIt.registerLazySingleton<ApiServices>(
+    () => ApiServices(getIt<Dio>()),
+  );
+
+  getIt.registerLazySingleton<NetworkInfo>(
+    () => NetworkInfo(), 
+     );
+
+  // ---------- Repos ----------
+  getIt.registerLazySingleton<AuthRepoImp>(
+    () => AuthRepoImp(RemoteDataSourceImp(getIt<ApiServices>())),
+  );
+
+  getIt.registerLazySingleton<HomeRepoImp>(
+    () => HomeRepoImp(
+      remoteDataSource: HomeRemoteDataSourceImpl(apiServices: getIt<ApiServices>()),
+      localDataSource: HomeLocalDataSourceImpl(),
+      networkInfo: getIt<NetworkInfo>(), 
+    ),
+  );
+
+  getIt.registerLazySingleton<AiRepoImp>(
+    () => AiRepoImp(RemoteDataSourceImpAi(getIt<ApiServices>())),
+  );
 }
