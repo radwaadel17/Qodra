@@ -10,7 +10,7 @@ import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/lastest_services_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/work_shop_entity.dart';
 import 'package:qodraapp/features/home/presentation/views/car_details_view.dart';
-import 'package:qodraapp/features/home/presentation/views/home_view.dart';
+import 'package:qodraapp/features/home/presentation/views/home_view_providers.dart';
 import 'package:qodraapp/features/home/presentation/views/serivices_history_view.dart';
 import 'package:qodraapp/features/home/presentation/views/workshop_view.dart';
 import 'package:qodraapp/features/onboarding/presentation/views/onboarding_view.dart';
@@ -64,7 +64,7 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
       );
     case RoutesName.homeScreen:
       return buildFadeRoute(
-        page: const HomeView(),
+        page: const HomeViewProviders(),
         settings: settings,
       );
     case RoutesName.workshopDetailsScreen:
