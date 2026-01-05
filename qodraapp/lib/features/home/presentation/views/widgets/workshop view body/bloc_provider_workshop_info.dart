@@ -6,6 +6,7 @@ import 'package:qodraapp/features/home/domain/entities/work_shop_entity.dart';
 import 'package:qodraapp/features/home/presentation/manager/workshop_info_cubit/workshop_cubit.dart';
 import 'package:qodraapp/features/home/presentation/manager/workshop_info_cubit/workshop_states.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/errors/fetch_data_error.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/errors/no_data_error_body.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20container/workshop_container.dart';
 
 class BlocProviderWorkShopInfo extends StatefulWidget {
@@ -26,10 +27,9 @@ class _BlocProviderWorkShopInfoState extends State<BlocProviderWorkShopInfo> {
         builder: (context, state) {
           bool isLoading = false;
           WorkShopEntity workShopEntity = WorkShopEntity(
-            name: '' , 
-            address: '' ,
-
-          ) ;
+            name: '',
+            address: '',
+          );
           if (state is WorkShopInfoLoadingState) {
             isLoading = true;
           }
@@ -39,11 +39,16 @@ class _BlocProviderWorkShopInfoState extends State<BlocProviderWorkShopInfo> {
               onPressed: onPressed,
             );
           }
-          if(state is WorkShopInfoSucsessState){
-            workShopEntity = state.workShopEntity ;
+          if (state is WorkShopInfoSucsessState) {
+            if (state.workShopEntity.name != null) {
+              workShopEntity = state.workShopEntity;
+            } else {
+              return const NoDataErrorBody();
+            }
           }
           return WorkShopContainer(
-            isLoading: isLoading, workShopEntity: workShopEntity,
+            isLoading: isLoading,
+            workShopEntity: workShopEntity,
           );
         },
       ),

@@ -4,6 +4,7 @@ import 'package:flutter_svg/svg.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
+import 'package:qodraapp/generated/l10n.dart';
 
 class NoDataErrorBody extends StatelessWidget {
   const NoDataErrorBody({super.key});
@@ -14,8 +15,8 @@ class NoDataErrorBody extends StatelessWidget {
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
         SizedBox(
-            height: 200.h,
-            width: 200.w,
+            height: 100.h,
+            width: 100.w,
             child: SvgPicture.asset(Assets.imagesNoDataError)),
         SizedBox(
           height: 5.h,
@@ -27,9 +28,9 @@ class NoDataErrorBody extends StatelessWidget {
               children: [
                 Expanded(
                   child: Text(
+                     S.of(context).technical_support,
                       textAlign: TextAlign.center,
-                      'لا توجد بيانات متاحة حالياً  يرجى المحاولة لاحقاً او التواصل مع',
-                      style: AppTextStyles.text16Regular
+                      style: AppTextStyles.text14Regular.copyWith(height: 1.5.h)
                           .copyWith(color: AppColors.main)),
                 ),
               ],

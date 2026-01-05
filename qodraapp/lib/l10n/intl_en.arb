@@ -155,7 +155,8 @@
   "general_server_error": "Oops, there was an error, please try again" , 
   "NoInternetConnection": "No Internet Connection",
    
-  "Km" : "Km"
+  "Km" : "Km" ,
+  "technical_support" : "No data is currently available. Please try again later or contact support."
   
 }
    
