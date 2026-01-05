@@ -1,7 +1,7 @@
 import 'package:dartz/dartz.dart';
 import 'package:dio/dio.dart';
-import 'package:internet_connection_checker_plus/internet_connection_checker_plus.dart';
 import 'package:qodraapp/core/errors/faluire.dart';
+import 'package:qodraapp/core/services/network_info.dart';
 import 'package:qodraapp/features/home/data/data%20sources/local_data_source.dart';
 import 'package:qodraapp/features/home/data/data%20sources/remote_data_source.dart';
 import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
@@ -13,7 +13,8 @@ import 'package:qodraapp/features/home/domain/repos/home_repo.dart';
 class HomeRepoImp implements HomeRepo {
   HomeRemoteDataSource remoteDataSource;
   HomeLocalDataSource localDataSource;
-  HomeRepoImp({required this.remoteDataSource, required this.localDataSource});
+  NetworkInfo networkInfo ;
+  HomeRepoImp({required this.remoteDataSource, required this.localDataSource , required this.networkInfo});
 
   @override
   Future<Either<Faluire, UserInfoEntity>> getUserInfo(
@@ -50,8 +51,7 @@ class HomeRepoImp implements HomeRepo {
         return Right(localResult);
       }
 
-      bool hasInternet = await InternetConnection().hasInternetAccess;
-      if (!hasInternet) {
+      if (!await networkInfo.hasInternet()) {
         return localResult != null && localResult.isNotEmpty
             ? Right(localResult)
             : Left(ServerFailure(errorMessage: "No Internet Connection"));
@@ -81,8 +81,7 @@ class HomeRepoImp implements HomeRepo {
           localResult.isNotEmpty) {
         return Right(localResult);
       }
-      bool hasInternet = await InternetConnection().hasInternetAccess;
-      if (!hasInternet) {
+      if (!await networkInfo.hasInternet()) {
         return localResult != null && localResult.isNotEmpty
             ? Right(localResult)
             : Left(ServerFailure(errorMessage: "No Internet Connection"));
@@ -108,8 +107,7 @@ class HomeRepoImp implements HomeRepo {
       if ((isRefresh == false || isRefresh == null) && localResult != null) {
         return Right(localResult);
       }
-      bool hasInternet = await InternetConnection().hasInternetAccess;
-      if (!hasInternet) {
+      if (!await networkInfo.hasInternet()) {
         return localResult != null
             ? Right(localResult)
             : Left(ServerFailure(errorMessage: "No Internet Connection"));
