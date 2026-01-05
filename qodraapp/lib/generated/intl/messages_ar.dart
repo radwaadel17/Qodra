@@ -247,7 +247,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "success_done": MessageLookupByLibrary.simpleMessage("تم بنجاح ✅"),
     "technical_support": MessageLookupByLibrary.simpleMessage(
-      "الدعم الفني: لا توجد بيانات متاحة حالياً، يرجى المحاولة لاحقاً أو التواصل مع الدعم.",
+      " لا توجد بيانات متاحة حالياً، يرجى المحاولة لاحقاً أو التواصل مع الدعم.",
     ),
     "tips": MessageLookupByLibrary.simpleMessage("النصائح"),
     "to_workshop": MessageLookupByLibrary.simpleMessage("إلى ورشة"),
