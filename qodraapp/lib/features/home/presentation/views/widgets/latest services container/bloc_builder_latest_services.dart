@@ -8,6 +8,7 @@ import 'package:qodraapp/features/home/presentation/manager/latest_services_cubi
 import 'package:qodraapp/features/home/presentation/views/widgets/errors/fetch_data_error.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/errors/no_data_error_body.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/latest%20services%20container/latest_service_container.dart';
+import 'package:qodraapp/generated/l10n.dart';
 
 class BlocBuilderLatestServices extends StatefulWidget {
   const BlocBuilderLatestServices({super.key});
@@ -35,7 +36,7 @@ class _BlocBuilderLatestServicesState extends State<BlocBuilderLatestServices> {
         } else if (state is LatesServicesSucsess) {
           sessionsList = state.sessionsList;
           if (sessionsList.isEmpty) {
-            return const NoDataErrorBody();
+            return  NoDataErrorBody(dataName: S.of(context).LatestServices,);
           }
         }
         return LatestServices(isLoading: isLoading, sessionsList: sessionsList);

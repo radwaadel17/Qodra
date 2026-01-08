@@ -156,7 +156,9 @@
   "NoInternetConnection": "No Internet Connection",
    
   "Km" : "Km" ,
-  "technical_support" : "No data is currently available. Please try again later or contact support."
+  "technical_support" : "No data is currently available. Please try again later or contact support." , 
+  "cars" : "cars"  ,
+  "workshop"  : "Workshop"
   
 }
    

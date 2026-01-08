@@ -1249,6 +1249,16 @@ class S {
       args: [],
     );
   }
+
+  /// `cars`
+  String get cars {
+    return Intl.message('cars', name: 'cars', desc: '', args: []);
+  }
+
+  /// `Workshop`
+  String get workshop {
+    return Intl.message('Workshop', name: 'workshop', desc: '', args: []);
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

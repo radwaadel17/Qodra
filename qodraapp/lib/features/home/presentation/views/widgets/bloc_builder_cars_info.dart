@@ -8,6 +8,7 @@ import 'package:qodraapp/features/home/presentation/manager/car_info_cubit.dart/
 import 'package:qodraapp/features/home/presentation/views/widgets/cars_data.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/errors/fetch_data_error.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/errors/no_data_error_body.dart';
+import 'package:qodraapp/generated/l10n.dart';
 
 class BlocBuilderCarsInfo extends StatefulWidget {
   const BlocBuilderCarsInfo({super.key});
@@ -27,7 +28,7 @@ class _BlocBuilderCarsInfoState extends State<BlocBuilderCarsInfo> {
           if (state is CarInfoSucsess) {
             carsList = state.cars;
             if(state.cars.isEmpty){
-              return const NoDataErrorBody();
+              return  NoDataErrorBody(dataName: S.of(context).cars,);
             }
           } else if (state is CarInfoError) {
             return FetchDataError(

@@ -8,6 +8,7 @@ import 'package:qodraapp/features/home/presentation/manager/workshop_info_cubit/
 import 'package:qodraapp/features/home/presentation/views/widgets/errors/fetch_data_error.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/errors/no_data_error_body.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20container/workshop_container.dart';
+import 'package:qodraapp/generated/l10n.dart';
 
 class BlocProviderWorkShopInfo extends StatefulWidget {
   const BlocProviderWorkShopInfo({
@@ -43,7 +44,7 @@ class _BlocProviderWorkShopInfoState extends State<BlocProviderWorkShopInfo> {
             if (state.workShopEntity.name != null) {
               workShopEntity = state.workShopEntity;
             } else {
-              return const NoDataErrorBody();
+              return  NoDataErrorBody(dataName: S.of(context).workshop,);
             }
           }
           return WorkShopContainer(

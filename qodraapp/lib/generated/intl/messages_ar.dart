@@ -90,6 +90,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "cancel_transfer_warning": MessageLookupByLibrary.simpleMessage(
       "هل أنت متأكد من إلغاء طلب النقل؟",
     ),
+    "cars": MessageLookupByLibrary.simpleMessage("السيارات"),
     "changePassword": MessageLookupByLibrary.simpleMessage("تغيير كلمة السر"),
     "change_password": MessageLookupByLibrary.simpleMessage("تغيير كلمة السر"),
     "choose_language": MessageLookupByLibrary.simpleMessage(
@@ -292,6 +293,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "whatsapp": MessageLookupByLibrary.simpleMessage("واتساب"),
     "workingHours": MessageLookupByLibrary.simpleMessage("ساعات العمل"),
+    "workshop": MessageLookupByLibrary.simpleMessage("الورشة"),
     "workshopDetails": MessageLookupByLibrary.simpleMessage("تفاصيل الورشة"),
     "workshop_transfer": MessageLookupByLibrary.simpleMessage("نقل الورشة"),
     "workshop_transfer_desc": MessageLookupByLibrary.simpleMessage(

@@ -89,6 +89,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "cancel_transfer_warning": MessageLookupByLibrary.simpleMessage(
       "Are you sure you want to cancel the transfer request?",
     ),
+    "cars": MessageLookupByLibrary.simpleMessage("cars"),
     "changePassword": MessageLookupByLibrary.simpleMessage("Change Password"),
     "change_password": MessageLookupByLibrary.simpleMessage("Change Password"),
     "choose_language": MessageLookupByLibrary.simpleMessage(
@@ -297,6 +298,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "whatsapp": MessageLookupByLibrary.simpleMessage("WhatsApp"),
     "workingHours": MessageLookupByLibrary.simpleMessage("Working Hours"),
+    "workshop": MessageLookupByLibrary.simpleMessage("Workshop"),
     "workshopDetails": MessageLookupByLibrary.simpleMessage("Workshop Details"),
     "workshop_transfer": MessageLookupByLibrary.simpleMessage(
       "Workshop Transfer",
