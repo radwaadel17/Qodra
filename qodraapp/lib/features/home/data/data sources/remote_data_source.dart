@@ -98,11 +98,11 @@ class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
     }  , token: token);
     List<dynamic> data = response.data['message'];
     List<ServiceEntity> sessionsList = getLatestServicesList(data);
-   /*  var box = Hive.box<ServiceEntity>(carsInfoDataBox);
+    var box = Hive.box<ServiceEntity>(carServicesDataBox);
     await box.clear();
     for (var service in sessionsList) {
       box.add(service);
-    } */
+    } 
     return sessionsList;
   }
 }

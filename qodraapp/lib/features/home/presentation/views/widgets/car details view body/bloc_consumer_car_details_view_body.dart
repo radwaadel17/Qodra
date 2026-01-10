@@ -32,7 +32,9 @@ class _BlocProviderOfCarViewBodyState extends State<BlocProviderOfCarViewBody> {
       },
       builder: (context, state) {
         return ModalProgressHUD(
-            color: AppColors.main,
+            progressIndicator: const CircularProgressIndicator(
+              color: AppColors.main, 
+            ),
             inAsyncCall: state is LatesServicesLoadingOfCar,
             child: CarDetailsViewBody(carsInfoEntity: widget.carsInfoEntity));
       },

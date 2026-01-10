@@ -11,7 +11,7 @@ import 'package:qodraapp/generated/l10n.dart';
 import 'package:skeletonizer/skeletonizer.dart';
 import 'package:intl/intl.dart';
 
-class LatestServices extends StatelessWidget {
+class LatestServices extends StatefulWidget {
   const LatestServices({
     super.key,
     required this.isLoading,
@@ -21,9 +21,14 @@ class LatestServices extends StatelessWidget {
   final List<ServiceEntity> sessionsList;
 
   @override
+  State<LatestServices> createState() => _LatestServicesState();
+}
+
+class _LatestServicesState extends State<LatestServices> {
+  @override
   Widget build(BuildContext context) {
     return Skeletonizer(
-      enabled: isLoading,
+      enabled: widget.isLoading,
       child: Padding(
         padding: edgeInsets,
         child: Container(
@@ -47,7 +52,7 @@ class LatestServices extends StatelessWidget {
                     GestureDetector(
                         onTap: () => Navigator.pushNamed(
                             context, RoutesName.servicesHistoryScreen,
-                            arguments: sessionsList),
+                            arguments: widget.sessionsList),
                         child: Text(
                           S.of(context).ViewAll,
                           style: AppTextStyles.text14Medium
@@ -59,28 +64,32 @@ class LatestServices extends StatelessWidget {
               SizedBox(
                 height: 16.h,
               ),
-              if (sessionsList.isNotEmpty)
+              if (widget.sessionsList.isNotEmpty)
                 LastVisitSummaryContainer(
-                  serviceInfo:
-                      sessionsList[sessionsList.length - 1].description!,
+                  serviceInfo: widget
+                      .sessionsList[widget.sessionsList.length - 1]
+                      .description!,
                   price:
-                      '${sessionsList[0].cost!.toStringAsFixed(2)} ${S.of(context).EGP}',
+                      '${widget.sessionsList[0].cost!.toStringAsFixed(2)} ${S.of(context).EGP}',
                   dateOfService: DateFormat('yMMMMd').format(DateTime.parse(
-                      sessionsList[sessionsList.length - 1].date!)),
+                      widget
+                          .sessionsList[widget.sessionsList.length - 1].date!)),
                 ),
               SizedBox(
                 height: 16.h,
               ),
-              sessionsList.isNotEmpty
-                  ? (sessionsList.length > 1
+              widget.sessionsList.isNotEmpty
+                  ? (widget.sessionsList.length > 1
                       ? LastVisitSummaryContainer(
-                          serviceInfo: sessionsList[sessionsList.length - 2]
+                          serviceInfo: widget
+                              .sessionsList[widget.sessionsList.length - 2]
                               .description!,
                           price:
-                              '${sessionsList[sessionsList.length - 2].cost!.toStringAsFixed(2)} ${S.of(context).EGP}',
+                              '${widget.sessionsList[widget.sessionsList.length - 2].cost!.toStringAsFixed(2)} ${S.of(context).EGP}',
                           dateOfService: DateFormat('yMMMMd').format(
-                              DateTime.parse(
-                                  sessionsList[sessionsList.length - 2].date!)),
+                              DateTime.parse(widget
+                                  .sessionsList[widget.sessionsList.length - 2]
+                                  .date!)),
                         )
                       : const SizedBox.shrink())
                   : const SizedBox.shrink(),

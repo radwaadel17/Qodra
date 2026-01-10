@@ -5,33 +5,43 @@ import 'package:qodraapp/features/home/presentation/views/widgets/service%20hist
 import 'package:qodraapp/generated/l10n.dart';
 
 class ServiceHistoryViewBody extends StatelessWidget {
-  const ServiceHistoryViewBody({super.key, required this.sessionsList});
+  const ServiceHistoryViewBody({
+    super.key, 
+    required this.sessionsList, required this.onRefresh,
+  });
+
   final List<ServiceEntity> sessionsList;
+  final Future<void> Function() onRefresh ; 
 
   @override
   Widget build(BuildContext context) {
-    return SingleChildScrollView(
-      physics: const BouncingScrollPhysics(),
-      child: Column(
-        children: [
-          CustomAppBar(
-            txt: S.of(context).ServiceHistory,
-            onTap: () {
-              Navigator.pop(context);
-            },
-          ),
-          ListView.builder(
-            shrinkWrap: true,
-            reverse: true,
-            physics: const NeverScrollableScrollPhysics(),
-            padding: EdgeInsets.zero,
-            itemCount: sessionsList.length,
-            itemBuilder: (context, index) {
-              return ServiceHistoryItem(
-                  serviceNum: index + 1, serviceEntity: sessionsList[index]);
-            },
-          ),
-        ],
+    return RefreshIndicator(
+      onRefresh: onRefresh ,
+      child: SingleChildScrollView(
+        physics: const AlwaysScrollableScrollPhysics(),
+        child: Column(
+          children: [
+            CustomAppBar(
+              txt: S.of(context).ServiceHistory,
+              onTap: () {
+                Navigator.pop(context);
+              },
+            ),
+            ListView.builder(
+              shrinkWrap: true,
+              reverse: true,
+              physics: const NeverScrollableScrollPhysics(),
+              padding: EdgeInsets.zero,
+              itemCount: sessionsList.length,
+              itemBuilder: (context, index) {
+                return ServiceHistoryItem(
+                  serviceNum: index + 1,
+                  serviceEntity: sessionsList[index],
+                );
+              },
+            ),
+          ],
+        ),
       ),
     );
   }

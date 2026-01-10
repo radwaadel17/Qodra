@@ -130,11 +130,11 @@ class HomeRepoImp implements HomeRepo {
   Future<Either<Faluire, List<ServiceEntity>>> getLatestServicesInfoOfCar(
       {required String token, required int carId}) async {
     try {
-      /* List<ServiceEntity>? localResult =
+      List<ServiceEntity>? localResult =
           localDataSource.fetchServicesInfoOfCar();
       if (localResult != null && localResult.isNotEmpty) {
         return right(localResult);
-      } */
+      } 
       List<ServiceEntity> sessionsList = await remoteDataSource
           .getLatestServicesInfoOfCar(token: token, carId: carId);
       return right(sessionsList);
