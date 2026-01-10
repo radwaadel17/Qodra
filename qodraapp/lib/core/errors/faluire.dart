@@ -8,6 +8,7 @@ abstract class Faluire {
 class ServerFailure extends Faluire {
   // ignore: non_constant_identifier_names
   factory ServerFailure.FromBadResponse(int? statusCode, dynamic response) {
+  
     if (statusCode == 400 || statusCode == 401 || statusCode == 403) {
       return ServerFailure(errorMessage: response['message']);
     } else if (statusCode == 404) {

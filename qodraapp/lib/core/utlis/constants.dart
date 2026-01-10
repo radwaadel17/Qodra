@@ -9,7 +9,7 @@ final BoxDecoration boxDecoration = BoxDecoration(
   color: AppColors.white,
   boxShadow: const [AppShadows.dropShadow],
 );
-const baseUrl = 'http://qudrasaas.runasp.net';
+const baseUrl = 'https://qudrasaas.runasp.net';
 const String tokenSecureKey = 'userToken';
 const String userIdSecureKey = 'UserId';
 const String userIdToken =
