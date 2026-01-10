@@ -83,7 +83,7 @@ class _LatestServicesState extends State<LatestServices> {
                 LastVisitSummaryContainer(
                   serviceInfo: name1,
                   price:
-                      '${widget.sessionsList[0].cost!.toStringAsFixed(2)} ${S.of(context).EGP}',
+                      '${widget.sessionsList[widget.sessionsList.length - 1].cost!.toStringAsFixed(2)} ${S.of(context).EGP}',
                   dateOfService: DateFormat('yMMMMd').format(DateTime.parse(
                       widget
                           .sessionsList[widget.sessionsList.length - 1].date!)),
