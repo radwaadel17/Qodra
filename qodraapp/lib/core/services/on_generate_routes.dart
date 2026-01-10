@@ -85,9 +85,13 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
         settings: settings,
       );
     case RoutesName.servicesHistoryScreen:
-      final sessionsList = settings.arguments as List<ServiceEntity>;
+      final args = settings.arguments as Map<String, dynamic>;
+      final sessionsList = args['sessionsList'] as List<ServiceEntity>;
+
       return buildFadeRoute(
-        page: ServiceHistoryView(sessionsList: sessionsList),
+        page: ServiceHistoryView(
+          sessionsList: sessionsList,
+        ),
         settings: settings,
       );
     case RoutesName.workShopTransfer:

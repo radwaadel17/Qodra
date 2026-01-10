@@ -25,7 +25,9 @@ class _BlocProviderOfCarViewBodyState extends State<BlocProviderOfCarViewBody> {
       listener: (context, state) {
         if (state is LatesServicesSucsessOfCar) {
           Navigator.pushNamed(context, RoutesName.servicesHistoryScreen,
-              arguments: state.sessionsList);
+              arguments: {
+                'sessionsList': state.sessionsList,
+              });
         } else if (state is LatesServicesErrorOfCar) {
           buildErrorBar(context, state.message);
         }
@@ -33,7 +35,7 @@ class _BlocProviderOfCarViewBodyState extends State<BlocProviderOfCarViewBody> {
       builder: (context, state) {
         return ModalProgressHUD(
             progressIndicator: const CircularProgressIndicator(
-              color: AppColors.main, 
+              color: AppColors.main,
             ),
             inAsyncCall: state is LatesServicesLoadingOfCar,
             child: CarDetailsViewBody(carsInfoEntity: widget.carsInfoEntity));

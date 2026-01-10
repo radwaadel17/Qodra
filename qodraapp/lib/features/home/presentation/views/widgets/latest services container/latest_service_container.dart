@@ -6,6 +6,7 @@ import 'package:qodraapp/core/utlis/app_shadow.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/features/home/domain/entities/service_entity.dart';
+import 'package:qodraapp/features/home/presentation/helpers/get_service_name_fun.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/latest%20services%20container/last_visits_summary_container.dart';
 import 'package:qodraapp/generated/l10n.dart';
 import 'package:skeletonizer/skeletonizer.dart';
@@ -27,6 +28,20 @@ class LatestServices extends StatefulWidget {
 class _LatestServicesState extends State<LatestServices> {
   @override
   Widget build(BuildContext context) {
+    String name1 = '';
+    String name2 = '';
+
+    if (widget.sessionsList.isNotEmpty) {
+      name1 = getServiceName(
+        serviceEntity: widget.sessionsList.last,
+      );
+
+      if (widget.sessionsList.length > 1) {
+        name2 = getServiceName(
+          serviceEntity: widget.sessionsList[widget.sessionsList.length - 2],
+        );
+      }
+    }
     return Skeletonizer(
       enabled: widget.isLoading,
       child: Padding(
@@ -52,7 +67,7 @@ class _LatestServicesState extends State<LatestServices> {
                     GestureDetector(
                         onTap: () => Navigator.pushNamed(
                             context, RoutesName.servicesHistoryScreen,
-                            arguments: widget.sessionsList),
+                            arguments: {'sessionsList': widget.sessionsList}),
                         child: Text(
                           S.of(context).ViewAll,
                           style: AppTextStyles.text14Medium
@@ -66,9 +81,7 @@ class _LatestServicesState extends State<LatestServices> {
               ),
               if (widget.sessionsList.isNotEmpty)
                 LastVisitSummaryContainer(
-                  serviceInfo: widget
-                      .sessionsList[widget.sessionsList.length - 1]
-                      .description!,
+                  serviceInfo: name1,
                   price:
                       '${widget.sessionsList[0].cost!.toStringAsFixed(2)} ${S.of(context).EGP}',
                   dateOfService: DateFormat('yMMMMd').format(DateTime.parse(
@@ -81,9 +94,7 @@ class _LatestServicesState extends State<LatestServices> {
               widget.sessionsList.isNotEmpty
                   ? (widget.sessionsList.length > 1
                       ? LastVisitSummaryContainer(
-                          serviceInfo: widget
-                              .sessionsList[widget.sessionsList.length - 2]
-                              .description!,
+                          serviceInfo: name2,
                           price:
                               '${widget.sessionsList[widget.sessionsList.length - 2].cost!.toStringAsFixed(2)} ${S.of(context).EGP}',
                           dateOfService: DateFormat('yMMMMd').format(

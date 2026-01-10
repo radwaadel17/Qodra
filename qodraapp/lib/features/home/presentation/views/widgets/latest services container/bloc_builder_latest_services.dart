@@ -29,9 +29,7 @@ class _BlocBuilderLatestServicesState extends State<BlocBuilderLatestServices> {
         } else if (state is LatesServicesError) {
           return FetchDataError(
             msg: state.message,
-            onPressed: () {
-              //BlocProvider.of<>(context)
-            },
+            onPressed: onPressed
           );
         } else if (state is LatesServicesSucsess) {
           sessionsList = state.sessionsList;

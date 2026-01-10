@@ -1,15 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:qodraapp/core/services/secure_prefs.dart';
 import 'package:qodraapp/core/services/service_locator.dart';
-import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/features/home/data/repos/HomeRepoImp.dart';
 import 'package:qodraapp/features/home/domain/entities/service_entity.dart';
 import 'package:qodraapp/features/home/presentation/manager/latest_services_cubit.dart/latest_services_cubit.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/service%20history%20view%20body/service_history_view_body.dart';
 
 class ServiceHistoryView extends StatelessWidget {
-  const ServiceHistoryView({super.key, required this.sessionsList});
+  const ServiceHistoryView(
+      {super.key, required this.sessionsList, });
   final List<ServiceEntity> sessionsList;
 
   @override
@@ -21,13 +20,7 @@ class ServiceHistoryView extends StatelessWidget {
           return Scaffold(
             body: ServiceHistoryViewBody(
               sessionsList: sessionsList,
-              onRefresh: () async {
-                String? userId = await SecurePrefs.getString(userIdSecureKey);
-                if (userId != null) {
-                  await BlocProvider.of<LatestServicesCubit>(context)
-                      .getLatestServicesInfo(userId: userId);
-                }
-              },
+            
             ),
           );
         },
