@@ -114,6 +114,10 @@ class MessageLookup extends MessageLookupByLibrary {
       "Current Kilometers",
     ),
     "details": MessageLookupByLibrary.simpleMessage("Details"),
+    "dialer": MessageLookupByLibrary.simpleMessage("Could not launch dialer"),
+    "download_whatsapp": MessageLookupByLibrary.simpleMessage(
+      "WhatsApp is not installed on your device",
+    ),
     "enterCode": MessageLookupByLibrary.simpleMessage("Enter Code"),
     "enterPhoneToSendCode": MessageLookupByLibrary.simpleMessage(
       "Enter your phone number to send a verification code",

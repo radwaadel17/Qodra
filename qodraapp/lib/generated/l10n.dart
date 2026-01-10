@@ -1259,6 +1259,26 @@ class S {
   String get workshop {
     return Intl.message('Workshop', name: 'workshop', desc: '', args: []);
   }
+
+  /// `Could not launch dialer`
+  String get dialer {
+    return Intl.message(
+      'Could not launch dialer',
+      name: 'dialer',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `WhatsApp is not installed on your device`
+  String get download_whatsapp {
+    return Intl.message(
+      'WhatsApp is not installed on your device',
+      name: 'download_whatsapp',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

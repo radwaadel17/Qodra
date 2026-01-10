@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:qodraapp/core/functions/error_bar_function.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_shadow.dart';
@@ -8,6 +9,7 @@ import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20vie
 import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20view%20body/name_opening_workshop%20row.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20view%20body/workshop_info_listTile.dart';
 import 'package:qodraapp/generated/l10n.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 class WorkShopInfoContainer extends StatefulWidget {
   const WorkShopInfoContainer({super.key, required this.workShopEntity});
@@ -52,7 +54,7 @@ class _WorkShopInfoContainerState extends State<WorkShopInfoContainer> {
             ),
             WorkShopInfoListTile(
               txt1: S.of(context).address,
-              txt2: widget.workShopEntity.address!,
+              txt2: widget.workShopEntity.address ?? "لا يوجد",
               photo: Assets.imagesLocationBlack,
             ),
             WorkShopInfoListTile(
@@ -62,7 +64,7 @@ class _WorkShopInfoContainerState extends State<WorkShopInfoContainer> {
             ),
             WorkShopInfoListTile(
                 txt1: S.of(context).whatsapp,
-                txt2: widget.workShopEntity.whats!,
+                txt2: widget.workShopEntity.whats ?? "لا يوجد",
                 photo: Assets.imagesChatBlack),
             WorkShopInfoListTile(
               txt1: S.of(context).workingHours,
@@ -71,7 +73,7 @@ class _WorkShopInfoContainerState extends State<WorkShopInfoContainer> {
             ),
             WorkShopInfoListTile(
               txt1: S.of(context).availableServices,
-              txt2: services,
+              txt2: services.isEmpty ? 'لا يوجد معلومات' : services ,
               photo: Assets.imagesServicesBlack,
             ),
             SizedBox(
@@ -93,13 +95,22 @@ class _WorkShopInfoContainerState extends State<WorkShopInfoContainer> {
                   Expanded(
                       child: CustomTextButtonWorkshop(
                     txt: S.of(context).call,
-                    onPressed: () {},
+                    onPressed: () {
+                      if(widget.workShopEntity.phoneNumber != null){
+                        openDialer();
+                      }
+                    },
                     photo: Assets.imagesDeviceBlack,
                   )),
                   Expanded(
                       child: CustomTextButtonWorkshop(
                     txt: S.of(context).whatsapp,
-                    onPressed: () {},
+                    onPressed: () {
+                      if(widget.workShopEntity.whats != null){
+                        openWhatsApp('+2${widget.workShopEntity.whats}');
+                      }
+
+                    },
                     photo: Assets.imagesChatBlack,
                   )),
                 ],
@@ -113,4 +124,31 @@ class _WorkShopInfoContainerState extends State<WorkShopInfoContainer> {
       ),
     );
   }
+
+  Future<void> openDialer() async {
+    if (widget.workShopEntity.phoneNumber != null) {
+      final telUri =
+          Uri(scheme: 'tel', path: '+2${widget.workShopEntity.phoneNumber!}');
+
+      if (await canLaunchUrl(telUri)) {
+        await launchUrl(telUri);
+      } else {
+        buildErrorBar(context, S.of(context).dialer);
+      }
+    }
+  }
+
+ Future<void> openWhatsApp( String phone, {String message = ""}) async {
+  final Uri whatsappUrl = Uri.parse("https://wa.me/$phone?text=${Uri.encodeComponent(message)}");
+
+  if (await canLaunchUrl(whatsappUrl)) {
+    await launchUrl(
+      whatsappUrl,
+      mode: LaunchMode.externalApplication,
+    );
+  } else {
+    buildErrorBar(context, S.of(context).download_whatsapp);
+  }
 }
+}
+

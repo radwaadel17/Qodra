@@ -158,7 +158,10 @@
   "Km" : "Km" ,
   "technical_support" : "No data is currently available. Please try again later or contact support." , 
   "cars" : "cars"  ,
-  "workshop"  : "Workshop"
+  "workshop"  : "Workshop" , 
+  "dialer" : "Could not launch dialer",
+  "download_whatsapp" : "WhatsApp is not installed on your device" 
+
   
 }
    

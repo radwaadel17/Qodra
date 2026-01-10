@@ -44,7 +44,7 @@ class _BlocProviderWorkShopInfoState extends State<BlocProviderWorkShopInfo> {
             if (state.workShopEntity.name != null) {
               workShopEntity = state.workShopEntity;
             } else {
-              return  NoDataErrorBody(dataName: S.of(context).workshop,);
+              return NoDataErrorBody(dataName: S.of(context).workshop,);
             }
           }
           return WorkShopContainer(

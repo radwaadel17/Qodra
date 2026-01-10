@@ -20,9 +20,12 @@ class WorkShopInfoListTile extends StatelessWidget {
           txt1,
           style: AppTextStyles.text16Medium,
         ),
-        subtitle: Text(
-          txt2,
-          style: AppTextStyles.text14Medium.copyWith(height: 1.5.h),
+        subtitle: Padding(
+          padding:  EdgeInsets.symmetric(vertical: 8.h),
+          child: Text(
+            txt2,
+            style: AppTextStyles.text14Medium.copyWith(height: 1.5.h),
+          ),
         ),
         trailing: SizedBox(
           height: 24.h,

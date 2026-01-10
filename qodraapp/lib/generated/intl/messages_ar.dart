@@ -113,6 +113,10 @@ class MessageLookup extends MessageLookupByLibrary {
       "عدد الكيلومترات الحالي",
     ),
     "details": MessageLookupByLibrary.simpleMessage("تفاصيل"),
+    "dialer": MessageLookupByLibrary.simpleMessage("تعذّر فتح تطبيق الاتصال"),
+    "download_whatsapp": MessageLookupByLibrary.simpleMessage(
+      "واتساب غير مثبت على جهازك",
+    ),
     "enterCode": MessageLookupByLibrary.simpleMessage("إدخال الرمز"),
     "enterPhoneToSendCode": MessageLookupByLibrary.simpleMessage(
       "ادخل رقم الهاتف لإرسال رمز التحقق",

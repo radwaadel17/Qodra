@@ -116,7 +116,7 @@ class _HomeViewBodyState extends State<HomeViewBody> {
     String token = await SecurePrefs.getString(tokenSecureKey) ?? "";
     if (token.isNotEmpty) {
       // ignore: use_build_context_synchronously
-      BlocProvider.of<WorkShopCubit>(context).getWorkShopInfo(token: token);
+      BlocProvider.of<WorkShopCubit>(context).getWorkShopInfo(token: token , isRefresh: isRefresh);
     }
   }
 
