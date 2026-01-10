@@ -16,6 +16,8 @@ abstract class HomeRemoteDataSource {
       {required String customerId, required String token});
   Future<List<ServiceEntity>> getLatestServicesInfo({required String userId});
   Future<WorkShopEntity> getWorkShopInfo({required String token});
+  Future<List<ServiceEntity>> getLatestServicesInfoOfCar({required String token , required int carId});
+
 }
 
 class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
@@ -86,7 +88,26 @@ class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
     box.put(workShopsDataKey, workShopEntity);
     return workShopEntity;
   }
+//--------------------------------------------------------
+
+  @override
+  Future<List<ServiceEntity>> getLatestServicesInfoOfCar({required String token , required int carId}) async{
+    Response response = await apiServices
+        .getData(endPoint: '/api/Session/GetSessionsforCar', queryParameters: {
+      'carId': carId,
+    }  , token: token);
+    List<dynamic> data = response.data['message'];
+    List<ServiceEntity> sessionsList = getLatestServicesList(data);
+   /*  var box = Hive.box<ServiceEntity>(carsInfoDataBox);
+    await box.clear();
+    for (var service in sessionsList) {
+      box.add(service);
+    } */
+    return sessionsList;
+  }
 }
+
+//--------------------------------------------------------
 
 List<CarsInfoModel> getCarsData(List<dynamic> data) {
   List<CarsInfoModel> cars = [];

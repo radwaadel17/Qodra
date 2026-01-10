@@ -3,6 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:qodraapp/core/services/service_locator.dart';
 import 'package:qodraapp/features/home/data/repos/HomeRepoImp.dart';
 import 'package:qodraapp/features/home/presentation/manager/car_info_cubit.dart/car_info_cubit.dart';
+import 'package:qodraapp/features/home/presentation/manager/car_service_info/car_service_info_cubit.dart';
 import 'package:qodraapp/features/home/presentation/manager/latest_services_cubit.dart/latest_services_cubit.dart';
 import 'package:qodraapp/features/home/presentation/manager/userInfoCubit/userInfoCubit.dart';
 import 'package:qodraapp/features/home/presentation/manager/workshop_info_cubit/workshop_cubit.dart';
@@ -16,7 +17,6 @@ class HomeViewProviders extends StatefulWidget {
 }
 
 class _HomeViewProvidersState extends State<HomeViewProviders> {
-  
   @override
   Widget build(BuildContext context) {
     // ignore: deprecated_member_use
@@ -30,13 +30,14 @@ class _HomeViewProvidersState extends State<HomeViewProviders> {
         ),
         BlocProvider(
             create: (context) => LatestServicesCubit(getIt<HomeRepoImp>())),
-
+        BlocProvider(create: (context) => WorkShopCubit(getIt<HomeRepoImp>())),
         BlocProvider(
-            create: (context) => WorkShopCubit(getIt<HomeRepoImp>())),
+            create: (context) =>
+                LatestServicesCubitOfCar(getIt<HomeRepoImp>())),
       ],
 
       // ignore: deprecated_member_use
-      child: const HomeViewUi()  ,
+      child: const HomeViewUi(),
     );
   }
 }

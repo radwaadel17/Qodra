@@ -10,6 +10,7 @@ abstract class HomeLocalDataSource {
   List<CarsInfoEntity>? fetchCarsInfo();
   List<ServiceEntity>? fetchServicesInfo();
   WorkShopEntity? fetchWorkShopInfo();
+  List<ServiceEntity>? fetchServicesInfoOfCar();
 }
 
 class HomeLocalDataSourceImpl implements HomeLocalDataSource {
@@ -35,5 +36,11 @@ class HomeLocalDataSourceImpl implements HomeLocalDataSource {
   WorkShopEntity? fetchWorkShopInfo() {
     var workShopInfoBox = Hive.box<WorkShopEntity>(workShopsDataBox);
     return workShopInfoBox.get(workShopsDataKey);
+  }
+
+  @override
+  List<ServiceEntity>? fetchServicesInfoOfCar() {
+    var servicesInfoBoxOfCar = Hive.box<ServiceEntity>(carServicesDataBox);
+    return servicesInfoBoxOfCar.values.toList();
   }
 }

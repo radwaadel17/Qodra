@@ -35,6 +35,7 @@ void main() async {
   await Hive.openBox<CarsInfoEntity>(carsInfoDataBox);
   await Hive.openBox<ServiceEntity>(servicesDataBox);
   await Hive.openBox<WorkShopEntity>(workShopsDataBox);
+  await Hive.openBox<ServiceEntity>(carServicesDataBox);
   Bloc.observer = MyBlocObserver();
   runApp(
     DevicePreview(

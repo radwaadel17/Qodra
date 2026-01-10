@@ -13,8 +13,11 @@ import 'package:qodraapp/features/home/domain/repos/home_repo.dart';
 class HomeRepoImp implements HomeRepo {
   HomeRemoteDataSource remoteDataSource;
   HomeLocalDataSource localDataSource;
-  NetworkInfo networkInfo ;
-  HomeRepoImp({required this.remoteDataSource, required this.localDataSource , required this.networkInfo});
+  NetworkInfo networkInfo;
+  HomeRepoImp(
+      {required this.remoteDataSource,
+      required this.localDataSource,
+      required this.networkInfo});
 
   @override
   Future<Either<Faluire, UserInfoEntity>> getUserInfo(
@@ -115,6 +118,26 @@ class HomeRepoImp implements HomeRepo {
       WorkShopEntity workShopEntity =
           await remoteDataSource.getWorkShopInfo(token: token);
       return right(workShopEntity);
+    } catch (e) {
+      if (e is DioException) {
+        return left(ServerFailure.FromDioError(e));
+      }
+      return left(ServerFailure(errorMessage: e.toString()));
+    }
+  }
+
+  @override
+  Future<Either<Faluire, List<ServiceEntity>>> getLatestServicesInfoOfCar(
+      {required String token, required int carId}) async {
+    try {
+      /* List<ServiceEntity>? localResult =
+          localDataSource.fetchServicesInfoOfCar();
+      if (localResult != null && localResult.isNotEmpty) {
+        return right(localResult);
+      } */
+      List<ServiceEntity> sessionsList = await remoteDataSource
+          .getLatestServicesInfoOfCar(token: token, carId: carId);
+      return right(sessionsList);
     } catch (e) {
       if (e is DioException) {
         return left(ServerFailure.FromDioError(e));

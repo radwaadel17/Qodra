@@ -22,6 +22,7 @@ const String carsInfoDataBox = 'carsInfoDataBox';
 const String servicesDataBox = 'servicesDataBox';
 const String workShopsDataBox = 'WorkShopDataBox';
 const String workShopsDataKey = 'WorkShopDataKey';
+const String carServicesDataBox = 'carServicesDataBox';
 
 
 

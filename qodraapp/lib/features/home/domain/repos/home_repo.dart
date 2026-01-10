@@ -15,5 +15,8 @@ abstract class HomeRepo {
       {required String userId, bool? isRefresh});
 
   Future<Either<Faluire, WorkShopEntity>> getWorkShopInfo(
-      {required String token , bool? isRefresh});
+      {required String token, bool? isRefresh});
+
+  Future<Either<Faluire, List<ServiceEntity>>> getLatestServicesInfoOfCar(
+      {required String token, required int carId});
 }

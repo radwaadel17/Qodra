@@ -1,17 +1,24 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:intl/intl.dart';
+import 'package:qodraapp/core/services/secure_prefs.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_shadow.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
+import 'package:qodraapp/features/home/presentation/manager/car_service_info/car_service_info_cubit.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/car_name.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/car_row_details.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 class AllCarDetails extends StatelessWidget {
-  const AllCarDetails({super.key, required this.carsInfoEntity});
+  const AllCarDetails({
+    super.key,
+    required this.carsInfoEntity,
+  });
+
   final CarsInfoEntity carsInfoEntity;
 
   @override
@@ -77,11 +84,22 @@ class AllCarDetails extends StatelessWidget {
               SizedBox(
                 height: 20.h,
               ),
-              Text(
-                textAlign: TextAlign.end,
-                S.of(context).viewMaintenanceHistory,
-                style:
-                    AppTextStyles.text12Regular.copyWith(color: AppColors.main),
+              GestureDetector(
+                onTap: () async {
+                  String? token =
+                      await SecurePrefs.getString(tokenSecureKey);
+                  if (token != null && carsInfoEntity.id != null) {
+                    BlocProvider.of<LatestServicesCubitOfCar>(context)
+                        .getLatestServicesInfoOfCar(
+                            token: token, carId: carsInfoEntity.id!);
+                  }
+                },
+                child: Text(
+                  textAlign: TextAlign.end,
+                  S.of(context).viewMaintenanceHistory,
+                  style: AppTextStyles.text12Regular
+                      .copyWith(color: AppColors.main),
+                ),
               ),
               SizedBox(
                 height: 20.h,
