@@ -1,4 +1,4 @@
-import 'package:qodraapp/features/home/domain/entities/lastest_services_entity.dart';
+import 'package:qodraapp/features/home/domain/entities/service_entity.dart';
 
 abstract class LatesServicesInfoState {}
 

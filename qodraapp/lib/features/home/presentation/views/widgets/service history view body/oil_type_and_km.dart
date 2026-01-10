@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
-import 'package:qodraapp/features/home/domain/entities/lastest_services_entity.dart';
+import 'package:qodraapp/features/home/domain/entities/service_entity.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/service%20history%20view%20body/service_date_and_num.dart';
 import 'package:qodraapp/generated/l10n.dart';
 

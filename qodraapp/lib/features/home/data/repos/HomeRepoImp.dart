@@ -5,7 +5,7 @@ import 'package:qodraapp/core/services/network_info.dart';
 import 'package:qodraapp/features/home/data/data%20sources/local_data_source.dart';
 import 'package:qodraapp/features/home/data/data%20sources/remote_data_source.dart';
 import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
-import 'package:qodraapp/features/home/domain/entities/lastest_services_entity.dart';
+import 'package:qodraapp/features/home/domain/entities/service_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/work_shop_entity.dart';
 import 'package:qodraapp/features/home/domain/repos/home_repo.dart';

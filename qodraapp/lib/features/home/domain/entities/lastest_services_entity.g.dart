@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 
-part of 'lastest_services_entity.dart';
+part of 'service_entity.dart';
 
 // **************************************************************************
 // TypeAdapterGenerator

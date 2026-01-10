@@ -1,7 +1,7 @@
 import 'package:dartz/dartz.dart';
 import 'package:qodraapp/core/errors/faluire.dart';
 import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
-import 'package:qodraapp/features/home/domain/entities/lastest_services_entity.dart';
+import 'package:qodraapp/features/home/domain/entities/service_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/work_shop_entity.dart';
 

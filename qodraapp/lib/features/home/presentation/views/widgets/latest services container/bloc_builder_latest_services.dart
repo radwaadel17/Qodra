@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:qodraapp/core/services/secure_prefs.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
-import 'package:qodraapp/features/home/domain/entities/lastest_services_entity.dart';
+import 'package:qodraapp/features/home/domain/entities/service_entity.dart';
 import 'package:qodraapp/features/home/presentation/manager/latest_services_cubit.dart/latest_services_cubit.dart';
 import 'package:qodraapp/features/home/presentation/manager/latest_services_cubit.dart/latest_servises_states.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/errors/fetch_data_error.dart';

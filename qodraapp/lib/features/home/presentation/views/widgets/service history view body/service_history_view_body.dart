@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:qodraapp/core/widgets/custom_app_bar.dart';
-import 'package:qodraapp/features/home/domain/entities/lastest_services_entity.dart';
+import 'package:qodraapp/features/home/domain/entities/service_entity.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/service%20history%20view%20body/service_history_item.dart';
 import 'package:qodraapp/generated/l10n.dart';
 

@@ -7,7 +7,7 @@ import 'package:qodraapp/features/Auth/presentation/views/otp_view.dart';
 import 'package:qodraapp/features/Auth/presentation/views/reset_password_view.dart';
 import 'package:qodraapp/features/chatbot/presentation/views/chatbot_view.dart';
 import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
-import 'package:qodraapp/features/home/domain/entities/lastest_services_entity.dart';
+import 'package:qodraapp/features/home/domain/entities/service_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/work_shop_entity.dart';
 import 'package:qodraapp/features/home/presentation/views/car_details_view.dart';
 import 'package:qodraapp/features/home/presentation/views/home_view_providers.dart';

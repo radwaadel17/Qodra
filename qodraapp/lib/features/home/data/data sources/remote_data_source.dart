@@ -6,7 +6,7 @@ import 'package:qodraapp/features/home/data/models/cars_info_model.dart';
 import 'package:qodraapp/features/home/data/models/lates_services_data.dart';
 import 'package:qodraapp/features/home/data/models/user_info_model.dart';
 import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
-import 'package:qodraapp/features/home/domain/entities/lastest_services_entity.dart';
+import 'package:qodraapp/features/home/domain/entities/service_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/work_shop_entity.dart';
 
