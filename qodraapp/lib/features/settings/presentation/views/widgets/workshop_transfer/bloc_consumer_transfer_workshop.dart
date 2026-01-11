@@ -4,6 +4,7 @@ import 'package:modal_progress_hud_nsn/modal_progress_hud_nsn.dart';
 import 'package:qodraapp/core/functions/error_bar_function.dart';
 import 'package:qodraapp/core/functions/show_success_dialog.dart';
 import 'package:qodraapp/core/services/secure_prefs.dart';
+import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/features/home/presentation/manager/car_info_cubit.dart/car_info_cubit.dart';
 import 'package:qodraapp/features/home/presentation/manager/latest_services_cubit.dart/latest_services_cubit.dart';
@@ -41,6 +42,9 @@ class BlocConsumerTransferWorkshop extends StatelessWidget {
       },
       builder: (context, state) {
         return ModalProgressHUD(
+            progressIndicator: const CircularProgressIndicator(
+              color: AppColors.main,
+            ),
             dismissible: false,
             inAsyncCall: state is TransferLoading,
             child: const WorkShopTransferViewBody());

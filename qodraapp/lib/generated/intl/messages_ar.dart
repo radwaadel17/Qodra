@@ -50,7 +50,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "Password": MessageLookupByLibrary.simpleMessage("كلمة السر"),
     "ServiceHistory": MessageLookupByLibrary.simpleMessage("سجل الخدمات"),
-    "Unknown": MessageLookupByLibrary.simpleMessage("غير معروف"),
+    "Unknown": MessageLookupByLibrary.simpleMessage("Unknown"),
     "ViewAll": MessageLookupByLibrary.simpleMessage("عرض الكل"),
     "account_exists": MessageLookupByLibrary.simpleMessage(
       "الحساب موجود بالفعل",
@@ -200,6 +200,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "noAccountTitle": MessageLookupByLibrary.simpleMessage("ليس لديك حساب؟"),
     "no_internet": MessageLookupByLibrary.simpleMessage(
       "لا يوجد اتصال بالإنترنت",
+    ),
+    "no_maintenance_records": MessageLookupByLibrary.simpleMessage(
+      "لا توجد سجلات صيانة لهذا السيارة",
     ),
     "notification_sound": MessageLookupByLibrary.simpleMessage(
       "تذكيرات الصيانة",

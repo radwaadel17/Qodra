@@ -100,6 +100,7 @@ class HomeRepoImp implements HomeRepo {
       }
       List<ServiceEntity> sessionsList =
           await remoteDataSource.getLatestServicesInfo(userId: userId);
+     // debugPrint('changed filter :  ${sessionsList[0].filterChanged}');
       return right(sessionsList);
     } catch (e) {
       if (e is DioException) {

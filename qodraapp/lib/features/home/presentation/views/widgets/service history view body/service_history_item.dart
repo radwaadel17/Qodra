@@ -71,7 +71,7 @@ class _ServiceHistoryItemState extends State<ServiceHistoryItem> {
                   SizedBox(
                     height: 16.h,
                   ),
-                  widget.serviceEntity.filterChanged != null && widget.serviceEntity.filterChanged! ?
+                  widget.serviceEntity.filterChanged != null && widget.serviceEntity.filterChanged! == true ?
                         OilTypeAndKMColumn(
                           serviceNum: widget.serviceNum,
                           serviceEntity: widget.serviceEntity,

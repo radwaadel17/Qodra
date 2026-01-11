@@ -69,8 +69,7 @@ class _HomeViewBodyState extends State<HomeViewBody> {
             ),
             const SliverToBoxAdapter(
               child: BlocBuilderRankContainer(
-                noOfVisits: '5',
-              ),
+           ),
             ),
             SliverToBoxAdapter(
               child: SizedBox(

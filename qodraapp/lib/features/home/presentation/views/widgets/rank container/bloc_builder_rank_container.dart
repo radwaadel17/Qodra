@@ -8,8 +8,7 @@ import 'package:qodraapp/features/home/presentation/views/widgets/rank%20contain
 import 'package:qodraapp/generated/l10n.dart';
 
 class BlocBuilderRankContainer extends StatelessWidget {
-  const BlocBuilderRankContainer({super.key, required this.noOfVisits});
-  final String noOfVisits;
+  const BlocBuilderRankContainer({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -56,7 +55,7 @@ class BlocBuilderRankContainer extends StatelessWidget {
           rankType: rankType,
           colorRank: colorRank,
           txt: txt,
-          photo: photo,
+          photo: photo, isLoading: state is UserInfoLoadingState,
         );
       },
     );

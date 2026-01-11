@@ -42,7 +42,7 @@ class SettingsViewBody extends StatelessWidget {
                 child: SafeArea(
                     child: Padding(
                   padding: EdgeInsets.symmetric(vertical: 8.h),
-                  child: const BlocBuilderRankContainer(noOfVisits: '5'),
+                  child: const BlocBuilderRankContainer(),
                 )),
               ),
               const SliverToBoxAdapter(

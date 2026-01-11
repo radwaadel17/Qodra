@@ -1349,6 +1349,16 @@ class S {
   String get Unknown {
     return Intl.message('Unknown', name: 'Unknown', desc: '', args: []);
   }
+
+  /// `No maintenance records for this car`
+  String get no_maintenance_records {
+    return Intl.message(
+      'No maintenance records for this car',
+      name: 'no_maintenance_records',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

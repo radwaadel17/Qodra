@@ -170,7 +170,9 @@
   "download_whatsapp" : "WhatsApp is not installed on your device"  ,
   "transferAcceptedTxt": "Your transfer request has been successfully accepted" ,
   "invalidWorkshopTxt": "Invalid workshop code"  , 
-  "Unknown": "Unknown"
+  "Unknown": "Unknown" ,
+
+  "no_maintenance_records" : "No maintenance records for this car"
 
 
   
