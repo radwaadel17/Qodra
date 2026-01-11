@@ -60,11 +60,18 @@
   "LatestServices" :  "آخر الخدمات" , 
   "ViewAll" : "عرض الكل",
 
-  "levelNormal": "المستوى العادي",
-  "levelBronze": "برونز",
+   "levelNormal": "المستوى العادي",
+  "levelBronze": "برونزي",
   "levelSilver": "فضي",
-  "levelCopper": "نحاسي",
   "levelGold": "جولد",
+  "levelPlatinum": "بلاتنيوم" ,
+
+  "levelNormalTxt": "البداية القوية دائمًا هي أهم خطوة",
+  "levelBronzeTxt": "كل خطوة برونزية تقربك من التميز",
+  "levelSilverTxt": "استمر بالفضة، النجاح في الطريق",
+  "levelGoldTxt": "الذهب يحتاج الاجتهاد والتحدي",
+  "levelPlatinumTxt": "القمة لمن يسعى بإصرار" , 
+  
   "visitCount": " عدد الزيارات {num}" ,
   "workshopDetails": "تفاصيل الورشة" ,
   "address": "العنوان",

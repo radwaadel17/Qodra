@@ -11,7 +11,7 @@ import 'package:qodraapp/features/home/presentation/manager/workshop_info_cubit/
 import 'package:qodraapp/features/home/presentation/views/widgets/bloc_builder_app_bar.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/bloc_builder_cars_info.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/latest%20services%20container/bloc_builder_latest_services.dart';
-import 'package:qodraapp/features/home/presentation/views/widgets/rank%20container/rank_container.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/rank%20container/bloc_builder_rank_container.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20view%20body/bloc_provider_workshop_info.dart';
 
 class HomeViewBody extends StatefulWidget {
@@ -68,7 +68,7 @@ class _HomeViewBodyState extends State<HomeViewBody> {
               ),
             ),
             const SliverToBoxAdapter(
-              child: RankContainer(
+              child: BlocBuilderRankContainer(
                 noOfVisits: '5',
               ),
             ),

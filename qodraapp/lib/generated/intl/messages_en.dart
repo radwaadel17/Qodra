@@ -150,10 +150,25 @@ class MessageLookup extends MessageLookupByLibrary {
     "language_en": MessageLookupByLibrary.simpleMessage("English"),
     "lastOilChange": MessageLookupByLibrary.simpleMessage("Last Oil Change"),
     "levelBronze": MessageLookupByLibrary.simpleMessage("Bronze"),
-    "levelCopper": MessageLookupByLibrary.simpleMessage("Copper"),
+    "levelBronzeTxt": MessageLookupByLibrary.simpleMessage(
+      "Every bronze step brings you closer to excellence",
+    ),
     "levelGold": MessageLookupByLibrary.simpleMessage("Gold"),
-    "levelNormal": MessageLookupByLibrary.simpleMessage("Normal Level"),
+    "levelGoldTxt": MessageLookupByLibrary.simpleMessage(
+      "Gold requires effort and challenge",
+    ),
+    "levelNormal": MessageLookupByLibrary.simpleMessage("Normal"),
+    "levelNormalTxt": MessageLookupByLibrary.simpleMessage(
+      "A strong start is always the most important step",
+    ),
+    "levelPlatinum": MessageLookupByLibrary.simpleMessage("Platinum"),
+    "levelPlatinumTxt": MessageLookupByLibrary.simpleMessage(
+      "The peak belongs to those who pursue with determination",
+    ),
     "levelSilver": MessageLookupByLibrary.simpleMessage("Silver"),
+    "levelSilverTxt": MessageLookupByLibrary.simpleMessage(
+      "Keep going silver, success is on the way",
+    ),
     "loginButton": MessageLookupByLibrary.simpleMessage("Login"),
     "login_success": MessageLookupByLibrary.simpleMessage("Login successful"),
     "logout": MessageLookupByLibrary.simpleMessage("Logout"),

@@ -59,11 +59,18 @@
   "LatestServices" :  "Latest Services" ,
   "ViewAll" : "View All",
 
-  "levelNormal": "Normal Level",
+  "levelNormal": "Normal",
   "levelBronze": "Bronze",
   "levelSilver": "Silver",
-  "levelCopper": "Copper",
   "levelGold": "Gold",
+  
+  "levelPlatinum": "Platinum" ,
+  "levelNormalTxt": "A strong start is always the most important step",
+  "levelBronzeTxt": "Every bronze step brings you closer to excellence",
+  "levelSilverTxt": "Keep going silver, success is on the way",
+  "levelGoldTxt": "Gold requires effort and challenge",
+  "levelPlatinumTxt": "The peak belongs to those who pursue with determination" ,
+
   "visitCount": "Number of visits {num}" , 
   "workshopDetails": "Workshop Details" ,
   "address": "Address",

@@ -146,11 +146,26 @@ class MessageLookup extends MessageLookupByLibrary {
     "language_ar": MessageLookupByLibrary.simpleMessage("العربية"),
     "language_en": MessageLookupByLibrary.simpleMessage("English"),
     "lastOilChange": MessageLookupByLibrary.simpleMessage("آخر تغيير زيت"),
-    "levelBronze": MessageLookupByLibrary.simpleMessage("برونز"),
-    "levelCopper": MessageLookupByLibrary.simpleMessage("نحاسي"),
+    "levelBronze": MessageLookupByLibrary.simpleMessage("برونزي"),
+    "levelBronzeTxt": MessageLookupByLibrary.simpleMessage(
+      "كل خطوة برونزية تقربك من التميز",
+    ),
     "levelGold": MessageLookupByLibrary.simpleMessage("جولد"),
+    "levelGoldTxt": MessageLookupByLibrary.simpleMessage(
+      "الذهب يحتاج الاجتهاد والتحدي",
+    ),
     "levelNormal": MessageLookupByLibrary.simpleMessage("المستوى العادي"),
+    "levelNormalTxt": MessageLookupByLibrary.simpleMessage(
+      "البداية القوية دائمًا هي أهم خطوة",
+    ),
+    "levelPlatinum": MessageLookupByLibrary.simpleMessage("بلاتنيوم"),
+    "levelPlatinumTxt": MessageLookupByLibrary.simpleMessage(
+      "القمة لمن يسعى بإصرار",
+    ),
     "levelSilver": MessageLookupByLibrary.simpleMessage("فضي"),
+    "levelSilverTxt": MessageLookupByLibrary.simpleMessage(
+      "استمر بالفضة، النجاح في الطريق",
+    ),
     "loginButton": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
     "login_success": MessageLookupByLibrary.simpleMessage(
       "تم تسجيل الدخول بنجاح",

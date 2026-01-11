@@ -1,15 +1,21 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_shadow.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/wisdom_text.dart';
 import 'package:qodraapp/generated/l10n.dart';
-
 class RankContainer extends StatelessWidget {
-  const RankContainer({super.key, required this.noOfVisits});
-  final String noOfVisits;
+  const RankContainer({
+    super.key,
+    required this.visits, required this.rankType, required this.colorRank, required this.txt, required this.photo,
+  });
+
+  final int visits;
+  final String rankType  ; 
+  final Color colorRank ; 
+  final String txt ; 
+  final String photo ;
 
   @override
   Widget build(BuildContext context) {
@@ -32,14 +38,14 @@ class RankContainer extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        S.of(context).levelNormal,
+                        rankType,
                         style: AppTextStyles.text14Medium,
                       ),
                       SizedBox(
                         height: 10.h,
                       ),
                       Text(
-                        S.of(context).visitCount(noOfVisits),
+                        S.of(context).visitCount(visits),
                         style: AppTextStyles.text12Regular
                             .copyWith(color: AppColors.darkGray),
                       ),
@@ -49,14 +55,15 @@ class RankContainer extends StatelessWidget {
                   SizedBox(
                       height: 50.h,
                       width: 50.w,
-                      child: Image.asset(Assets.imagesSilver)),
+                      child: Image.asset(photo)),
                 ],
               ),
               SizedBox(
                 height: 16.h,
               ),
-              const WisdomText(
-                txt: ' البداية القوية دائمًا هي أهم خطوة',
+               WisdomText(
+                txt: txt,
+                colorRank: colorRank,
               ),
               SizedBox(
                 height: 16.h,

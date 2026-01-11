@@ -11,7 +11,7 @@ import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
 import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
-import 'package:qodraapp/features/home/presentation/views/widgets/rank%20container/rank_container.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/rank%20container/bloc_builder_rank_container.dart';
 import 'package:qodraapp/features/settings/presentation/views/widgets/app_rights_and_version.dart';
 import 'package:qodraapp/features/settings/presentation/views/widgets/lang_and_addtional_settings_container.dart';
 import 'package:qodraapp/features/settings/presentation/views/widgets/notifications_settings_container.dart';
@@ -42,7 +42,7 @@ class SettingsViewBody extends StatelessWidget {
                 child: SafeArea(
                     child: Padding(
                   padding: EdgeInsets.symmetric(vertical: 8.h),
-                  child: const RankContainer(noOfVisits: '5'),
+                  child: const BlocBuilderRankContainer(noOfVisits: '5'),
                 )),
               ),
               const SliverToBoxAdapter(

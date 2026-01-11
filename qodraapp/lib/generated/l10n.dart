@@ -505,14 +505,9 @@ class S {
     return Intl.message('View All', name: 'ViewAll', desc: '', args: []);
   }
 
-  /// `Normal Level`
+  /// `Normal`
   String get levelNormal {
-    return Intl.message(
-      'Normal Level',
-      name: 'levelNormal',
-      desc: '',
-      args: [],
-    );
+    return Intl.message('Normal', name: 'levelNormal', desc: '', args: []);
   }
 
   /// `Bronze`
@@ -525,14 +520,64 @@ class S {
     return Intl.message('Silver', name: 'levelSilver', desc: '', args: []);
   }
 
-  /// `Copper`
-  String get levelCopper {
-    return Intl.message('Copper', name: 'levelCopper', desc: '', args: []);
-  }
-
   /// `Gold`
   String get levelGold {
     return Intl.message('Gold', name: 'levelGold', desc: '', args: []);
+  }
+
+  /// `Platinum`
+  String get levelPlatinum {
+    return Intl.message('Platinum', name: 'levelPlatinum', desc: '', args: []);
+  }
+
+  /// `A strong start is always the most important step`
+  String get levelNormalTxt {
+    return Intl.message(
+      'A strong start is always the most important step',
+      name: 'levelNormalTxt',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Every bronze step brings you closer to excellence`
+  String get levelBronzeTxt {
+    return Intl.message(
+      'Every bronze step brings you closer to excellence',
+      name: 'levelBronzeTxt',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Keep going silver, success is on the way`
+  String get levelSilverTxt {
+    return Intl.message(
+      'Keep going silver, success is on the way',
+      name: 'levelSilverTxt',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Gold requires effort and challenge`
+  String get levelGoldTxt {
+    return Intl.message(
+      'Gold requires effort and challenge',
+      name: 'levelGoldTxt',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `The peak belongs to those who pursue with determination`
+  String get levelPlatinumTxt {
+    return Intl.message(
+      'The peak belongs to those who pursue with determination',
+      name: 'levelPlatinumTxt',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Number of visits {num}`
