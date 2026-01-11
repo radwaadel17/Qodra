@@ -77,11 +77,17 @@ class _OnBoardingViewBodyState extends State<OnBoardingViewBody> {
               top: 16.h,
               right: 16.w,
               left: 16.w,
-              child: const Row(
+              child:  Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
-                  ArrowIcon(),
-                  SkipText(),
+                 const ArrowIcon(),
+                  SkipText(
+                    onTap: (){
+                      SharedPrefs.setBool(viewOnboarding, true);
+                      Navigator.pushReplacementNamed(
+                          context, RoutesName.welcomeScreen);
+                    },
+                  ),
                 ],
               )),
         ],
