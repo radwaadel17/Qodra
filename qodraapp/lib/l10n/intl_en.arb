@@ -84,7 +84,7 @@
   "oilType": "Oil Type",
   "lastOilChange": "Last Oil Change",
   "nextChangeAfter": "Next Change After" , 
-  "viewMaintenanceHistory": "عرض سجل الصيانة" , 
+  "viewMaintenanceHistory": "View Maintenance History" , 
   "ServiceHistory"  : "Service History" ,
 
   "visitNumber": "Visit Number {num}",
@@ -116,7 +116,7 @@
   "workshop_transfer_desc": "Requesting a workshop transfer allows you to choose a different workshop to continue maintenance and services for your vehicle.",
   "from_workshop": "Transfer from workshop",
   "to_workshop": "To workshop",
-  "search_workshop_placeholder": "Search by unique workshop code, see it",
+  "search_workshop_placeholder": "Enter the code of the workshop you want to transfer to" ,
   "reason_placeholder": "Enter the reason for the transfer request...",
   "transfer_button": "Submit Request" , 
   
@@ -167,7 +167,10 @@
   "cars" : "cars"  ,
   "workshop"  : "Workshop" , 
   "dialer" : "Could not launch dialer",
-  "download_whatsapp" : "WhatsApp is not installed on your device" 
+  "download_whatsapp" : "WhatsApp is not installed on your device"  ,
+  "transferAcceptedTxt": "Your transfer request has been successfully accepted" ,
+  "invalidWorkshopTxt": "Invalid workshop code"
+
 
   
 }

@@ -117,7 +117,7 @@
   "workshop_transfer_desc": "طلب نقل الورشة يسمح لك باختيار ورشة مختلفة لمتابعة الصيانة والخدمات الخاصة بسيارتك.",
   "from_workshop": "النقل من ورشة",
   "to_workshop": "إلى ورشة",
-  "search_workshop_placeholder": "ابحث بكود الورشة الفريد انظر إليها",
+  "search_workshop_placeholder": "اكتب كود الورشة المراد النقل إليها ..",
   "reason_placeholder": "قم بإدخال سبب طلب النقل ..",
   "transfer_button": "إرسال الطلب" ,
   "order_review_message": "الطلب قيد المراجعة\nسيتم إشعارك عند معالجة الطلب. قد يستغرق الأمر من 24 إلى 48 ساعة." ,
@@ -167,7 +167,12 @@
   "cars" : "السيارات" ,
   "workshop" : "الورشة"  , 
   "dialer" : "تعذّر فتح تطبيق الاتصال" ,
-  "download_whatsapp" : "واتساب غير مثبت على جهازك" 
+  "download_whatsapp" : "واتساب غير مثبت على جهازك"  ,
+
+  "transferAcceptedTxt": "تم قبول طلب نقلك بنجاح"  ,
+  "invalidWorkshopTxt": "كود الورشة غير صالح"
+   
+
 
   
 }

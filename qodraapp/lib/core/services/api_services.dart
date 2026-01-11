@@ -27,11 +27,21 @@ class ApiServices {
     required String endPoint,
     required dynamic data,
     required bool isFormData,
+    String? token,
     Map<String, dynamic>? queryParameters,
   }) async {
     Response response = await dio.post('$baseUrl$endPoint',
         data: isFormData ? FormData.fromMap(data) : data,
-        queryParameters: queryParameters);
+        queryParameters: queryParameters 
+        ,
+         options: token != null
+          ? Options(
+              headers: {
+                'Authorization': 'Bearer $token',
+              },
+            )
+          : null,
+        );
     return response;
   }
 

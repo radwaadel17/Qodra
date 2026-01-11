@@ -2,6 +2,8 @@ import 'package:dartz/dartz.dart';
 import 'package:dio/dio.dart';
 import 'package:qodraapp/core/errors/faluire.dart';
 import 'package:qodraapp/core/services/network_info.dart';
+import 'package:qodraapp/core/services/shared_perefrences.dart';
+import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/features/home/data/data%20sources/local_data_source.dart';
 import 'package:qodraapp/features/home/data/data%20sources/remote_data_source.dart';
 import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
@@ -124,6 +126,7 @@ class HomeRepoImp implements HomeRepo {
       }
       WorkShopEntity workShopEntity =
           await remoteDataSource.getWorkShopInfo(token: token);
+      SharedPrefs.setString(workShopNameKey, workShopEntity.name ?? 'غير معروف');
       return right(workShopEntity);
     } catch (e) {
       if (e is DioException) {

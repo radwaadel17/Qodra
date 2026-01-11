@@ -680,10 +680,10 @@ class S {
     );
   }
 
-  /// `عرض سجل الصيانة`
+  /// `View Maintenance History`
   String get viewMaintenanceHistory {
     return Intl.message(
-      'عرض سجل الصيانة',
+      'View Maintenance History',
       name: 'viewMaintenanceHistory',
       desc: '',
       args: [],
@@ -910,10 +910,10 @@ class S {
     return Intl.message('To workshop', name: 'to_workshop', desc: '', args: []);
   }
 
-  /// `Search by unique workshop code, see it`
+  /// `Enter the code of the workshop you want to transfer to`
   String get search_workshop_placeholder {
     return Intl.message(
-      'Search by unique workshop code, see it',
+      'Enter the code of the workshop you want to transfer to',
       name: 'search_workshop_placeholder',
       desc: '',
       args: [],
@@ -1320,6 +1320,26 @@ class S {
     return Intl.message(
       'WhatsApp is not installed on your device',
       name: 'download_whatsapp',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Your transfer request has been successfully accepted`
+  String get transferAcceptedTxt {
+    return Intl.message(
+      'Your transfer request has been successfully accepted',
+      name: 'transferAcceptedTxt',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Invalid workshop code`
+  String get invalidWorkshopTxt {
+    return Intl.message(
+      'Invalid workshop code',
+      name: 'invalidWorkshopTxt',
       desc: '',
       args: [],
     );

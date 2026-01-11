@@ -144,6 +144,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "internal_server_error": MessageLookupByLibrary.simpleMessage(
       "Internal server error, please try later",
     ),
+    "invalidWorkshopTxt": MessageLookupByLibrary.simpleMessage(
+      "Invalid workshop code",
+    ),
     "kilometersCount": MessageLookupByLibrary.simpleMessage("Kilometers Count"),
     "language": MessageLookupByLibrary.simpleMessage("Language"),
     "language_ar": MessageLookupByLibrary.simpleMessage("Arabic"),
@@ -255,7 +258,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "resend_request": MessageLookupByLibrary.simpleMessage("Resend Request"),
     "resetPassword": MessageLookupByLibrary.simpleMessage("Reset Password"),
     "search_workshop_placeholder": MessageLookupByLibrary.simpleMessage(
-      "Search by unique workshop code, see it",
+      "Enter the code of the workshop you want to transfer to",
     ),
     "sendCode": MessageLookupByLibrary.simpleMessage("Send Code"),
     "send_timeout": MessageLookupByLibrary.simpleMessage(
@@ -276,6 +279,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "tips": MessageLookupByLibrary.simpleMessage("Tips"),
     "to_workshop": MessageLookupByLibrary.simpleMessage("To workshop"),
+    "transferAcceptedTxt": MessageLookupByLibrary.simpleMessage(
+      "Your transfer request has been successfully accepted",
+    ),
     "transfer_button": MessageLookupByLibrary.simpleMessage("Submit Request"),
     "transfer_cancelled_success": MessageLookupByLibrary.simpleMessage(
       "The transfer request has been successfully cancelled",
@@ -302,7 +308,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "This user is not registered, please contact the workshop",
     ),
     "viewMaintenanceHistory": MessageLookupByLibrary.simpleMessage(
-      "عرض سجل الصيانة",
+      "View Maintenance History",
     ),
     "visitCount": m3,
     "visitNumber": m4,

@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:flutter_svg/svg.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
 import 'package:qodraapp/core/functions/style_text_field.dart';
 import 'package:qodraapp/generated/l10n.dart';
@@ -9,14 +8,12 @@ class CustomTextFieldTransfer extends StatefulWidget {
   const CustomTextFieldTransfer({
     super.key,
     required this.txt,
-    this.suffixImage,
     this.textEditingController,
     this.onChanged,
     this.edgeInsets,
     required this.maxLines,
   });
   final String txt;
-  final String? suffixImage;
   final TextEditingController? textEditingController;
   final void Function(String)? onChanged;
   final EdgeInsets? edgeInsets;
@@ -52,19 +49,7 @@ class _CustomTextFieldTransferState extends State<CustomTextFieldTransfer> {
             maxHeight: 40.h,
             maxWidth: 40.w,
           ),
-          suffixIcon: widget.suffixImage == null
-              ? null
-              : SizedBox(
-                  height: 27.h,
-                  width: 27.w,
-                  child: Padding(
-                    padding: EdgeInsets.symmetric(horizontal: 5.w),
-                    child: SvgPicture.asset(
-                      widget.suffixImage!,
-                      fit: BoxFit.contain,
-                    ),
-                  ),
-                ),
+          
           hintStyle: AppTextStyles.text14Regular,
           enabledBorder: styleTextField(),
           focusedBorder: styleTextField(),

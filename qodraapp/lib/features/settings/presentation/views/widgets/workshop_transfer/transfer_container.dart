@@ -1,12 +1,15 @@
 import 'package:flutter/cupertino.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:qodraapp/core/functions/show_success_dialog.dart';
 import 'package:qodraapp/core/functions/show_warning_dialog.dart';
+import 'package:qodraapp/core/services/secure_prefs.dart';
+import 'package:qodraapp/core/services/shared_perefrences.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
-import 'package:qodraapp/core/utlis/app_routes_name.dart';
+import 'package:qodraapp/core/utlis/constants.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
+import 'package:qodraapp/features/settings/presentation/manager/transfer%20workshop%20cubit/transfer_cubit.dart';
 import 'package:qodraapp/features/settings/presentation/views/widgets/workshop_transfer/custom_text_field_transferTo.dart';
 import 'package:qodraapp/features/settings/presentation/views/widgets/workshop_transfer/section_title.dart';
 import 'package:qodraapp/features/settings/presentation/views/widgets/workshop_transfer/workshop_name_trans.dart';
@@ -22,6 +25,8 @@ class TransferContainer extends StatefulWidget {
 class _TransferContainerState extends State<TransferContainer> {
   final GlobalKey<FormState> formKey = GlobalKey();
   AutovalidateMode autovalidateMode = AutovalidateMode.disabled;
+  TextEditingController codeController = TextEditingController();
+  TextEditingController reasonController = TextEditingController();
   @override
   Widget build(BuildContext context) {
     return Form(
@@ -46,8 +51,8 @@ class _TransferContainerState extends State<TransferContainer> {
               SizedBox(
                 height: 10.h,
               ),
-              const WorkShopNameTrans(
-                name: 'اوتو فيكس للخدمات',
+               WorkShopNameTrans(
+                name: SharedPrefs.getString(workShopNameKey),
               ),
               SizedBox(
                 height: 25.h,
@@ -63,14 +68,15 @@ class _TransferContainerState extends State<TransferContainer> {
                 height: 10.h,
               ),
               CustomTextFieldTransfer(
+                textEditingController: codeController,
                 txt: S.of(context).search_workshop_placeholder,
-                suffixImage: Assets.imagesSearch,
                 maxLines: 1,
               ),
               SizedBox(
                 height: 30.h,
               ),
               CustomTextFieldTransfer(
+                textEditingController: reasonController,
                 txt: S.of(context).reason_placeholder,
                 edgeInsets:
                     EdgeInsets.symmetric(horizontal: 16.w, vertical: 40.h),
@@ -87,6 +93,7 @@ class _TransferContainerState extends State<TransferContainer> {
                       if (formKey.currentState!.validate()) {
                         formKey.currentState!.save();
                         transfer(context);
+                        //transferWorkshop(code: codeController.text, reason: reasonController.text);
                       } else {
                         setState(() {
                           autovalidateMode = AutovalidateMode.always;
@@ -103,20 +110,26 @@ class _TransferContainerState extends State<TransferContainer> {
       ),
     );
   }
-
+ 
+  void transferWorkshop({required String code , required String reason}) async {
+    String? token = await SecurePrefs.getString(tokenSecureKey);
+    if(token != null){
+      // ignore: use_build_context_synchronously
+      BlocProvider.of<TransferCubit>(context).transferWorkshop(
+        token: token,
+        code: code,
+        reason: reason
+      );
+    }
+  }
   //-------------------------------------------------
   void transfer(BuildContext context) {
+    FocusScope.of(context).unfocus();
     showWarningDialog(
       context,
       accept: () {
         Navigator.pop(context);
-        showSuccessDialog(
-          context,
-          accept: () {
-            Navigator.pushNamed(context, RoutesName.acceptRequestView);
-          },
-          txt: S.of(context).transfer_request_sent,
-        );
+        transferWorkshop(code: codeController.text, reason: reasonController.text);
       },
       reject: () {
         Navigator.pop(context);

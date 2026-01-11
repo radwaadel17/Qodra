@@ -141,6 +141,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "internal_server_error": MessageLookupByLibrary.simpleMessage(
       "خطأ في الخادم، يرجى المحاولة لاحقًا",
     ),
+    "invalidWorkshopTxt": MessageLookupByLibrary.simpleMessage(
+      "كود الورشة غير صالح",
+    ),
     "kilometersCount": MessageLookupByLibrary.simpleMessage("عدد الكيلومترات"),
     "language": MessageLookupByLibrary.simpleMessage("اللغة"),
     "language_ar": MessageLookupByLibrary.simpleMessage("العربية"),
@@ -252,7 +255,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "resend_request": MessageLookupByLibrary.simpleMessage("إعادة إرسال الطلب"),
     "resetPassword": MessageLookupByLibrary.simpleMessage("استعادة كلمة السر"),
     "search_workshop_placeholder": MessageLookupByLibrary.simpleMessage(
-      "ابحث بكود الورشة الفريد انظر إليها",
+      "اكتب كود الورشة المراد النقل إليها ..",
     ),
     "sendCode": MessageLookupByLibrary.simpleMessage("إرسال الرمز"),
     "send_timeout": MessageLookupByLibrary.simpleMessage(
@@ -271,6 +274,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "tips": MessageLookupByLibrary.simpleMessage("النصائح"),
     "to_workshop": MessageLookupByLibrary.simpleMessage("إلى ورشة"),
+    "transferAcceptedTxt": MessageLookupByLibrary.simpleMessage(
+      "تم قبول طلب نقلك بنجاح",
+    ),
     "transfer_button": MessageLookupByLibrary.simpleMessage("إرسال الطلب"),
     "transfer_cancelled_success": MessageLookupByLibrary.simpleMessage(
       "تم إلغاء طلب النقل بنجاح",
