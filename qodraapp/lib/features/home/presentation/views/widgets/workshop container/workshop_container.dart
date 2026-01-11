@@ -36,7 +36,7 @@ class WorkShopContainer extends StatelessWidget {
                       fit: BoxFit.contain,
                     )),
                 SizedBox(
-                  width: 5.w,
+                  width: 20.w,
                 ),
                  NameAndAdressOfWorkShop(
                   workShopEntity: workShopEntity , 
