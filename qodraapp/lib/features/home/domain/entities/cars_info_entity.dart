@@ -14,7 +14,7 @@ class CarsInfoEntity {
   @HiveField(4)
   final String? plateNumber;
   @HiveField(5)
-  final String oilType;
+  final String? oilType;
   @HiveField(6)
   final String? lastChange;
   @HiveField(7)

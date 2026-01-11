@@ -1344,6 +1344,11 @@ class S {
       args: [],
     );
   }
+
+  /// `Unknown`
+  String get Unknown {
+    return Intl.message('Unknown', name: 'Unknown', desc: '', args: []);
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

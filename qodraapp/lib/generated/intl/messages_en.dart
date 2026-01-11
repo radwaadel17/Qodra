@@ -49,6 +49,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "Password": MessageLookupByLibrary.simpleMessage("Password"),
     "ServiceHistory": MessageLookupByLibrary.simpleMessage("Service History"),
+    "Unknown": MessageLookupByLibrary.simpleMessage("Unknown"),
     "ViewAll": MessageLookupByLibrary.simpleMessage("View All"),
     "account_exists": MessageLookupByLibrary.simpleMessage(
       "Account already exists",

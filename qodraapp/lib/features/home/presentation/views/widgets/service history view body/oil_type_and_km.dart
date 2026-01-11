@@ -32,7 +32,7 @@ class OilTypeAndKMColumn extends StatelessWidget {
                 Flexible(
                   child: Text(
                       textAlign: TextAlign.end,
-                      serviceEntity.oilType ?? 'غير معروف',
+                      serviceEntity.oilType ?? S.of(context).Unknown,
                       style: AppTextStyles.text14Regular
                           .copyWith(color: AppColors.darkGray)),
                 ),

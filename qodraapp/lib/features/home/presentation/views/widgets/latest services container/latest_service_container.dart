@@ -84,9 +84,11 @@ class _LatestServicesState extends State<LatestServices> {
                   serviceInfo: name1,
                   price:
                       '${widget.sessionsList[widget.sessionsList.length - 1].cost!.toStringAsFixed(2)} ${S.of(context).EGP}',
-                  dateOfService: DateFormat('yMMMMd').format(DateTime.parse(
+                  dateOfService:
+                   widget.sessionsList[widget.sessionsList.length - 1].date != null ?
+                   DateFormat('yMMMMd').format(DateTime.parse(
                       widget
-                          .sessionsList[widget.sessionsList.length - 1].date!)),
+                          .sessionsList[widget.sessionsList.length - 1].date!)) : S.of(context).Unknown,
                 ),
               SizedBox(
                 height: 16.h,
@@ -97,10 +99,12 @@ class _LatestServicesState extends State<LatestServices> {
                           serviceInfo: name2,
                           price:
                               '${widget.sessionsList[widget.sessionsList.length - 2].cost!.toStringAsFixed(2)} ${S.of(context).EGP}',
-                          dateOfService: DateFormat('yMMMMd').format(
+                          dateOfService: 
+                          widget.sessionsList[widget.sessionsList.length - 2].date != null ?
+                          DateFormat('yMMMMd').format(
                               DateTime.parse(widget
                                   .sessionsList[widget.sessionsList.length - 2]
-                                  .date!)),
+                                  .date!)) : S.of(context).Unknown,
                         )
                       : const SizedBox.shrink())
                   : const SizedBox.shrink(),

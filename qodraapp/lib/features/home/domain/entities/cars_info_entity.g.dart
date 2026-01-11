@@ -24,7 +24,7 @@ class CarsInfoEntityAdapter extends TypeAdapter<CarsInfoEntity> {
       make: fields[2] as String?,
       carModel: fields[1] as String?,
       plateNumber: fields[4] as String?,
-      oilType: fields[5] as String,
+      oilType: fields[5] as String?,
       year: fields[3] as int?,
     );
   }

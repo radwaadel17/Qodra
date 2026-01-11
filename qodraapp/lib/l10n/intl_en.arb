@@ -169,7 +169,8 @@
   "dialer" : "Could not launch dialer",
   "download_whatsapp" : "WhatsApp is not installed on your device"  ,
   "transferAcceptedTxt": "Your transfer request has been successfully accepted" ,
-  "invalidWorkshopTxt": "Invalid workshop code"
+  "invalidWorkshopTxt": "Invalid workshop code"  , 
+  "Unknown": "Unknown"
 
 
   

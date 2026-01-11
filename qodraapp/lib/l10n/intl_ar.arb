@@ -170,8 +170,8 @@
   "download_whatsapp" : "واتساب غير مثبت على جهازك"  ,
 
   "transferAcceptedTxt": "تم قبول طلب نقلك بنجاح"  ,
-  "invalidWorkshopTxt": "كود الورشة غير صالح"
-   
+  "invalidWorkshopTxt": "كود الورشة غير صالح" ,
+  "Unknown": "S.of(context).Unknown" 
 
 
   

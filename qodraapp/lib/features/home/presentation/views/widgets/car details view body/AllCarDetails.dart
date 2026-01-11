@@ -36,13 +36,13 @@ class AllCarDetails extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.end,
             children: [
-              CarName(txt: carsInfoEntity.carModel!),
+              CarName(txt: carsInfoEntity.carModel ?? S.of(context).Unknown),
               SizedBox(
                 height: 20.h,
               ),
               CarRowDatails(
                 txt1: S.of(context).model,
-                txt2: carsInfoEntity.make!,
+                txt2: carsInfoEntity.make ?? S.of(context).Unknown,
                 textStyle: AppTextStyles.text16Medium,
               ),
               SizedBox(
@@ -50,36 +50,38 @@ class AllCarDetails extends StatelessWidget {
               ),
               CarRowDatails(
                   txt1: S.of(context).plateNumber,
-                  txt2: carsInfoEntity.plateNumber!,
+                  txt2: carsInfoEntity.plateNumber ?? S.of(context).Unknown,
                   textStyle: AppTextStyles.text16Medium),
               SizedBox(
                 height: 20.h,
               ),
               CarRowDatails(
                   txt1: S.of(context).currentKilometers,
-                  txt2: '${carsInfoEntity.currentKm}',
+                  txt2: '${carsInfoEntity.currentKm ?? S.of(context).Unknown}',
                   textStyle: AppTextStyles.text16Medium),
               SizedBox(
                 height: 20.h,
               ),
               CarRowDatails(
                   txt1: S.of(context).oilType,
-                  txt2: carsInfoEntity.oilType,
+                  txt2: carsInfoEntity.oilType ?? S.of(context).Unknown,
                   textStyle: AppTextStyles.text16Medium),
               SizedBox(
                 height: 20.h,
               ),
               CarRowDatails(
                   txt1: S.of(context).lastOilChange,
-                  txt2: DateFormat('yMMMMd')
-                      .format(DateTime.parse(carsInfoEntity.lastChange!)),
+                  txt2: carsInfoEntity.lastChange != null
+                      ? DateFormat('yMMMMd')
+                          .format(DateTime.parse(carsInfoEntity.lastChange!))
+                      : "S.of(context).Unknown",
                   textStyle: AppTextStyles.text16Medium),
               SizedBox(
                 height: 20.h,
               ),
               CarRowDatails(
                   txt1: S.of(context).nextChangeAfter,
-                  txt2: '${carsInfoEntity.nextChange}',
+                  txt2: '${carsInfoEntity.nextChange ?? S.of(context).Unknown}',
                   textStyle: AppTextStyles.text16Medium),
               SizedBox(
                 height: 20.h,

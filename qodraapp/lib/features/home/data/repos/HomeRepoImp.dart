@@ -126,7 +126,9 @@ class HomeRepoImp implements HomeRepo {
       }
       WorkShopEntity workShopEntity =
           await remoteDataSource.getWorkShopInfo(token: token);
-      SharedPrefs.setString(workShopNameKey, workShopEntity.name ?? 'غير معروف');
+      if(workShopEntity.name != null){
+       SharedPrefs.setString(workShopNameKey, workShopEntity.name!);
+      }
       return right(workShopEntity);
     } catch (e) {
       if (e is DioException) {

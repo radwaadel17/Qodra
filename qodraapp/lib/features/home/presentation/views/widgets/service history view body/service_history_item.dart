@@ -7,6 +7,7 @@ import 'package:qodraapp/features/home/presentation/views/widgets/car_name.dart'
 import 'package:qodraapp/features/home/presentation/views/widgets/service%20history%20view%20body/oil_type_and_km.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/service%20history%20view%20body/price_container.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/service%20history%20view%20body/service_date_and_num.dart';
+import 'package:qodraapp/generated/l10n.dart';
 
 class ServiceHistoryItem extends StatefulWidget {
   const ServiceHistoryItem(
@@ -57,7 +58,7 @@ class _ServiceHistoryItemState extends State<ServiceHistoryItem> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  CarName(txt: widget.serviceEntity.carModel!),
+                  CarName(txt: widget.serviceEntity.carModel ?? S.of(context).Unknown),
                   SizedBox(
                     height: 24.h,
                   ),
@@ -70,7 +71,7 @@ class _ServiceHistoryItemState extends State<ServiceHistoryItem> {
                   SizedBox(
                     height: 16.h,
                   ),
-                  widget.serviceEntity.filterChanged!
+                  widget.serviceEntity.filterChanged ? 
                       ? OilTypeAndKMColumn(
                           serviceNum: widget.serviceNum,
                           serviceEntity: widget.serviceEntity,

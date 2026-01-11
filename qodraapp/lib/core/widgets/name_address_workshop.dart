@@ -7,6 +7,7 @@ import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
 import 'package:qodraapp/features/home/domain/entities/work_shop_entity.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20container/details_opening_of_workshop.dart';
+import 'package:qodraapp/generated/l10n.dart';
 
 class NameAndAdressOfWorkShop extends StatelessWidget {
   const NameAndAdressOfWorkShop({
@@ -24,7 +25,7 @@ class NameAndAdressOfWorkShop extends StatelessWidget {
           Text(
             overflow: TextOverflow.ellipsis,
             maxLines: 1,
-            workShopEntity.name!,
+            workShopEntity.name ?? S.of(context).Unknown,
             style: AppTextStyles.text16Medium,
           ),
           SizedBox(
@@ -40,7 +41,7 @@ class NameAndAdressOfWorkShop extends StatelessWidget {
                   child: Text(
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
-                workShopEntity.address!,
+                workShopEntity.address ?? S.of(context).Unknown,
                 style: AppTextStyles.text12Regular
                     .copyWith(color: AppColors.darkGray),
               )),

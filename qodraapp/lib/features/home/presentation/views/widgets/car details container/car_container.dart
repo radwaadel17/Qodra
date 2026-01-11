@@ -44,12 +44,12 @@ class CarContainer extends StatelessWidget {
               ),
               CarRowDatails(
                   txt1: S.of(context).plateNumber,
-                  txt2: carsInfoEntity.plateNumber!),
+                  txt2: carsInfoEntity.plateNumber ?? S.of(context).Unknown),
               SizedBox(
                 height: 10.h,
               ),
               CarRowDatails(
-                  txt1: S.of(context).oilType, txt2: carsInfoEntity.oilType),
+                  txt1: S.of(context).oilType, txt2: carsInfoEntity.oilType ?? S.of(context).Unknown),
               const Spacer(),
               DetalisText(
                 onTap: () {

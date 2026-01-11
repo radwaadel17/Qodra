@@ -73,7 +73,7 @@ class _WorkShopInfoContainerState extends State<WorkShopInfoContainer> {
             ),
             WorkShopInfoListTile(
               txt1: S.of(context).availableServices,
-              txt2: services.isEmpty ? 'لا يوجد معلومات' : services ,
+              txt2: services.isEmpty ? 'لا يوجد معلومات' : services,
               photo: Assets.imagesServicesBlack,
             ),
             SizedBox(
@@ -96,7 +96,7 @@ class _WorkShopInfoContainerState extends State<WorkShopInfoContainer> {
                       child: CustomTextButtonWorkshop(
                     txt: S.of(context).call,
                     onPressed: () {
-                      if(widget.workShopEntity.phoneNumber != null){
+                      if (widget.workShopEntity.phoneNumber != null) {
                         openDialer();
                       }
                     },
@@ -106,10 +106,9 @@ class _WorkShopInfoContainerState extends State<WorkShopInfoContainer> {
                       child: CustomTextButtonWorkshop(
                     txt: S.of(context).whatsapp,
                     onPressed: () {
-                      if(widget.workShopEntity.whats != null){
+                      if (widget.workShopEntity.whats != null) {
                         openWhatsApp('+2${widget.workShopEntity.whats}');
                       }
-
                     },
                     photo: Assets.imagesChatBlack,
                   )),
@@ -138,17 +137,19 @@ class _WorkShopInfoContainerState extends State<WorkShopInfoContainer> {
     }
   }
 
- Future<void> openWhatsApp( String phone, {String message = ""}) async {
-  final Uri whatsappUrl = Uri.parse("https://wa.me/$phone?text=${Uri.encodeComponent(message)}");
+  Future<void> openWhatsApp(String phone, {String message = ""}) async {
+    if (widget.workShopEntity.whats != null) {
+      final Uri whatsappUrl = Uri.parse(
+          "https://wa.me/$phone?text=${Uri.encodeComponent(message)}");
 
-  if (await canLaunchUrl(whatsappUrl)) {
-    await launchUrl(
-      whatsappUrl,
-      mode: LaunchMode.externalApplication,
-    );
-  } else {
-    buildErrorBar(context, S.of(context).download_whatsapp);
+      if (await canLaunchUrl(whatsappUrl)) {
+        await launchUrl(
+          whatsappUrl,
+          mode: LaunchMode.externalApplication,
+        );
+      } else {
+        buildErrorBar(context, S.of(context).download_whatsapp);
+      }
+    }
   }
 }
-}
-
