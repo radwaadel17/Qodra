@@ -25,7 +25,10 @@ class AcceptRequestViewBody extends StatelessWidget {
         children: [
           CustomAppBar(
             txt: S.of(context).workshop_transfer,
-            onTap: () {},
+            onTap: () {
+               Navigator.pop(context);
+               Navigator.pop(context);
+            },
           ),
           RequestText(
             color: AppColors.white,

@@ -16,14 +16,13 @@ class BlocBuilderCustomAppBar extends StatelessWidget {
   Widget build(BuildContext context) {
     return SliverToBoxAdapter(child:
         BlocBuilder<UserInfoCubit, Userinfostates>(builder: (context, state) {
-      UserInfoEntity userInfoEntity = UserInfoEntity(name: '');
+      UserInfoEntity userInfoEntity = UserInfoEntity(name: '' , rank: 0, numOfSessions: 0);
       bool enabled = false;
       if (state is UserInfoSucsessState) {
         userInfoEntity = state.userInfoEntity;
       } else if (state is UserInfoLoadingState) {
         enabled = true;
       }
-
       return Skeletonizer(
         enabled: enabled,
         child: CustomHomebar(

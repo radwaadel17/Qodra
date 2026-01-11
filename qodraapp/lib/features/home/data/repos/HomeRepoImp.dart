@@ -21,12 +21,19 @@ class HomeRepoImp implements HomeRepo {
 
   @override
   Future<Either<Faluire, UserInfoEntity>> getUserInfo(
-      {required String id}) async {
+      {required String id , bool? isRefresh}) async {
     try {
-      UserInfoEntity? localResult = localDataSource.fetchUserInfo();
-      if (localResult != null) {
+       UserInfoEntity? localResult = localDataSource.fetchUserInfo();
+       if ((isRefresh == false || isRefresh == null) &&
+          localResult != null &&
+          localResult.name.isNotEmpty) {
         return Right(localResult);
       }
+      if (!await networkInfo.hasInternet()) {
+        return localResult != null && localResult.name.isNotEmpty
+            ? Right(localResult)
+            : Left(ServerFailure(errorMessage: "No Internet Connection"));
+      } 
       UserInfoEntity result = await remoteDataSource.getUserInfo(id: id);
       return Right(result);
     } catch (e) {

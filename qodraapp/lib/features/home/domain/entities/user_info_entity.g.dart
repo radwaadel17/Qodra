@@ -18,15 +18,21 @@ class UserInfoEntityAdapter extends TypeAdapter<UserInfoEntity> {
     };
     return UserInfoEntity(
       name: fields[0] as String,
+      rank: fields[1] as int?,
+      numOfSessions: fields[2] as int,
     );
   }
 
   @override
   void write(BinaryWriter writer, UserInfoEntity obj) {
     writer
-      ..writeByte(1)
+      ..writeByte(3)
       ..writeByte(0)
-      ..write(obj.name);
+      ..write(obj.name)
+      ..writeByte(1)
+      ..write(obj.rank)
+      ..writeByte(2)
+      ..write(obj.numOfSessions);
   }
 
   @override

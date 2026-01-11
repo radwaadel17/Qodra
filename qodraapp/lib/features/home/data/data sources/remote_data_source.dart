@@ -27,7 +27,7 @@ class HomeRemoteDataSourceImpl implements HomeRemoteDataSource {
   Future<UserInfoEntity> getUserInfo({required String id}) async {
     Response response = await apiServices.getData(
         queryParameters: {'userId': id}, endPoint: '/api/User/GetUserById');
-    var box = Hive.box<UserInfoEntity>(userInfoDataKeyBox);
+   var box = Hive.box<UserInfoEntity>(userInfoDataKeyBox);
     Map<String, dynamic> data = response.data['message'];
     UserInfoModel userInfoModel = UserInfoModel.fromJson(data);
     await box.clear();

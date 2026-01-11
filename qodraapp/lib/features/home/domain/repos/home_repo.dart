@@ -6,7 +6,7 @@ import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/work_shop_entity.dart';
 
 abstract class HomeRepo {
-  Future<Either<Faluire, UserInfoEntity>> getUserInfo({required String id});
+  Future<Either<Faluire, UserInfoEntity>> getUserInfo({required String id , bool? isRefresh});
 
   Future<Either<Faluire, List<CarsInfoEntity>>> getCarsInfo(
       {required String customerId, required String token, bool? isRefresh});

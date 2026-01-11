@@ -1,5 +1,5 @@
 import 'package:hive_flutter/hive_flutter.dart';
-part 'lastest_services_entity.g.dart';
+part 'service_entity.g.dart';
 
 @HiveType(typeId: 2)
 class ServiceEntity {

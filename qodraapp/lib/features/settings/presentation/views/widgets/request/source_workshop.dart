@@ -3,6 +3,8 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_shadow.dart';
+import 'package:qodraapp/core/widgets/name_address_workshop.dart';
+import 'package:qodraapp/features/home/domain/entities/work_shop_entity.dart';
 
 class SourceDestWorkshopWidget extends StatelessWidget {
   const SourceDestWorkshopWidget(
@@ -34,7 +36,10 @@ class SourceDestWorkshopWidget extends StatelessWidget {
               SizedBox(
                 width: 10.w,
               ),
-              //NameAndAdressOfWorkShop(),
+              NameAndAdressOfWorkShop(workShopEntity: WorkShopEntity(
+                name: name ,
+                address: address
+              ))
             ],
           ),
         ),
