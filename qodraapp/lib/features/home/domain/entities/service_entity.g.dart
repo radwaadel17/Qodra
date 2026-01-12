@@ -24,7 +24,7 @@ class ServiceEntityAdapter extends TypeAdapter<ServiceEntity> {
       carModel: fields[0] as String?,
       cost: fields[1] as dynamic,
       description: fields[6] as String?,
-      filterChanged: fields[7] as bool?,
+      oilChanged: fields[7] as bool?,
     );
   }
 
@@ -47,7 +47,7 @@ class ServiceEntityAdapter extends TypeAdapter<ServiceEntity> {
       ..writeByte(6)
       ..write(obj.description)
       ..writeByte(7)
-      ..write(obj.filterChanged);
+      ..write(obj.oilChanged);
   }
 
   @override

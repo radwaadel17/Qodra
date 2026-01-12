@@ -18,7 +18,7 @@ class ServiceEntity {
   @HiveField(6)
   final String? description;
   @HiveField(7)
-  bool? filterChanged;
+  bool? oilChanged;
 
   ServiceEntity({
     required this.additionalServices,
@@ -28,6 +28,6 @@ class ServiceEntity {
     required this.carModel,
     required this.cost,
     required this.description,
-    required this.filterChanged,
+    required this.oilChanged,
   });
 }

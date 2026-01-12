@@ -24,7 +24,7 @@ class _ServiceHistoryItemState extends State<ServiceHistoryItem> {
   String serviceName = ' ';
 
   String getServiceName() {
-    if (widget.serviceEntity.filterChanged == true) {
+    if (widget.serviceEntity.oilChanged == true) {
       serviceNameList.add('تغيير زيت المحرك');
     }
     List<String>? additionalServices = widget.serviceEntity.additionalServices;
@@ -37,7 +37,6 @@ class _ServiceHistoryItemState extends State<ServiceHistoryItem> {
 
   @override
   void initState() {
-    // TODO: implement initState
     super.initState();
     getServiceName();
   }
@@ -65,13 +64,13 @@ class _ServiceHistoryItemState extends State<ServiceHistoryItem> {
                   Flexible(
                     child: Text(
                       serviceName,
-                      style: AppTextStyles.text16Medium,
+                      style: AppTextStyles.text16Medium.copyWith(height: 1.5.h),
                     ),
                   ),
                   SizedBox(
                     height: 16.h,
                   ),
-                  widget.serviceEntity.filterChanged != null && widget.serviceEntity.filterChanged! == true ?
+                  widget.serviceEntity.oilChanged != null && widget.serviceEntity.oilChanged! == true ?
                         OilTypeAndKMColumn(
                           serviceNum: widget.serviceNum,
                           serviceEntity: widget.serviceEntity,

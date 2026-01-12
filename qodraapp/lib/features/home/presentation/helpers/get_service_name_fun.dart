@@ -4,7 +4,7 @@ String getServiceName(
     {required ServiceEntity serviceEntity}) {
   List<String>serviceNameList = [];
   String serviceName;
-  if (serviceEntity.filterChanged == true) {
+  if (serviceEntity.oilChanged == true) {
     serviceNameList.add('تغيير زيت المحرك');
   }
   List<String>? additionalServices = serviceEntity.additionalServices;
