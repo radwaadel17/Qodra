@@ -82,48 +82,48 @@ class _HomeViewBodyState extends State<HomeViewBody> {
     );
   }
 
-  fetchUserData({bool? isRefresh}) async {
+  fetchUserData() async {
     String id = await SecurePrefs.getString(userIdSecureKey) ?? "";
     if (id.isNotEmpty) {
       // ignore: use_build_context_synchronously
-      BlocProvider.of<UserInfoCubit>(context).fetchUserInfo(id: id , isRefresh: isRefresh);
+      BlocProvider.of<UserInfoCubit>(context).fetchUserInfo(id: id ,);
     }
   }
 
-  fetchCarsData({bool? isRefresh}) async {
+  fetchCarsData() async {
     String id = await SecurePrefs.getString(userIdSecureKey) ?? "";
     String token = await SecurePrefs.getString(tokenSecureKey) ?? "";
     if (id.isNotEmpty && token.isNotEmpty) {
       // ignore: use_build_context_synchronously
       BlocProvider.of<CarInfoCubit>(context)
-          .getCarsInfo(token: token, id: id, isRefresh: isRefresh);
+          .getCarsInfo(token: token, id: id,);
     }
   }
 
-  fetchLatestServicesData({bool? isRefresh}) async {
+  fetchLatestServicesData() async {
     String id = await SecurePrefs.getString(userIdSecureKey) ?? "";
     String token = await SecurePrefs.getString(tokenSecureKey) ?? "";
 
     if (id.isNotEmpty && token.isNotEmpty) {
       // ignore: use_build_context_synchronously
       BlocProvider.of<LatestServicesCubit>(context)
-          .getLatestServicesInfo(userId: id, isRefresh: isRefresh);
+          .getLatestServicesInfo(userId: id, );
     }
   }
 
-  fetchWorkShopData({bool? isRefresh}) async {
+  fetchWorkShopData() async {
     String token = await SecurePrefs.getString(tokenSecureKey) ?? "";
     if (token.isNotEmpty) {
       // ignore: use_build_context_synchronously
-      BlocProvider.of<WorkShopCubit>(context).getWorkShopInfo(token: token , isRefresh: isRefresh);
+      BlocProvider.of<WorkShopCubit>(context).getWorkShopInfo(token: token );
     }
   }
 
   Future<void> onRefresh() async {
-    await fetchUserData(isRefresh: true);
-    await fetchCarsData(isRefresh: true);
-    await fetchLatestServicesData(isRefresh: true);
-    await fetchWorkShopData(isRefresh: true);
+    await fetchUserData();
+    await fetchCarsData();
+    await fetchLatestServicesData();
+    await fetchWorkShopData();
   }
 }
 

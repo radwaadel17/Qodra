@@ -10,7 +10,7 @@ class WorkShopCubit extends Cubit<WorkShopInfoStates> {
          
     emit(WorkShopInfoLoadingState());
     final result =
-        await homeRepo.getWorkShopInfo(token: token, isRefresh: isRefresh);
+        await homeRepo.getWorkShopInfo(token: token);
     result.fold(
       (failure) {
         emit(WorkShopInfoErrorState(failure.errorMessage));

@@ -34,7 +34,7 @@ class PageViewOfCarDetails extends StatelessWidget {
                       carModel: '',
                       plateNumber: '',
                       oilType: '',
-                      year: 2020,
+                      year: 0,
                       nextChange: 1,
                       lastChange: '',
                       currentKm: 0)

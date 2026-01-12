@@ -23,21 +23,22 @@ class HomeRepoImp implements HomeRepo {
 
   @override
   Future<Either<Faluire, UserInfoEntity>> getUserInfo(
-      {required String id , bool? isRefresh}) async {
+      {required String id}) async {
     try {
-       UserInfoEntity? localResult = localDataSource.fetchUserInfo();
-       if ((isRefresh == false || isRefresh == null) &&
-          localResult != null &&
-          localResult.name.isNotEmpty) {
-        return Right(localResult);
+      final bool hasInternet = await networkInfo.hasInternet();
+      if (hasInternet) {
+        final UserInfoEntity result =
+            await remoteDataSource.getUserInfo(id: id);
+        return Right(result);
+      } else {
+        final UserInfoEntity? localResult = localDataSource.fetchUserInfo();
+        if (localResult != null ) {
+          return Right(localResult );
+        }
+        return Left(
+          ServerFailure(errorMessage: "No Internet Connection"),
+        );
       }
-      if (!await networkInfo.hasInternet()) {
-        return localResult != null && localResult.name.isNotEmpty
-            ? Right(localResult)
-            : Left(ServerFailure(errorMessage: "No Internet Connection"));
-      } 
-      UserInfoEntity result = await remoteDataSource.getUserInfo(id: id);
-      return Right(result);
     } catch (e) {
       if (e is DioException) {
         return Left(ServerFailure.FromDioError(e));
@@ -52,26 +53,21 @@ class HomeRepoImp implements HomeRepo {
   Future<Either<Faluire, List<CarsInfoEntity>>> getCarsInfo({
     required String customerId,
     required String token,
-    bool? isRefresh,
   }) async {
     try {
-      List<CarsInfoEntity>? localResult = localDataSource.fetchCarsInfo();
+      bool hasInternet = await networkInfo.hasInternet();
 
-      if ((isRefresh == false || isRefresh == null) &&
-          localResult != null &&
-          localResult.isNotEmpty) {
-        return Right(localResult);
+      if (hasInternet) {
+        List<CarsInfoEntity> result = await remoteDataSource.getCarsInfo(
+            customerId: customerId, token: token);
+        return Right(result);
+      } else {
+        List<CarsInfoEntity>? localResult = localDataSource.fetchCarsInfo();
+        if (localResult != null && localResult.isNotEmpty) {
+          return Right(localResult);
+        }
       }
-
-      if (!await networkInfo.hasInternet()) {
-        return localResult != null && localResult.isNotEmpty
-            ? Right(localResult)
-            : Left(ServerFailure(errorMessage: "No Internet Connection"));
-      }
-
-      List<CarsInfoEntity> result = await remoteDataSource.getCarsInfo(
-          customerId: customerId, token: token);
-      return Right(result);
+      return Left(ServerFailure(errorMessage: "No Internet Connection"));
     } catch (e) {
       if (e is DioException) {
         return Left(ServerFailure.FromDioError(e));
@@ -85,23 +81,20 @@ class HomeRepoImp implements HomeRepo {
 
   @override
   Future<Either<Faluire, List<ServiceEntity>>> getLatestServicesInfo(
-      {required String userId, bool? isRefresh}) async {
+      {required String userId}) async {
     try {
-      List<ServiceEntity>? localResult = localDataSource.fetchServicesInfo();
-      if ((isRefresh == false || isRefresh == null) &&
-          localResult != null &&
-          localResult.isNotEmpty) {
-        return Right(localResult);
+      bool hasInternet = await networkInfo.hasInternet();
+      if (hasInternet) {
+        List<ServiceEntity> sessionsList =
+            await remoteDataSource.getLatestServicesInfo(userId: userId);
+        return right(sessionsList);
+      } else {
+        List<ServiceEntity>? localResult = localDataSource.fetchServicesInfo();
+        if (localResult != null && localResult.isNotEmpty) {
+          return right(localResult);
+        }
       }
-      if (!await networkInfo.hasInternet()) {
-        return localResult != null && localResult.isNotEmpty
-            ? Right(localResult)
-            : Left(ServerFailure(errorMessage: "No Internet Connection"));
-      }
-      List<ServiceEntity> sessionsList =
-          await remoteDataSource.getLatestServicesInfo(userId: userId);
-     // debugPrint('changed filter :  ${sessionsList[0].filterChanged}');
-      return right(sessionsList);
+      return Left(ServerFailure(errorMessage: "No Internet Connection"));
     } catch (e) {
       if (e is DioException) {
         return left(ServerFailure.FromDioError(e));
@@ -114,23 +107,23 @@ class HomeRepoImp implements HomeRepo {
 
   @override
   Future<Either<Faluire, WorkShopEntity>> getWorkShopInfo(
-      {required String token, bool? isRefresh}) async {
+      {required String token}) async {
     try {
-      WorkShopEntity? localResult = localDataSource.fetchWorkShopInfo();
-      if ((isRefresh == false || isRefresh == null) && localResult != null) {
-        return Right(localResult);
+      bool hasInternet = await networkInfo.hasInternet();
+      if (hasInternet) {
+        WorkShopEntity workShopEntity =
+            await remoteDataSource.getWorkShopInfo(token: token);
+        if (workShopEntity.name != null) {
+          SharedPrefs.setString(workShopNameKey, workShopEntity.name!);
+          return right(workShopEntity);
+        }
+      } else {
+        WorkShopEntity? localResult = localDataSource.fetchWorkShopInfo();
+        if (localResult != null ) {
+          return right(localResult);
+        }
       }
-      if (!await networkInfo.hasInternet()) {
-        return localResult != null
-            ? Right(localResult)
-            : Left(ServerFailure(errorMessage: "No Internet Connection"));
-      }
-      WorkShopEntity workShopEntity =
-          await remoteDataSource.getWorkShopInfo(token: token);
-      if(workShopEntity.name != null){
-       SharedPrefs.setString(workShopNameKey, workShopEntity.name!);
-      }
-      return right(workShopEntity);
+      return Left(ServerFailure(errorMessage: "No Internet Connection"));
     } catch (e) {
       if (e is DioException) {
         return left(ServerFailure.FromDioError(e));
@@ -143,14 +136,19 @@ class HomeRepoImp implements HomeRepo {
   Future<Either<Faluire, List<ServiceEntity>>> getLatestServicesInfoOfCar(
       {required String token, required int carId}) async {
     try {
-      List<ServiceEntity>? localResult =
-          localDataSource.fetchServicesInfoOfCar();
-      if (localResult != null && localResult.isNotEmpty) {
-        return right(localResult);
-      } 
-      List<ServiceEntity> sessionsList = await remoteDataSource
-          .getLatestServicesInfoOfCar(token: token, carId: carId);
-      return right(sessionsList);
+      bool hasInternet = await networkInfo.hasInternet();
+      if (hasInternet) {
+        List<ServiceEntity> sessionsList = await remoteDataSource
+            .getLatestServicesInfoOfCar(token: token, carId: carId);
+        return right(sessionsList);
+      } else {
+        List<ServiceEntity>? localResult =
+            localDataSource.fetchServicesInfoOfCar();
+        if (localResult != null && localResult.isNotEmpty) {
+          return right(localResult);
+        }
+      }
+      return Left(ServerFailure(errorMessage: "No Internet Connection"));
     } catch (e) {
       if (e is DioException) {
         return left(ServerFailure.FromDioError(e));
