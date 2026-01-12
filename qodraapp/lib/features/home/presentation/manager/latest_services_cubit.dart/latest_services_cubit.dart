@@ -10,7 +10,7 @@ class LatestServicesCubit extends Cubit<LatesServicesInfoState> {
       {required String userId, bool? isRefresh}) async {
     emit(LatesServicesLoading());
     final result = await homeRepo.getLatestServicesInfo(
-        userId: userId,);
+        userId: userId, isRefresh: isRefresh);
     result.fold(
       (failure) {
         emit(LatesServicesError(message: failure.errorMessage));

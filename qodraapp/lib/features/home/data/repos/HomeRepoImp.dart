@@ -16,28 +16,47 @@ class HomeRepoImp implements HomeRepo {
   HomeRemoteDataSource remoteDataSource;
   HomeLocalDataSource localDataSource;
   NetworkInfo networkInfo;
-  HomeRepoImp(
-      {required this.remoteDataSource,
-      required this.localDataSource,
-      required this.networkInfo});
+
+  // Flags to track if data has been fetched from network in this app session
+  bool _hasFetchedUserInfo = false;
+  bool _hasFetchedCarsInfo = false;
+  bool _hasFetchedServicesInfo = false;
+  bool _hasFetchedWorkShopInfo = false;
+
+  HomeRepoImp({
+    required this.remoteDataSource,
+    required this.localDataSource,
+    required this.networkInfo,
+  });
 
   @override
-  Future<Either<Faluire, UserInfoEntity>> getUserInfo(
-      {required String id}) async {
+  Future<Either<Faluire, UserInfoEntity>> getUserInfo({
+    required String id,
+    bool? isRefresh,
+  }) async {
     try {
-      final bool hasInternet = await networkInfo.hasInternet();
-      if (hasInternet) {
-        final UserInfoEntity result =
-            await remoteDataSource.getUserInfo(id: id);
-        return Right(result);
-      } else {
-        final UserInfoEntity? localResult = localDataSource.fetchUserInfo();
-        if (localResult != null ) {
-          return Right(localResult );
+      if (!_hasFetchedUserInfo || isRefresh == true) {
+        if (!await networkInfo.hasInternet()) {
+          UserInfoEntity? localResult = localDataSource.fetchUserInfo();
+          return localResult != null && localResult.name.isNotEmpty
+              ? Right(localResult)
+              : Left(ServerFailure(errorMessage: "No Internet Connection"));
         }
-        return Left(
-          ServerFailure(errorMessage: "No Internet Connection"),
-        );
+        UserInfoEntity result = await remoteDataSource.getUserInfo(id: id);
+        _hasFetchedUserInfo = true;
+        return Right(result);
+      }
+
+      UserInfoEntity? localResult = localDataSource.fetchUserInfo();
+      if (localResult != null && localResult.name.isNotEmpty) {
+        return Right(localResult);
+      } else {
+        if (!await networkInfo.hasInternet()) {
+          return Left(ServerFailure(errorMessage: "No Internet Connection"));
+        }
+        UserInfoEntity result = await remoteDataSource.getUserInfo(id: id);
+        _hasFetchedUserInfo = true;
+        return Right(result);
       }
     } catch (e) {
       if (e is DioException) {
@@ -48,112 +67,150 @@ class HomeRepoImp implements HomeRepo {
   }
 
   //--------------------------------------------------------
-
   @override
   Future<Either<Faluire, List<CarsInfoEntity>>> getCarsInfo({
     required String customerId,
     required String token,
+    bool? isRefresh,
   }) async {
     try {
-      bool hasInternet = await networkInfo.hasInternet();
-
-      if (hasInternet) {
-        List<CarsInfoEntity> result = await remoteDataSource.getCarsInfo(
-            customerId: customerId, token: token);
-        return Right(result);
-      } else {
-        List<CarsInfoEntity>? localResult = localDataSource.fetchCarsInfo();
-        if (localResult != null && localResult.isNotEmpty) {
-          return Right(localResult);
+      if (!_hasFetchedCarsInfo || isRefresh == true) {
+        if (!await networkInfo.hasInternet()) {
+          List<CarsInfoEntity>? localResult = localDataSource.fetchCarsInfo();
+          return localResult != null && localResult.isNotEmpty
+              ? Right(localResult)
+              : Left(ServerFailure(errorMessage: "No Internet Connection"));
         }
+        List<CarsInfoEntity> result = await remoteDataSource.getCarsInfo(
+          customerId: customerId,
+          token: token,
+        );
+        _hasFetchedCarsInfo = true;
+        return Right(result);
       }
-      return Left(ServerFailure(errorMessage: "No Internet Connection"));
+
+      List<CarsInfoEntity>? localResult = localDataSource.fetchCarsInfo();
+      if (localResult != null && localResult.isNotEmpty) {
+        return Right(localResult);
+      } else {
+        if (!await networkInfo.hasInternet()) {
+          return Left(ServerFailure(errorMessage: "No Internet Connection"));
+        }
+        List<CarsInfoEntity> result = await remoteDataSource.getCarsInfo(
+          customerId: customerId,
+          token: token,
+        );
+        _hasFetchedCarsInfo = true;
+        return Right(result);
+      }
     } catch (e) {
       if (e is DioException) {
         return Left(ServerFailure.FromDioError(e));
       }
-      return Left(
-          ServerFailure(errorMessage: 'Request failed: ${e.toString()}'));
+      return Left(ServerFailure(errorMessage: 'Request failed: ${e.toString()}'));
     }
   }
 
   //--------------------------------------------------------
-
   @override
-  Future<Either<Faluire, List<ServiceEntity>>> getLatestServicesInfo(
-      {required String userId}) async {
+  Future<Either<Faluire, List<ServiceEntity>>> getLatestServicesInfo({
+    required String userId,
+    bool? isRefresh,
+  }) async {
     try {
-      bool hasInternet = await networkInfo.hasInternet();
-      if (hasInternet) {
+      if (!_hasFetchedServicesInfo || isRefresh == true) {
+        if (!await networkInfo.hasInternet()) {
+          List<ServiceEntity>? localResult = localDataSource.fetchServicesInfo();
+          return localResult != null && localResult.isNotEmpty
+              ? Right(localResult)
+              : Left(ServerFailure(errorMessage: "No Internet Connection"));
+        }
         List<ServiceEntity> sessionsList =
             await remoteDataSource.getLatestServicesInfo(userId: userId);
-        return right(sessionsList);
-      } else {
-        List<ServiceEntity>? localResult = localDataSource.fetchServicesInfo();
-        if (localResult != null && localResult.isNotEmpty) {
-          return right(localResult);
-        }
+        _hasFetchedServicesInfo = true;
+        return Right(sessionsList);
       }
-      return Left(ServerFailure(errorMessage: "No Internet Connection"));
+
+      List<ServiceEntity>? localResult = localDataSource.fetchServicesInfo();
+      if (localResult != null && localResult.isNotEmpty) {
+        return Right(localResult);
+      } else {
+        if (!await networkInfo.hasInternet()) {
+          return Left(ServerFailure(errorMessage: "No Internet Connection"));
+        }
+        List<ServiceEntity> sessionsList =
+            await remoteDataSource.getLatestServicesInfo(userId: userId);
+        _hasFetchedServicesInfo = true;
+        return Right(sessionsList);
+      }
     } catch (e) {
       if (e is DioException) {
-        return left(ServerFailure.FromDioError(e));
+        return Left(ServerFailure.FromDioError(e));
       }
-      return left(ServerFailure(errorMessage: e.toString()));
+      return Left(ServerFailure(errorMessage: e.toString()));
     }
   }
 
   //--------------------------------------------------------
-
   @override
-  Future<Either<Faluire, WorkShopEntity>> getWorkShopInfo(
-      {required String token}) async {
+  Future<Either<Faluire, WorkShopEntity>> getWorkShopInfo({
+    required String token,
+    bool? isRefresh,
+  }) async {
     try {
-      bool hasInternet = await networkInfo.hasInternet();
-      if (hasInternet) {
+      if (!_hasFetchedWorkShopInfo || isRefresh == true) {
+        if (!await networkInfo.hasInternet()) {
+          WorkShopEntity? localResult = localDataSource.fetchWorkShopInfo();
+          return localResult != null
+              ? Right(localResult)
+              : Left(ServerFailure(errorMessage: "No Internet Connection"));
+        }
         WorkShopEntity workShopEntity =
             await remoteDataSource.getWorkShopInfo(token: token);
         if (workShopEntity.name != null) {
           SharedPrefs.setString(workShopNameKey, workShopEntity.name!);
-          return right(workShopEntity);
         }
-      } else {
-        WorkShopEntity? localResult = localDataSource.fetchWorkShopInfo();
-        if (localResult != null ) {
-          return right(localResult);
-        }
+        _hasFetchedWorkShopInfo = true;
+        return Right(workShopEntity);
       }
-      return Left(ServerFailure(errorMessage: "No Internet Connection"));
+
+      WorkShopEntity? localResult = localDataSource.fetchWorkShopInfo();
+      if (localResult != null) {
+        return Right(localResult);
+      } else {
+        if (!await networkInfo.hasInternet()) {
+          return Left(ServerFailure(errorMessage: "No Internet Connection"));
+        }
+        WorkShopEntity workShopEntity =
+            await remoteDataSource.getWorkShopInfo(token: token);
+        if (workShopEntity.name != null) {
+          SharedPrefs.setString(workShopNameKey, workShopEntity.name!);
+        }
+        _hasFetchedWorkShopInfo = true;
+        return Right(workShopEntity);
+      }
     } catch (e) {
       if (e is DioException) {
-        return left(ServerFailure.FromDioError(e));
+        return Left(ServerFailure.FromDioError(e));
       }
-      return left(ServerFailure(errorMessage: e.toString()));
+      return Left(ServerFailure(errorMessage: e.toString()));
     }
   }
 
   @override
-  Future<Either<Faluire, List<ServiceEntity>>> getLatestServicesInfoOfCar(
-      {required String token, required int carId}) async {
+  Future<Either<Faluire, List<ServiceEntity>>> getLatestServicesInfoOfCar({
+    required String token,
+    required int carId,
+  }) async {
     try {
-      bool hasInternet = await networkInfo.hasInternet();
-      if (hasInternet) {
-        List<ServiceEntity> sessionsList = await remoteDataSource
-            .getLatestServicesInfoOfCar(token: token, carId: carId);
-        return right(sessionsList);
-      } else {
-        List<ServiceEntity>? localResult =
-            localDataSource.fetchServicesInfoOfCar();
-        if (localResult != null && localResult.isNotEmpty) {
-          return right(localResult);
-        }
-      }
-      return Left(ServerFailure(errorMessage: "No Internet Connection"));
+      List<ServiceEntity> sessionsList = await remoteDataSource
+          .getLatestServicesInfoOfCar(token: token, carId: carId);
+      return Right(sessionsList);
     } catch (e) {
       if (e is DioException) {
-        return left(ServerFailure.FromDioError(e));
+        return Left(ServerFailure.FromDioError(e));
       }
-      return left(ServerFailure(errorMessage: e.toString()));
+      return Left(ServerFailure(errorMessage: e.toString()));
     }
   }
 }
