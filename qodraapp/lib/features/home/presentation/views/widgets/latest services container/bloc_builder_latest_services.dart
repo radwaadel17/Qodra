@@ -14,7 +14,8 @@ class BlocBuilderLatestServices extends StatefulWidget {
   const BlocBuilderLatestServices({super.key});
 
   @override
-  State<BlocBuilderLatestServices> createState() => _BlocBuilderLatestServicesState();
+  State<BlocBuilderLatestServices> createState() =>
+      _BlocBuilderLatestServicesState();
 }
 
 class _BlocBuilderLatestServicesState extends State<BlocBuilderLatestServices> {
@@ -27,22 +28,24 @@ class _BlocBuilderLatestServicesState extends State<BlocBuilderLatestServices> {
         if (state is LatesServicesLoading) {
           isLoading = true;
         } else if (state is LatesServicesError) {
-          return FetchDataError(
-            msg: state.message,
-            onPressed: onPressed
-          );
+          return FetchDataError(msg: state.message, onPressed: onPressed);
         } else if (state is LatesServicesSucsess) {
           sessionsList = state.sessionsList;
           if (sessionsList.isEmpty) {
-            return  NoDataErrorBody(dataName: S.of(context).LatestServices,);
+            return NoDataErrorBody(
+              dataName: S.of(context).LatestServices,
+            );
           }
         }
-        return LatestServices(isLoading: isLoading, sessionsList: sessionsList);
+        return LatestServices(
+            isLoading: isLoading, sessionsList: sessionsList);
       },
     );
   }
-    onPressed() async {
+
+  onPressed() async {
     String id = await SecurePrefs.getString(userIdSecureKey) ?? "";
-    BlocProvider.of<LatestServicesCubit>(context).getLatestServicesInfo(userId: id);
+    BlocProvider.of<LatestServicesCubit>(context)
+        .getLatestServicesInfo(userId: id);
   }
 }

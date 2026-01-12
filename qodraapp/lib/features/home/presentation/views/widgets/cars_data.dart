@@ -44,9 +44,9 @@ class _CarsDataState extends State<CarsData> {
             },
             cars: widget.carsList,
           ),
-          SizedBox(
+          widget.carsList.isNotEmpty && widget.carsList.length > 1 ? SizedBox(
             height: 16.h,
-          ),
+          ) : const SizedBox.shrink(),
           widget.carsList.isNotEmpty && widget.carsList.length > 1 ? CustomDotsIndicator(
             currentPage:
                 currentPage >= widget.carsList.length ? 0 : currentPage,

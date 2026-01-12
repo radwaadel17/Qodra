@@ -11,7 +11,6 @@ class ServiceHistoryViewBody extends StatelessWidget {
   });
 
   final List<ServiceEntity> sessionsList;
-
   @override
   Widget build(BuildContext context) {
     return SingleChildScrollView(

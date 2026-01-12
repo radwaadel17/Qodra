@@ -19,8 +19,7 @@ class ServiceHistoryView extends StatelessWidget {
         builder: (context) {
           return Scaffold(
             body: ServiceHistoryViewBody(
-              sessionsList: sessionsList,
-            
+              sessionsList: sessionsList, 
             ),
           );
         },

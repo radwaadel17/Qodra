@@ -22,6 +22,7 @@ class HomeRepoImp implements HomeRepo {
   bool _hasFetchedCarsInfo = false;
   bool _hasFetchedServicesInfo = false;
   bool _hasFetchedWorkShopInfo = false;
+  
 
   HomeRepoImp({
     required this.remoteDataSource,
@@ -203,6 +204,9 @@ class HomeRepoImp implements HomeRepo {
     required int carId,
   }) async {
     try {
+      if(!await networkInfo.hasInternet()){
+        return Left(ServerFailure(errorMessage: "No Internet Connection"));
+      }
       List<ServiceEntity> sessionsList = await remoteDataSource
           .getLatestServicesInfoOfCar(token: token, carId: carId);
       return Right(sessionsList);

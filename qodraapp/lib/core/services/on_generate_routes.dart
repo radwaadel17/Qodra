@@ -90,7 +90,7 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
 
       return buildFadeRoute(
         page: ServiceHistoryView(
-          sessionsList: sessionsList,
+          sessionsList: sessionsList, 
         ),
         settings: settings,
       );
