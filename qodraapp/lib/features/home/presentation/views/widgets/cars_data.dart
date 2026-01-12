@@ -47,11 +47,11 @@ class _CarsDataState extends State<CarsData> {
           SizedBox(
             height: 16.h,
           ),
-          CustomDotsIndicator(
+          widget.carsList.isNotEmpty && widget.carsList.length > 1 ? CustomDotsIndicator(
             currentPage:
                 currentPage >= widget.carsList.length ? 0 : currentPage,
             dotsCount: widget.carsList.isEmpty ? 1 : widget.carsList.length,
-          ),
+          ) : const SizedBox.shrink(),
           SizedBox(
             height: 16.h,
           ),
