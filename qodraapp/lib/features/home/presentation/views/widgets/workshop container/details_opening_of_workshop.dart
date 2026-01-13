@@ -6,13 +6,11 @@ class DetailsAndOpeninigOfWorkshop extends StatelessWidget {
     super.key,
     this.onTap,
   });
-  final void Function()? onTap;
+
+  final VoidCallback? onTap;
 
   @override
   Widget build(BuildContext context) {
-    return DetalisText(
-      mainAxisAlignment: MainAxisAlignment.start,
-      onTap: onTap,
-    );
+    return DetalisText(onTap: onTap);
   }
 }

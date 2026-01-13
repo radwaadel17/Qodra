@@ -25,13 +25,14 @@ class ServiceEntityAdapter extends TypeAdapter<ServiceEntity> {
       cost: fields[1] as dynamic,
       description: fields[6] as String?,
       oilChanged: fields[7] as bool?,
+      filterChanged: fields[8] as bool?,
     );
   }
 
   @override
   void write(BinaryWriter writer, ServiceEntity obj) {
     writer
-      ..writeByte(8)
+      ..writeByte(9)
       ..writeByte(0)
       ..write(obj.carModel)
       ..writeByte(1)
@@ -47,7 +48,9 @@ class ServiceEntityAdapter extends TypeAdapter<ServiceEntity> {
       ..writeByte(6)
       ..write(obj.description)
       ..writeByte(7)
-      ..write(obj.oilChanged);
+      ..write(obj.oilChanged)
+      ..writeByte(8)
+      ..write(obj.filterChanged);
   }
 
   @override
@@ -56,7 +59,7 @@ class ServiceEntityAdapter extends TypeAdapter<ServiceEntity> {
   @override
   bool operator ==(Object other) =>
       identical(this, other) ||
-      other is ServiceEntityAdapter &&
-          runtimeType == other.runtimeType &&
-          typeId == other.typeId;
+          other is ServiceEntityAdapter &&
+              runtimeType == other.runtimeType &&
+              typeId == other.typeId;
 }

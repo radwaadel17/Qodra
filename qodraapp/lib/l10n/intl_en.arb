@@ -172,9 +172,11 @@
   "invalidWorkshopTxt": "Invalid workshop code"  , 
   "Unknown": "Unknown" ,
 
-  "no_maintenance_records" : "No maintenance records for this car"
+  "no_maintenance_records" : "No maintenance records for this car",
+  "notes" : "notes"
 
 
-  
+
+
 }
    

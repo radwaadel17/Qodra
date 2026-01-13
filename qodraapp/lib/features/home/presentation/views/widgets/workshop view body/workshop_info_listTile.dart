@@ -9,31 +9,28 @@ class WorkShopInfoListTile extends StatelessWidget {
     required this.txt1,
     required this.txt2,
     required this.photo,
+    this.onTap,
   });
+
   final String txt1;
   final String txt2;
   final String photo;
+  final VoidCallback? onTap;
+
   @override
   Widget build(BuildContext context) {
     return ListTile(
-        title: Text(
-          txt1,
-          style: AppTextStyles.text16Medium,
-        ),
-        subtitle: Padding(
-          padding:  EdgeInsets.symmetric(vertical: 8.h),
-          child: Text(
-            txt2,
-            style: AppTextStyles.text14Medium.copyWith(height: 1.5.h),
-          ),
-        ),
-        trailing: SizedBox(
-          height: 24.h,
-          width: 24.w,
-          child: SvgPicture.asset(
-            photo,
-            fit: BoxFit.contain,
-          ),
-        ));
+      onTap: onTap,
+      title: Text(txt1, style: AppTextStyles.text16Medium),
+      subtitle: Padding(
+        padding: EdgeInsets.symmetric(vertical: 8.h),
+        child: Text(txt2, style: AppTextStyles.text14Medium.copyWith(height: 1.5.h)),
+      ),
+      trailing: SizedBox(
+        height: 24.h,
+        width: 24.w,
+        child: SvgPicture.asset(photo, fit: BoxFit.contain),
+      ),
+    );
   }
 }

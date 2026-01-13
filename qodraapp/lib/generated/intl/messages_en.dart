@@ -205,6 +205,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "no_maintenance_records": MessageLookupByLibrary.simpleMessage(
       "No maintenance records for this car",
     ),
+    "notes": MessageLookupByLibrary.simpleMessage("notes"),
     "notification_sound": MessageLookupByLibrary.simpleMessage(
       "Maintenance Reminders",
     ),

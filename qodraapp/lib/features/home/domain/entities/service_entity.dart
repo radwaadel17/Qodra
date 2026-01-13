@@ -5,20 +5,30 @@ part 'service_entity.g.dart';
 class ServiceEntity {
   @HiveField(0)
   final String? carModel;
+
   @HiveField(1)
   final dynamic cost;
+
   @HiveField(2)
   final String? oilType;
+
   @HiveField(3)
   final String? date;
+
   @HiveField(4)
   List<String>? additionalServices;
+
   @HiveField(5)
   dynamic numberOfKilometers;
+
   @HiveField(6)
   final String? description;
+
   @HiveField(7)
   bool? oilChanged;
+
+  @HiveField(8)
+  bool? filterChanged;
 
   ServiceEntity({
     required this.additionalServices,
@@ -29,5 +39,6 @@ class ServiceEntity {
     required this.cost,
     required this.description,
     required this.oilChanged,
+    required this.filterChanged,
   });
 }

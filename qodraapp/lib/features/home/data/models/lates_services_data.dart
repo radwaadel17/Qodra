@@ -21,6 +21,7 @@ class LatesServicesModel extends ServiceEntity {
     required super.cost,
     required super.description,
     required super.oilChanged,
+    required super.filterChanged,
   });
 
   factory LatesServicesModel.fromJson(Map<String, dynamic> data) {
@@ -31,8 +32,9 @@ class LatesServicesModel extends ServiceEntity {
       kmReading: data['kmReading'] as dynamic,
       numberOfKilometers: data['numberOfKilometers'] as dynamic,
       oilChanged: data['oilChanged'] as bool?,
+      filterChanged: data['filterChanged'] as bool?,
       additionalServices:
-          List<String>.from(data['additionalServices'] as List<dynamic>? ?? []),
+      List<String>.from(data['additionalServices'] as List<dynamic>? ?? []),
       nextChange: data['nextChange'] as dynamic,
       description: data['description'] as String?,
       cost: data['cost'] as dynamic,

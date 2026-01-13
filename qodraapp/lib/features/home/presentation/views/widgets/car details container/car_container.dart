@@ -56,7 +56,6 @@ class CarContainer extends StatelessWidget {
                   Navigator.pushNamed(context, RoutesName.carDetailsScreen,
                       arguments: carsInfoEntity);
                 },
-                mainAxisAlignment: MainAxisAlignment.end,
               )
             ],
           ),
