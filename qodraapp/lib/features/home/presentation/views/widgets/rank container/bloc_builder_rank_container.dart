@@ -55,7 +55,7 @@ class BlocBuilderRankContainer extends StatelessWidget {
           rankType: rankType,
           colorRank: colorRank,
           txt: txt,
-          photo: photo, isLoading: state is UserInfoLoadingState,
+          photo: photo, isLoading: state is UserInfoLoadingState || state is UserInfoInitialState,
         );
       },
     );

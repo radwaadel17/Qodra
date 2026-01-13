@@ -31,7 +31,7 @@ class _BlocProviderWorkShopInfoState extends State<BlocProviderWorkShopInfo> {
             name: '',
             address: '',
           );
-          if (state is WorkShopInfoLoadingState) {
+          if (state is WorkShopInfoLoadingState || state is WorkShopInfoInitailState) {
             isLoading = true;
           }
           if (state is WorkShopInfoErrorState) {

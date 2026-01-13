@@ -25,7 +25,7 @@ class _BlocBuilderLatestServicesState extends State<BlocBuilderLatestServices> {
       builder: (context, state) {
         bool isLoading = false;
         List<ServiceEntity> sessionsList = [];
-        if (state is LatesServicesLoading) {
+        if (state is LatesServicesLoading || state is LatesServicesInitial) {
           isLoading = true;
         } else if (state is LatesServicesError) {
           return FetchDataError(msg: state.message, onPressed: onPressed);

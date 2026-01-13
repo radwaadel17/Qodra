@@ -20,7 +20,7 @@ class BlocBuilderCustomAppBar extends StatelessWidget {
       bool enabled = false;
       if (state is UserInfoSucsessState) {
         userInfoEntity = state.userInfoEntity;
-      } else if (state is UserInfoLoadingState) {
+      } else if (state is UserInfoLoadingState || state is UserInfoInitialState) {
         enabled = true;
       }
       return Skeletonizer(

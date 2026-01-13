@@ -35,7 +35,7 @@ class _BlocBuilderCarsInfoState extends State<BlocBuilderCarsInfo> {
               msg: state.message,
               onPressed: onPressed,
             );
-          } else if (state is CarInfoLoading) {
+          } else if (state is CarInfoLoading || state is CarInfoInitial) {
             isLoading = true;
           }
           return CarsData(carsList: carsList, isLoading: isLoading);
