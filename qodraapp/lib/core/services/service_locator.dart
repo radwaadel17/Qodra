@@ -1,5 +1,6 @@
 import 'package:dio/dio.dart';
 import 'package:get_it/get_it.dart';
+import 'package:pretty_dio_logger/pretty_dio_logger.dart';
 import 'package:qodraapp/core/services/api_services.dart';
 import 'package:qodraapp/core/services/network_info.dart';
 import 'package:qodraapp/features/Auth/data/data%20sources/remote_data_source.dart';
@@ -11,13 +12,40 @@ import 'package:qodraapp/features/home/data/data%20sources/remote_data_source.da
 import 'package:qodraapp/features/home/data/repos/HomeRepoImp.dart';
 import 'package:qodraapp/features/settings/data/data%20sources/settings_remote_data_sources.dart';
 import 'package:qodraapp/features/settings/data/repos/settings_repo_imp.dart';
+import 'package:qodraapp/core/utlis/constants.dart';
 
 final getIt = GetIt.instance;
 
 void setup() {
   // ---------- Core ----------
-  getIt.registerLazySingleton<Dio>(() => Dio());
+  getIt.registerLazySingleton<Dio>(() {
+    final dio = Dio(
+      BaseOptions(
+        baseUrl: baseUrl,
+        connectTimeout: const Duration(seconds: 30),
+        receiveTimeout: const Duration(seconds: 30),
+        sendTimeout: const Duration(seconds: 30),
+        headers: {
+          'Accept': 'application/json',
+          'Content-Type': 'application/json',
+        },
+      ),
+    );
 
+    dio.interceptors.add(
+      PrettyDioLogger(
+        requestHeader: true,
+        requestBody: true,
+        responseHeader: false,
+        responseBody: true,
+        error: true,
+        compact: true,
+        maxWidth: 120,
+      ),
+    );
+
+    return dio;
+  });
   getIt.registerLazySingleton<ApiServices>(
     () => ApiServices(getIt<Dio>()),
   );

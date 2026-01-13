@@ -1,26 +1,21 @@
 import 'package:dio/dio.dart';
-import 'package:qodraapp/core/utlis/constants.dart';
 
 class ApiServices {
   final Dio dio;
   ApiServices(this.dio);
 
-  Future<Response> getData(
-      {String? token,
-      required String endPoint,
-      Map<String, dynamic>? queryParameters}) async {
-    Response response = await dio.get(
-      '$baseUrl$endPoint',
+  Future<Response> getData({
+    String? token,
+    required String endPoint,
+    Map<String, dynamic>? queryParameters,
+  }) async {
+    return await dio.get(
+      endPoint,
       queryParameters: queryParameters,
       options: token != null
-          ? Options(
-              headers: {
-                'Authorization': 'Bearer $token',
-              },
-            )
+          ? Options(headers: {'Authorization': 'Bearer $token'})
           : null,
     );
-    return response;
   }
 
   Future<Response> postData({
@@ -30,19 +25,14 @@ class ApiServices {
     String? token,
     Map<String, dynamic>? queryParameters,
   }) async {
-    Response response = await dio.post('$baseUrl$endPoint',
-        data: isFormData ? FormData.fromMap(data) : data,
-        queryParameters: queryParameters 
-        ,
-         options: token != null
-          ? Options(
-              headers: {
-                'Authorization': 'Bearer $token',
-              },
-            )
+    return await dio.post(
+      endPoint,
+      data: isFormData ? FormData.fromMap(data) : data,
+      queryParameters: queryParameters,
+      options: token != null
+          ? Options(headers: {'Authorization': 'Bearer $token'})
           : null,
-        );
-    return response;
+    );
   }
 
   Future<Response> putData({
@@ -51,10 +41,11 @@ class ApiServices {
     required bool isFormData,
     Map<String, dynamic>? queryParameters,
   }) async {
-    Response response = await dio.put('$baseUrl$endPoint',
-        data: isFormData ? FormData.fromMap(data) : data,
-        queryParameters: queryParameters);
-    return response;
+    return await dio.put(
+      endPoint,
+      data: isFormData ? FormData.fromMap(data) : data,
+      queryParameters: queryParameters,
+    );
   }
 
   Future<Response> patchData({
@@ -63,18 +54,20 @@ class ApiServices {
     required bool isFormData,
     Map<String, dynamic>? queryParameters,
   }) async {
-    Response response = await dio.patch('$baseUrl$endPoint',
-        data: isFormData ? FormData.fromMap(data) : data,
-        queryParameters: queryParameters);
-    return response;
+    return await dio.patch(
+      endPoint,
+      data: isFormData ? FormData.fromMap(data) : data,
+      queryParameters: queryParameters,
+    );
   }
 
   Future<Response> deleteData({
     required String endPoint,
     Map<String, dynamic>? queryParameters,
   }) async {
-    Response response =
-        await dio.delete('$baseUrl$endPoint', queryParameters: queryParameters);
-    return response;
+    return await dio.delete(
+      endPoint,
+      queryParameters: queryParameters,
+    );
   }
 }

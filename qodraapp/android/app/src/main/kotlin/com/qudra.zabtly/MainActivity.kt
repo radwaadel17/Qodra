@@ -1,4 +1,4 @@
-package com.example.qodraapp
+package com.qudra.zabtly
 
 import io.flutter.embedding.android.FlutterActivity
 

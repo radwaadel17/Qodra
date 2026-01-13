@@ -172,8 +172,9 @@
   "transferAcceptedTxt": "تم قبول طلب نقلك بنجاح"  ,
   "invalidWorkshopTxt": "كود الورشة غير صالح" ,
   "Unknown": "Unknown" , 
-  "no_maintenance_records" : "لا توجد سجلات صيانة لهذا السيارة"
-    
+  "no_maintenance_records" : "لا توجد سجلات صيانة لهذا السيارة",
+  "notes" : "ملاحظات"
+
 
 
   

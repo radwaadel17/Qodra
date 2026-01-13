@@ -1,25 +1,28 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 class DetalisText extends StatelessWidget {
-  const DetalisText({super.key, this.onTap, required this.mainAxisAlignment});
-  final void Function()? onTap;
-  final MainAxisAlignment mainAxisAlignment;
+  const DetalisText({super.key, this.onTap});
+  final VoidCallback? onTap;
+
   @override
   Widget build(BuildContext context) {
-    return Row(
-      mainAxisAlignment: mainAxisAlignment,
-      children: [
-        GestureDetector(
-          onTap: onTap,
-          child: Text(
-            S.of(context).details,
-            style: AppTextStyles.text12Regular.copyWith(color: AppColors.main),
+    return InkWell(
+      onTap: onTap,
+      borderRadius: BorderRadius.circular(8.r),
+      child: Padding(
+        padding: EdgeInsets.symmetric(horizontal: 8.w, vertical: 6.h),
+        child: Text(
+          S.of(context).details,
+          style: AppTextStyles.text12Regular.copyWith(
+            color: AppColors.main,
+            fontWeight: FontWeight.w600,
           ),
         ),
-      ],
+      ),
     );
   }
 }
