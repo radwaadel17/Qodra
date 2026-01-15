@@ -13,13 +13,16 @@ class DetalisText extends StatelessWidget {
     return InkWell(
       onTap: onTap,
       borderRadius: BorderRadius.circular(8.r),
-      child: Padding(
-        padding: EdgeInsets.symmetric(horizontal: 8.w, vertical: 6.h),
-        child: Text(
-          S.of(context).details,
-          style: AppTextStyles.text12Regular.copyWith(
-            color: AppColors.main,
-            fontWeight: FontWeight.w600,
+      child: Align(
+        alignment: AlignmentDirectional.centerEnd,
+        child: Padding(
+          padding: EdgeInsets.symmetric(horizontal: 8.w, vertical: 6.h),
+          child: Text(
+            S.of(context).details,
+            style: AppTextStyles.text12Regular.copyWith(
+              color: AppColors.main,
+              fontWeight: FontWeight.w600,
+            ),
           ),
         ),
       ),

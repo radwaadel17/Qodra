@@ -13,10 +13,10 @@ class AuthRepoImp implements AuthRepo {
   AuthRepoImp(this.remoteDataSource);
   @override
   Future<Either<Faluire, String>> signIn(
-      {required String phoneNum, required String password}) async {
+      {required String phoneNum, required String password , required String fcmToken , required String deviceId}) async {
     try {
       String token =
-          await remoteDataSource.signIn(phoneNum: phoneNum, password: password);
+          await remoteDataSource.signIn(phoneNum: phoneNum, password: password , fcmToken: fcmToken, deviceId: deviceId);
       await SecurePrefs.setString(tokenSecureKey, token);
       String userId = JwtDecoder.decode(token)[userIdToken];
       await SecurePrefs.setString(userIdSecureKey, userId);

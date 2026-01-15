@@ -11,6 +11,7 @@ import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:qodraapp/core/cubits/localization_cubit/localization_cubit.dart';
 import 'package:qodraapp/core/cubits/localization_cubit/localization_cubit_states.dart';
 import 'package:qodraapp/core/services/bloc_observer.dart';
+import 'package:qodraapp/core/services/get_device_id.dart';
 import 'package:qodraapp/core/services/on_generate_routes.dart';
 import 'package:qodraapp/core/services/secure_prefs.dart';
 import 'package:qodraapp/core/services/service_locator.dart';
@@ -38,13 +39,15 @@ Future<void> main() async {
   // 2) Register background handler
   FirebaseMessaging.onBackgroundMessage(firebaseMessagingBackgroundHandler);
 
-  // 3) Init local notifications + FCM handlers + print token
-  await MessagingConfig.init();
 
-  // 4) App services
+  // 3) App services
   setup();
   await SharedPrefs.init();
   await SecurePrefs.init();
+  String deviceId = await getDeviceId();
+  print('Device ID: $deviceId');
+  // 4) Init local notifications + FCM handlers + print token
+  await MessagingConfig.init();
 
   // 5) Hive init
   await Hive.initFlutter();

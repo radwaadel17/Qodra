@@ -33,3 +33,7 @@ const String viewOnboarding = 'viewOnboarding';
 const String selectedLang = 'selectedLang';
 const String selectedLanguageType = 'selectedLanguageType';
 const String workShopNameKey = 'workShopNameKey';
+
+//---------------------------------------------------------
+const String fcmTokenKey = 'fcmTokenKey';
+const String deviceIdKey = 'deviceIdKey';

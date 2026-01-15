@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:qodraapp/core/services/secure_prefs.dart';
 import 'package:qodraapp/core/services/shared_perefrences.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
@@ -27,6 +28,7 @@ class _LoginFormState extends State<LoginForm> {
       TextEditingController();
   final TextEditingController textEditingControllerPassword =
       TextEditingController();
+
   @override
   Widget build(BuildContext context) {
     return Center(
@@ -99,12 +101,16 @@ class _LoginFormState extends State<LoginForm> {
             ),
             CustomTextButton(
                 text: S.of(context).loginButton,
-                onPressed: () {
+                onPressed: () async{
+                  String fcmToken = await SecurePrefs.getString(fcmTokenKey) ?? "";
+                  String deviceId = await SecurePrefs.getString(deviceIdKey) ?? "";
                   if (globalKey.currentState!.validate()) {
                     globalKey.currentState!.save();
                     BlocProvider.of<AuthCubit>(context).signIn(
                         phoneNum: textEditingControllerPhoneNum.text,
-                        password: textEditingControllerPassword.text);
+                        password: textEditingControllerPassword.text ,
+                        fcmToken: fcmToken, deviceId: deviceId,
+                        );
                     SharedPrefs.setBool(selectedLang, true);
                   } else {
                     setState(() {

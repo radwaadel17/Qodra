@@ -1,11 +1,12 @@
 import 'dart:convert';
 import 'dart:developer';
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
+import 'package:qodraapp/core/services/secure_prefs.dart';
 
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
+import 'package:qodraapp/core/utlis/constants.dart';
 
 final GlobalKey<NavigatorState> rootNavigatorKey = GlobalKey<NavigatorState>();
 
@@ -71,15 +72,16 @@ class MessagingConfig {
     // 4) Print FCM Token
     try {
       final token = await FirebaseMessaging.instance.getToken();
+       SecurePrefs.setString(fcmTokenKey , token ?? "");
       debugPrint('✅ [FCM TOKEN] $token');
     } catch (e) {
       debugPrint('❌ [FCM TOKEN ERROR] $e');
     }
-
     FirebaseMessaging.instance.onTokenRefresh.listen((newToken) {
+      SecurePrefs.setString(fcmTokenKey, newToken);
+
       debugPrint('🔁 [FCM TOKEN REFRESHED] $newToken');
     });
-
     // 5) Foreground messages => show local notification
     FirebaseMessaging.onMessage.listen((msg) async {
       debugPrint('📩 [FCM][FG] data=${msg.data}');
