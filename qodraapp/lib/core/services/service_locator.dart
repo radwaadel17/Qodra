@@ -10,6 +10,9 @@ import 'package:qodraapp/features/chatbot/data/repos/ai_repo_imp.dart';
 import 'package:qodraapp/features/home/data/data%20sources/local_data_source.dart';
 import 'package:qodraapp/features/home/data/data%20sources/remote_data_source.dart';
 import 'package:qodraapp/features/home/data/repos/HomeRepoImp.dart';
+import 'package:qodraapp/features/notifications/data/data%20sources/notifications_local_data_source.dart';
+import 'package:qodraapp/features/notifications/data/data%20sources/notifications_remote_data_source.dart';
+import 'package:qodraapp/features/notifications/data/repos/notifications_repo_imp.dart';
 import 'package:qodraapp/features/settings/data/data%20sources/settings_remote_data_sources.dart';
 import 'package:qodraapp/features/settings/data/repos/settings_repo_imp.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
@@ -76,5 +79,10 @@ void setup() {
     () => SettingsRepoImp(
         remoteDataSources:
             SettingsRemoteDataSourcesImpl(apiServices: getIt<ApiServices>())),
+  );
+
+  getIt.registerLazySingleton<NotificationsRepoImp>(
+    () => NotificationsRepoImp(notificationsRemoteDataSourceImp: NotificationsRemoteDataSourceImp(getIt<ApiServices>()), 
+    notificationsLocalDataSourceImp: NotificationsLocalDataSourceImp(), networkInfo: NetworkInfo())
   );
 }

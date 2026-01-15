@@ -12,7 +12,7 @@ class NotificationsRepoImp implements NotificationsRepo {
   NotificationsLocalDataSourceImp  notificationsLocalDataSourceImp ;
   NetworkInfo networkInfo ;
 
-  NotificationsRepoImp(this.notificationsRemoteDataSourceImp , this.notificationsLocalDataSourceImp  , this.networkInfo);
+  NotificationsRepoImp({required this.notificationsRemoteDataSourceImp ,required this.notificationsLocalDataSourceImp  ,required this.networkInfo});
   @override
   Future<Either<Faluire, List<NotificationEntity>>> getNotifactions(
       {required int notificationType, required String token}) async {

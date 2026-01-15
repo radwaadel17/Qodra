@@ -8,6 +8,8 @@ import 'package:qodraapp/features/home/presentation/manager/latest_services_cubi
 import 'package:qodraapp/features/home/presentation/manager/userInfoCubit/userInfoCubit.dart';
 import 'package:qodraapp/features/home/presentation/manager/workshop_info_cubit/workshop_cubit.dart';
 import 'package:qodraapp/features/home/presentation/views/home_view_ui.dart';
+import 'package:qodraapp/features/notifications/data/repos/notifications_repo_imp.dart';
+import 'package:qodraapp/features/notifications/presentation/manager/notification_cubit.dart/notification_cubit.dart';
 
 class HomeViewProviders extends StatefulWidget {
   const HomeViewProviders({super.key});
@@ -34,6 +36,9 @@ class _HomeViewProvidersState extends State<HomeViewProviders> {
         BlocProvider(
             create: (context) =>
                 LatestServicesCubitOfCar(getIt<HomeRepoImp>())),
+        BlocProvider(
+            create: (context) =>
+                NotificationCubit(getIt<NotificationsRepoImp>())),
       ],
 
       // ignore: deprecated_member_use
