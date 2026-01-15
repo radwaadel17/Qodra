@@ -8,14 +8,17 @@ class LatestServicesCubit extends Cubit<LatesServicesInfoState> {
 
   Future<void> getLatestServicesInfo(
       {required String userId, bool? isRefresh}) async {
+    if (isClosed) return;
     emit(LatesServicesLoading());
     final result = await homeRepo.getLatestServicesInfo(
         userId: userId, isRefresh: isRefresh);
     result.fold(
       (failure) {
+        if (isClosed) return;
         emit(LatesServicesError(message: failure.errorMessage));
       },
       (sessionsData) {
+        if (isClosed) return;
         emit(LatesServicesSucsess(sessionsData));
       },
     );

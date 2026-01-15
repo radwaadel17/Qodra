@@ -10,13 +10,12 @@ class DetalisText extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return InkWell(
+    return GestureDetector(
       onTap: onTap,
-      borderRadius: BorderRadius.circular(8.r),
       child: Align(
         alignment: AlignmentDirectional.centerEnd,
         child: Padding(
-          padding: EdgeInsets.symmetric(horizontal: 8.w, vertical: 6.h),
+          padding: EdgeInsets.symmetric(horizontal: 16.w, vertical: 6.h),
           child: Text(
             S.of(context).details,
             style: AppTextStyles.text12Regular.copyWith(
