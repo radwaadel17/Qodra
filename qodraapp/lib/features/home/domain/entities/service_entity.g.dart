@@ -59,7 +59,7 @@ class ServiceEntityAdapter extends TypeAdapter<ServiceEntity> {
   @override
   bool operator ==(Object other) =>
       identical(this, other) ||
-          other is ServiceEntityAdapter &&
-              runtimeType == other.runtimeType &&
-              typeId == other.typeId;
+      other is ServiceEntityAdapter &&
+          runtimeType == other.runtimeType &&
+          typeId == other.typeId;
 }

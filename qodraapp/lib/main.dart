@@ -23,6 +23,7 @@ import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/service_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/work_shop_entity.dart';
+import 'package:qodraapp/features/notifications/domain/entites/notification_entity.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 import 'features/notifications/messaging_config.dart';
@@ -55,12 +56,14 @@ Future<void> main() async {
   Hive.registerAdapter(CarsInfoEntityAdapter());
   Hive.registerAdapter(ServiceEntityAdapter());
   Hive.registerAdapter(WorkShopEntityAdapter());
+  Hive.registerAdapter(NotificationEntityAdapter());
 
   await Hive.openBox<UserInfoEntity>(userInfoDataKeyBox);
   await Hive.openBox<CarsInfoEntity>(carsInfoDataBox);
   await Hive.openBox<ServiceEntity>(servicesDataBox);
   await Hive.openBox<WorkShopEntity>(workShopsDataBox);
   await Hive.openBox<ServiceEntity>(carServicesDataBox);
+  await Hive.openBox<List<NotificationEntity>>(notificationBox);
 
   // 6) Bloc observer
   Bloc.observer = MyBlocObserver();

@@ -35,5 +35,13 @@ const String selectedLanguageType = 'selectedLanguageType';
 const String workShopNameKey = 'workShopNameKey';
 
 //---------------------------------------------------------
+
 const String fcmTokenKey = 'fcmTokenKey';
 const String deviceIdKey = 'deviceIdKey';
+
+//---------------------------------------------------------
+const String notificationBox = 'notificationBox' ; 
+const String notificationAllKey = 'notificationAllKey';
+const String notificationAlertsKey = 'notificationAlertsKey';
+const String notificationOffersKey = 'notificationOffersKey';
+const String notificationTipsKey = 'notificationTipsKey'  ; 

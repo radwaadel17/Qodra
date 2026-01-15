@@ -19,7 +19,7 @@ class UserInfoEntityAdapter extends TypeAdapter<UserInfoEntity> {
     return UserInfoEntity(
       name: fields[0] as String,
       rank: fields[1] as int?,
-      numOfSessions: fields[2] as int,
+      numOfSessions: fields[2] as int?,
     );
   }
 

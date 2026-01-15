@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/features/notifications/presentation/views/widgets/notification_item.dart';
 import 'package:qodraapp/features/notifications/presentation/views/widgets/types_notifaction_item.dart';
+import 'package:skeletonizer/skeletonizer.dart';
 
 class NotificationViewBody extends StatefulWidget {
   const NotificationViewBody({super.key});
@@ -22,14 +24,22 @@ class _NotificationViewBodyState extends State<NotificationViewBody> {
               setState(() {});
             }),
         Expanded(
-          child: ListView.builder(
-              physics: const BouncingScrollPhysics(),
-              padding: EdgeInsets.zero,
-              itemCount: 5,
-              itemBuilder: (context, index) {
-                return const NotificationItem(
-                    txt: 'حان وقت تغيير الزيت! حافظ على أداء محركك المثالي.');
-              }),
+          child: RefreshIndicator(
+            color: AppColors.main,
+            onRefresh: () async {},
+            child: Skeletonizer(
+              enabled: false,
+              child: ListView.builder(
+                  physics: const AlwaysScrollableScrollPhysics(),
+
+                  padding: EdgeInsets.zero,
+                  itemCount: 5,
+                  itemBuilder: (context, index) {
+                    return const NotificationItem(
+                        txt: 'حان وقت تغيير الزيت! حافظ على أداء محركك المثالي.');
+                  }),
+            ),
+          ),
         )
       ],
     );
