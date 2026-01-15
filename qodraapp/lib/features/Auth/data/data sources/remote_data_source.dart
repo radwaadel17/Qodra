@@ -17,7 +17,7 @@ class RemoteDataSourceImp implements RemoteDataSource {
           'password': password,
           'phone': phoneNum,
           'DeviceId' : deviceId,
-          'fcmToken' : fcmToken , 
+          'FCMToken' : fcmToken , 
         },
         isFormData: false);
     return response.data['token'];

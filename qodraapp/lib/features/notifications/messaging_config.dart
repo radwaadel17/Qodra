@@ -136,7 +136,7 @@ class MessagingConfig {
 
      Navigator.of(ctx).pushNamed(RoutesName.notificationsScreen);
 
-    debugPrint('➡️ [FCM NAV] data=$data');
+     debugPrint('➡️ [FCM NAV] data=$data');
 
      Navigator.of(ctx).pushNamed(RoutesName.notificationsScreen);
   }
