@@ -2,7 +2,7 @@ import 'dart:ui';
 
 import 'package:hive/hive.dart';
 part 'notification_entity.g.dart';
-@HiveType(typeId: 0)
+@HiveType(typeId: 5)
 class NotificationEntity {
   @HiveField(0)
   final int? type;

@@ -8,7 +8,7 @@ part of 'notification_entity.dart';
 
 class NotificationEntityAdapter extends TypeAdapter<NotificationEntity> {
   @override
-  final int typeId = 0;
+  final int typeId = 5;
 
   @override
   NotificationEntity read(BinaryReader reader) {

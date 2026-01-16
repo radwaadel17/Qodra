@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
 
 class NotificationItem extends StatelessWidget {
-  const NotificationItem({super.key, required this.txt});
+  const NotificationItem({super.key, required this.txt, required this.color});
   final String txt;
+  final Color color ;
   @override
   Widget build(BuildContext context) {
     return Padding(
@@ -13,7 +13,7 @@ class NotificationItem extends StatelessWidget {
       child: Container(
         decoration: BoxDecoration(
           borderRadius: BorderRadius.circular(10.r),
-          border: Border.all(color: AppColors.red),
+          border: Border.all(color:color ),
         ),
         child: Row(
           children: [

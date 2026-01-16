@@ -24,7 +24,7 @@ class NotificationsRemoteDataSourceImp
           'notificationType': notificationType,
         },
         token: token);
-  List<NotificationEntity> notificationList = response.data['data'];
+  List<NotificationEntity> notificationList = getNotifactionsList(response.data['data']);
   var box = Hive.box<List<NotificationEntity>>(notificationBox);
    await box.delete(notificationType.toString());
     box.put(notificationType.toString(), notificationList) ;

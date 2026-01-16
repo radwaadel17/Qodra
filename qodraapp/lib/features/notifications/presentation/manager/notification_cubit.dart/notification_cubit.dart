@@ -5,7 +5,7 @@ import 'package:qodraapp/features/notifications/presentation/manager/notificatio
 class NotificationCubit extends Cubit<NotificationState> {
   NotificationCubit(this.notificationsRepo) : super(NotificationInitial());
   NotificationsRepo notificationsRepo;
-  Future<void> getCarsInfo(
+  Future<void> getNotificationsData(
       {required String token, required, required int notificationType}) async {
     emit(NotificationLoading());
     final result = await notificationsRepo.getNotifactions(

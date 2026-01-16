@@ -57,7 +57,6 @@ Future<void> main() async {
   Hive.registerAdapter(ServiceEntityAdapter());
   Hive.registerAdapter(WorkShopEntityAdapter());
   Hive.registerAdapter(NotificationEntityAdapter());
-
   await Hive.openBox<UserInfoEntity>(userInfoDataKeyBox);
   await Hive.openBox<CarsInfoEntity>(carsInfoDataBox);
   await Hive.openBox<ServiceEntity>(servicesDataBox);
