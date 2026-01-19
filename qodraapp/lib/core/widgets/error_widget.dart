@@ -4,8 +4,8 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
 
-class NetworkErrorWidget extends StatelessWidget {
-  const NetworkErrorWidget({
+class ErrorWidgetUi extends StatelessWidget {
+  const ErrorWidgetUi({
     super.key,
     this.onPressed, required this.txt1, required this.txt2, required this.photo,
   });

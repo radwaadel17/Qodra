@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:qodraapp/core/services/secure_prefs.dart';
+import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
+import 'package:qodraapp/core/widgets/custom_errors_widget.dart';
 import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
 import 'package:qodraapp/features/home/presentation/manager/car_info_cubit.dart/car_info_cubit.dart';
 import 'package:qodraapp/features/home/presentation/manager/car_info_cubit.dart/car_info_states.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/cars_data.dart';
-import 'package:qodraapp/features/home/presentation/views/widgets/errors/fetch_data_error.dart';
-import 'package:qodraapp/features/home/presentation/views/widgets/errors/no_data_error_body.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 class BlocBuilderCarsInfo extends StatefulWidget {
@@ -27,12 +27,29 @@ class _BlocBuilderCarsInfoState extends State<BlocBuilderCarsInfo> {
           bool isLoading = false;
           if (state is CarInfoSucsess) {
             carsList = state.cars;
-            if(state.cars.isEmpty){
-              return  NoDataErrorBody(dataName: S.of(context).cars,);
+            if (state.cars.isEmpty) {
+              return CustomErrorsWidgets(
+                txt1: S.of(context).no_data_found,
+                txt2: S.of(context).try_again_later,
+                photo: Assets.imagesNoDataError,
+                onPressed: onPressed,
+              );
             }
           } else if (state is CarInfoError) {
-            return FetchDataError(
-              msg: state.message,
+            if (state.message == 'No Internet Connection') {
+              return CustomErrorsWidgets(
+                txt1: S.of(context).no_internet,
+                txt2: S.of(context).no_internet_retry,
+                photo: Assets.imagesNoInternet,
+                onPressed: () {
+                  onPressed();
+                },
+              );
+            }
+            return CustomErrorsWidgets(
+              txt1: S.of(context).error_occurred,
+              txt2: S.of(context).error_occurred_retry,
+              photo: Assets.imagesError,
               onPressed: onPressed,
             );
           } else if (state is CarInfoLoading || state is CarInfoInitial) {

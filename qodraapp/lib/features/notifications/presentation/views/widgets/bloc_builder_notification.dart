@@ -4,7 +4,7 @@ import 'package:qodraapp/core/services/secure_prefs.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
-import 'package:qodraapp/core/widgets/network_error_widget.dart';
+import 'package:qodraapp/core/widgets/error_widget.dart';
 import 'package:qodraapp/features/notifications/domain/entites/notification_entity.dart';
 import 'package:qodraapp/features/notifications/presentation/manager/notification_cubit.dart/notification_cubit.dart';
 import 'package:qodraapp/features/notifications/presentation/manager/notification_cubit.dart/notification_states.dart';
@@ -92,7 +92,7 @@ class _NotificationViewBodyState extends State<NotificationViewBody> {
               list = state.Notifications;
               if (list.isEmpty) {
                 return Expanded(
-                  child: NetworkErrorWidget(
+                  child: ErrorWidgetUi(
                     txt1: S.of(context).no_notifications_available,
                     txt2: S.of(context).no_notifications_available_retry,
                     photo: Assets.imagesNoDataError,
@@ -105,7 +105,7 @@ class _NotificationViewBodyState extends State<NotificationViewBody> {
             if (state is NotificationError) {
               if (state.message == 'No Internet Conncetion') {
                 return Expanded(
-                  child: NetworkErrorWidget(
+                  child: ErrorWidgetUi(
                     photo: Assets.imagesNoInternet,
                     txt1: S.of(context).NoInternetConnection,
                     txt2: S.of(context).no_internet_retry,
@@ -114,7 +114,7 @@ class _NotificationViewBodyState extends State<NotificationViewBody> {
                 );
               } else {
                 return Expanded(
-                  child: NetworkErrorWidget(
+                  child: ErrorWidgetUi(
                     txt1: S.of(context).error_occurred,
                     txt2: S.of(context).error_occurred_retry,
                     photo: Assets.imagesError,

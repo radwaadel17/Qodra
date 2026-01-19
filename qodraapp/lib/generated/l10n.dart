@@ -1285,11 +1285,21 @@ class S {
     return Intl.message('Km', name: 'Km', desc: '', args: []);
   }
 
-  /// `No data is currently available. Please try again later or contact support.`
-  String get technical_support {
+  /// `No data is currently available.`
+  String get no_data_found {
     return Intl.message(
-      'No data is currently available. Please try again later or contact support.',
-      name: 'technical_support',
+      'No data is currently available.',
+      name: 'no_data_found',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please try again or contact support`
+  String get try_again_later {
+    return Intl.message(
+      'Please try again or contact support',
+      name: 'try_again_later',
       desc: '',
       args: [],
     );

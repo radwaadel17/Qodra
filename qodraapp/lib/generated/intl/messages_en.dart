@@ -203,6 +203,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "noAccountTitle": MessageLookupByLibrary.simpleMessage(
       "Don’t have an account? ",
     ),
+    "no_data_found": MessageLookupByLibrary.simpleMessage(
+      "No data is currently available.",
+    ),
     "no_internet": MessageLookupByLibrary.simpleMessage(
       "No internet connection",
     ),
@@ -292,9 +295,6 @@ class MessageLookup extends MessageLookupByLibrary {
       "Notifications about special offers",
     ),
     "success_done": MessageLookupByLibrary.simpleMessage("Success ✅"),
-    "technical_support": MessageLookupByLibrary.simpleMessage(
-      "No data is currently available. Please try again later or contact support.",
-    ),
     "tips": MessageLookupByLibrary.simpleMessage("Tips"),
     "to_workshop": MessageLookupByLibrary.simpleMessage("To workshop"),
     "transferAcceptedTxt": MessageLookupByLibrary.simpleMessage(
@@ -317,6 +317,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "transfer_to": MessageLookupByLibrary.simpleMessage("To"),
     "transfer_warning": MessageLookupByLibrary.simpleMessage(
       "Are you sure you want to transfer to another workshop?",
+    ),
+    "try_again_later": MessageLookupByLibrary.simpleMessage(
+      "Please try again or contact support",
     ),
     "unexpected_error": MessageLookupByLibrary.simpleMessage(
       "Unexpected error, please try again",

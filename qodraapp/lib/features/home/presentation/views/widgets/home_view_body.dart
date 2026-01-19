@@ -30,7 +30,6 @@ class _HomeViewBodyState extends State<HomeViewBody> {
     fetchLatestServicesData();
     fetchWorkShopData();
   }
-
   @override
   Widget build(BuildContext context) {
     return SafeArea(

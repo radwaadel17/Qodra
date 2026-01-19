@@ -202,6 +202,9 @@ class MessageLookup extends MessageLookupByLibrary {
       " تواصل مع الورشة لتسجيلك في النظام",
     ),
     "noAccountTitle": MessageLookupByLibrary.simpleMessage("ليس لديك حساب؟"),
+    "no_data_found": MessageLookupByLibrary.simpleMessage(
+      " لا توجد بيانات متاحة حالياً.",
+    ),
     "no_internet": MessageLookupByLibrary.simpleMessage(
       "لا يوجد اتصال بالإنترنت",
     ),
@@ -287,9 +290,6 @@ class MessageLookup extends MessageLookupByLibrary {
       "إشعارات بالعروض الخاصة",
     ),
     "success_done": MessageLookupByLibrary.simpleMessage("تم بنجاح ✅"),
-    "technical_support": MessageLookupByLibrary.simpleMessage(
-      " لا توجد بيانات متاحة حالياً، يرجى المحاولة لاحقاً أو التواصل مع الدعم.",
-    ),
     "tips": MessageLookupByLibrary.simpleMessage("النصائح"),
     "to_workshop": MessageLookupByLibrary.simpleMessage("إلى ورشة"),
     "transferAcceptedTxt": MessageLookupByLibrary.simpleMessage(
@@ -312,6 +312,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "transfer_to": MessageLookupByLibrary.simpleMessage("إلى"),
     "transfer_warning": MessageLookupByLibrary.simpleMessage(
       "هل انت متأكد من النقل إلى ورشة اخرى؟",
+    ),
+    "try_again_later": MessageLookupByLibrary.simpleMessage(
+      "حاول مرة اخرى أو تواصل مع الدعم",
     ),
     "unexpected_error": MessageLookupByLibrary.simpleMessage(
       "حدث خطأ غير متوقع، يرجى المحاولة مرة أخرى",
