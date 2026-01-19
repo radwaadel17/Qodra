@@ -30,6 +30,7 @@ class CarContainer extends StatelessWidget {
           padding: EdgeInsets.symmetric(horizontal: 16.w, vertical: 16.h),
           child: Column(
             mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment:  CrossAxisAlignment.end,
             children: [
               CarName(
                 txt: '${carsInfoEntity.make} ${carsInfoEntity.carModel}',
@@ -56,7 +57,7 @@ class CarContainer extends StatelessWidget {
                   Navigator.pushNamed(context, RoutesName.carDetailsScreen,
                       arguments: carsInfoEntity);
                 },
-              )
+              ) 
             ],
           ),
         ),

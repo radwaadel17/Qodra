@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
 import 'package:qodraapp/generated/l10n.dart';
@@ -12,17 +11,11 @@ class DetalisText extends StatelessWidget {
   Widget build(BuildContext context) {
     return GestureDetector(
       onTap: onTap,
-      child: Align(
-        alignment: AlignmentDirectional.centerEnd,
-        child: Padding(
-          padding: EdgeInsets.symmetric(horizontal: 16.w, vertical: 6.h),
-          child: Text(
-            S.of(context).details,
-            style: AppTextStyles.text12Regular.copyWith(
-              color: AppColors.main,
-              fontWeight: FontWeight.w600,
-            ),
-          ),
+      child: Text(
+        S.of(context).details,
+        style: AppTextStyles.text12Regular.copyWith(
+          color: AppColors.main,
+          fontWeight: FontWeight.w600,
         ),
       ),
     );
