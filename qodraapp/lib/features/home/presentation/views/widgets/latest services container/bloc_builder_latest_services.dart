@@ -33,16 +33,14 @@ class _BlocBuilderLatestServicesState extends State<BlocBuilderLatestServices> {
               txt1: S.of(context).no_internet,
               txt2: S.of(context).no_internet_retry,
               photo: Assets.imagesNoInternet,
-              onPressed: () {
-                onPressed();
-              },
+              onPressed: onPressed, title:  S.of(context).LatestServices
             );
             
           }
           else {
            return CustomErrorsWidgets(
             txt1: S.of(context).error_occurred, txt2: S.of(context).error_occurred_retry, photo: Assets.imagesError , 
-            onPressed: onPressed,
+            onPressed: onPressed, title: S.of(context).LatestServices,
             );
           }
         } else if (state is LatesServicesSucsess) {
@@ -52,7 +50,7 @@ class _BlocBuilderLatestServicesState extends State<BlocBuilderLatestServices> {
               txt1: S.of(context).no_data_found,
               txt2: S.of(context).try_again_later,
               photo: Assets.imagesNoDataError,
-              onPressed: onPressed,
+              onPressed: onPressed, title:  S.of(context).LatestServices,
             );
           }
         }

@@ -61,7 +61,12 @@ class _CarsDataState extends State<CarsData> {
                               ? 0
                               : currentPage]
                           .nextChange !=
-                      null
+                      null ||  widget
+                          .carsList[currentPage >= widget.carsList.length
+                              ? 0
+                              : currentPage]
+                          .nextChange !=
+                      0
               ? OilChangeReminderContainer(
                   txt:
                       '${widget.carsList[currentPage >= widget.carsList.length ? 0 : currentPage].nextChange} ${S.of(context).Km}')

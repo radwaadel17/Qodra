@@ -29,6 +29,7 @@ class _BlocBuilderCarsInfoState extends State<BlocBuilderCarsInfo> {
             carsList = state.cars;
             if (state.cars.isEmpty) {
               return CustomErrorsWidgets(
+                title: S.of(context).cars,
                 txt1: S.of(context).no_data_found,
                 txt2: S.of(context).try_again_later,
                 photo: Assets.imagesNoDataError,
@@ -38,6 +39,7 @@ class _BlocBuilderCarsInfoState extends State<BlocBuilderCarsInfo> {
           } else if (state is CarInfoError) {
             if (state.message == 'No Internet Connection') {
               return CustomErrorsWidgets(
+                title: S.of(context).cars,
                 txt1: S.of(context).no_internet,
                 txt2: S.of(context).no_internet_retry,
                 photo: Assets.imagesNoInternet,
@@ -50,7 +52,7 @@ class _BlocBuilderCarsInfoState extends State<BlocBuilderCarsInfo> {
               txt1: S.of(context).error_occurred,
               txt2: S.of(context).error_occurred_retry,
               photo: Assets.imagesError,
-              onPressed: onPressed,
+              onPressed: onPressed, title: S.of(context).cars,
             );
           } else if (state is CarInfoLoading || state is CarInfoInitial) {
             isLoading = true;

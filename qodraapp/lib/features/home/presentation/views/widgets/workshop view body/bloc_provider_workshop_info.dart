@@ -40,6 +40,7 @@ class _BlocProviderWorkShopInfoState extends State<BlocProviderWorkShopInfo> {
                 txt1: S.of(context).no_internet,
                 txt2: S.of(context).no_internet_retry,
                 photo: Assets.imagesNoInternet,
+                title: S.of(context).workshopDetails,
                 onPressed: () {
                   onPressed();
                 },
@@ -49,7 +50,7 @@ class _BlocProviderWorkShopInfoState extends State<BlocProviderWorkShopInfo> {
               txt1: S.of(context).error_occurred,
               txt2: S.of(context).error_occurred_retry,
               photo: Assets.imagesError,
-              onPressed: onPressed,
+              onPressed: onPressed, title: S.of(context).workshopDetails,
             );
           }
           if (state is WorkShopInfoSucsessState) {
@@ -57,10 +58,12 @@ class _BlocProviderWorkShopInfoState extends State<BlocProviderWorkShopInfo> {
               workShopEntity = state.workShopEntity;
             } else {
               return CustomErrorsWidgets(
+
                 txt1: S.of(context).no_data_found,
                 txt2: S.of(context).try_again_later,
                 photo: Assets.imagesNoDataError,
                 onPressed: onPressed,
+                title: S.of(context).workshopDetails
               );
             }
           }
