@@ -9,6 +9,7 @@ import 'package:qodraapp/features/chatbot/presentation/views/widgets/ai_bubble.d
 import 'package:qodraapp/features/chatbot/presentation/views/widgets/loading_indicator.dart';
 import 'package:qodraapp/features/chatbot/presentation/views/widgets/send_text_row.dart';
 import 'package:qodraapp/features/chatbot/presentation/views/widgets/user_bubble.dart';
+import 'package:qodraapp/generated/l10n.dart';
 
 class ChatBotViewBody extends StatefulWidget {
   const ChatBotViewBody({super.key});
@@ -20,10 +21,24 @@ class ChatBotViewBody extends StatefulWidget {
 class _ChatBotViewBodyState extends State<ChatBotViewBody> {
   TextEditingController textEditingController = TextEditingController();
   final ScrollController scrollController = ScrollController();
-  final List<MessageEntity> messages = [];
+  bool _isFirstMessageAdded = false;
+  final List<MessageEntity> messages = [
+    //MessageEntity(isUser: false, message:  l)
+  ];
+  addFirstMessage() {
+      messages
+          .add(MessageEntity(isUser: false, message: S.of(context).message));
+      _isFirstMessageAdded = true;
+  }
 
   @override
   Widget build(BuildContext context) {
+    if(!_isFirstMessageAdded){
+      addFirstMessage() ; 
+      setState(() {
+        
+      });
+    }
     return Column(
       children: [
         BlocConsumer<AiCubit, AiStates>(
@@ -42,7 +57,7 @@ class _ChatBotViewBodyState extends State<ChatBotViewBody> {
           builder: (context, state) {
             return Expanded(
               child: ListView.builder(
-                physics: const BouncingScrollPhysics(),
+                  physics: const BouncingScrollPhysics(),
                   controller: scrollController,
                   itemCount: state is AiResponseLoading
                       ? messages.length + 1
@@ -58,7 +73,10 @@ class _ChatBotViewBodyState extends State<ChatBotViewBody> {
                     }
                     return messages[index].isUser
                         ? UserBubble(msg: messages[index].message)
-                        : AiBubble(msg: messages[index].message , messageEntity: messages[index],);
+                        : AiBubble(
+                            msg: messages[index].message,
+                            messageEntity: messages[index],
+                          );
                   }),
             );
           },
@@ -90,14 +108,14 @@ class _ChatBotViewBodyState extends State<ChatBotViewBody> {
 
   //-------------------------------------------------------
   void scrollToBottom() {
-  WidgetsBinding.instance.addPostFrameCallback((_) {
-    if (scrollController.hasClients) {
-      scrollController.animateTo(
-        scrollController.position.maxScrollExtent,
-        duration: const Duration(milliseconds: 300),
-        curve: Curves.easeOut,
-      );
-    }
-  });
-}
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (scrollController.hasClients) {
+        scrollController.animateTo(
+          scrollController.position.maxScrollExtent,
+          duration: const Duration(milliseconds: 300),
+          curve: Curves.easeOut,
+        );
+      }
+    });
+  }
 }
