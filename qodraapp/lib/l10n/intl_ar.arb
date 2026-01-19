@@ -173,7 +173,14 @@
   "invalidWorkshopTxt": "كود الورشة غير صالح" ,
   "Unknown": "Unknown" , 
   "no_maintenance_records" : "لا توجد سجلات صيانة لهذا السيارة",
-  "notes" : "ملاحظات"
+  "notes" : "ملاحظات" ,
+  "no_notifications_available": "لا توجد إشعارات متاحة" , 
+  "no_internet_retry": "لا يوجد اتصال بالإنترنت، أعد المحاولة" , 
+  "error_occurred": "حدث خطأ ما",
+  "error_occurred_retry": "حدث خطأ ما، يرجى إعادة المحاولة" ,
+  "no_notifications_available_retry": "لا توجد إشعارات متاحة، أعد المحاولة"
+
+
 
 
 

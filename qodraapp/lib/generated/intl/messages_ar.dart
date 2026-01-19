@@ -125,6 +125,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "enterVerificationCode": MessageLookupByLibrary.simpleMessage(
       "ادخل رمز التحقق",
     ),
+    "error_occurred": MessageLookupByLibrary.simpleMessage("حدث خطأ ما"),
+    "error_occurred_retry": MessageLookupByLibrary.simpleMessage(
+      "حدث خطأ ما، يرجى إعادة المحاولة",
+    ),
     "errorlangselect": MessageLookupByLibrary.simpleMessage(
       "يرجى اختيار اللغة أولاً",
     ),
@@ -201,8 +205,17 @@ class MessageLookup extends MessageLookupByLibrary {
     "no_internet": MessageLookupByLibrary.simpleMessage(
       "لا يوجد اتصال بالإنترنت",
     ),
+    "no_internet_retry": MessageLookupByLibrary.simpleMessage(
+      "لا يوجد اتصال بالإنترنت، أعد المحاولة",
+    ),
     "no_maintenance_records": MessageLookupByLibrary.simpleMessage(
       "لا توجد سجلات صيانة لهذا السيارة",
+    ),
+    "no_notifications_available": MessageLookupByLibrary.simpleMessage(
+      "لا توجد إشعارات متاحة",
+    ),
+    "no_notifications_available_retry": MessageLookupByLibrary.simpleMessage(
+      "لا توجد إشعارات متاحة، أعد المحاولة",
     ),
     "notes": MessageLookupByLibrary.simpleMessage("ملاحظات"),
     "notification_sound": MessageLookupByLibrary.simpleMessage(

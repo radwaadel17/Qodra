@@ -3,7 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:qodraapp/core/widgets/custom_nav_bar.dart';
 import 'package:qodraapp/features/chatbot/presentation/views/chatbot_view.dart';
 import 'package:qodraapp/features/home/presentation/views/widgets/home_view_body.dart';
-import 'package:qodraapp/features/notifications/presentation/views/widgets/notification_view_body.dart';
+import 'package:qodraapp/features/notifications/presentation/views/widgets/bloc_builder_notification.dart';
 import 'package:qodraapp/features/settings/presentation/views/widgets/settings_view_body.dart';
 class HomeViewUi extends StatefulWidget {
   const HomeViewUi({super.key});

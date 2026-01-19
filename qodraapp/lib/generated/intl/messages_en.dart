@@ -126,6 +126,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "enterVerificationCode": MessageLookupByLibrary.simpleMessage(
       "Enter the verification code",
     ),
+    "error_occurred": MessageLookupByLibrary.simpleMessage("An error occurred"),
+    "error_occurred_retry": MessageLookupByLibrary.simpleMessage(
+      "An error occurred, please try again",
+    ),
     "errorlangselect": MessageLookupByLibrary.simpleMessage(
       "Please select a language first",
     ),
@@ -202,8 +206,17 @@ class MessageLookup extends MessageLookupByLibrary {
     "no_internet": MessageLookupByLibrary.simpleMessage(
       "No internet connection",
     ),
+    "no_internet_retry": MessageLookupByLibrary.simpleMessage(
+      "No internet connection, please try again",
+    ),
     "no_maintenance_records": MessageLookupByLibrary.simpleMessage(
       "No maintenance records for this car",
+    ),
+    "no_notifications_available": MessageLookupByLibrary.simpleMessage(
+      "No notifications available",
+    ),
+    "no_notifications_available_retry": MessageLookupByLibrary.simpleMessage(
+      "No notifications available, please try again",
     ),
     "notes": MessageLookupByLibrary.simpleMessage("notes"),
     "notification_sound": MessageLookupByLibrary.simpleMessage(

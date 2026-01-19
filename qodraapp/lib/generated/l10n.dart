@@ -1364,6 +1364,56 @@ class S {
   String get notes {
     return Intl.message('notes', name: 'notes', desc: '', args: []);
   }
+
+  /// `No notifications available`
+  String get no_notifications_available {
+    return Intl.message(
+      'No notifications available',
+      name: 'no_notifications_available',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `No internet connection, please try again`
+  String get no_internet_retry {
+    return Intl.message(
+      'No internet connection, please try again',
+      name: 'no_internet_retry',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `An error occurred`
+  String get error_occurred {
+    return Intl.message(
+      'An error occurred',
+      name: 'error_occurred',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `An error occurred, please try again`
+  String get error_occurred_retry {
+    return Intl.message(
+      'An error occurred, please try again',
+      name: 'error_occurred_retry',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `No notifications available, please try again`
+  String get no_notifications_available_retry {
+    return Intl.message(
+      'No notifications available, please try again',
+      name: 'no_notifications_available_retry',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

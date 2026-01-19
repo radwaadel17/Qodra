@@ -22,7 +22,7 @@ class NotificationsRepoImp implements NotificationsRepo {
         if(dataList != null) {
           return right(dataList);
         }
-        return left(ServerFailure(errorMessage: 'No Internet Conncerion'));
+        return left(ServerFailure(errorMessage: 'No Internet Conncetion'));
       }
       List<NotificationEntity> dataList = await notificationsRemoteDataSourceImp
           .getNotifactions(notificationType: notificationType, token: token);

@@ -173,7 +173,17 @@
   "Unknown": "Unknown" ,
 
   "no_maintenance_records" : "No maintenance records for this car",
-  "notes" : "notes"
+  "notes" : "notes" , 
+  "no_notifications_available": "No notifications available" , 
+  "no_internet_retry": "No internet connection, please try again",
+  "error_occurred": "An error occurred",
+  "error_occurred_retry": "An error occurred, please try again" , 
+  "no_notifications_available_retry": "No notifications available, please try again"
+
+
+
+
+
 
 
 
