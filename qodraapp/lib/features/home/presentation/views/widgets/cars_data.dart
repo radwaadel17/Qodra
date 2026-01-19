@@ -44,33 +44,47 @@ class _CarsDataState extends State<CarsData> {
             },
             cars: widget.carsList,
           ),
-          widget.carsList.isNotEmpty && widget.carsList.length > 1 ? SizedBox(
-            height: 16.h,
-          ) : const SizedBox.shrink(),
-          widget.carsList.isNotEmpty && widget.carsList.length > 1 ? CustomDotsIndicator(
-            currentPage:
-                currentPage >= widget.carsList.length ? 0 : currentPage,
-            dotsCount: widget.carsList.isEmpty ? 1 : widget.carsList.length,
-          ) : const SizedBox.shrink(),
-          SizedBox(
-            height: 16.h,
-          ),
-          widget.carsList.isNotEmpty &&
-                  widget
-                          .carsList[currentPage >= widget.carsList.length
-                              ? 0
-                              : currentPage]
-                          .nextChange !=
-                      null ||  widget
-                          .carsList[currentPage >= widget.carsList.length
-                              ? 0
-                              : currentPage]
-                          .nextChange !=
-                      0
-              ? OilChangeReminderContainer(
-                  txt:
-                      '${widget.carsList[currentPage >= widget.carsList.length ? 0 : currentPage].nextChange} ${S.of(context).Km}')
+          widget.carsList.isNotEmpty && widget.carsList.length > 1
+              ? SizedBox(
+                  height: 16.h,
+                )
               : const SizedBox.shrink(),
+          widget.carsList.isNotEmpty && widget.carsList.length > 1
+              ? CustomDotsIndicator(
+                  currentPage:
+                      currentPage >= widget.carsList.length ? 0 : currentPage,
+                  dotsCount:
+                      widget.carsList.isEmpty ? 1 : widget.carsList.length,
+                )
+              : const SizedBox.shrink(),
+           widget.carsList.isNotEmpty &&
+                          widget
+                                  .carsList[
+                                      currentPage >= widget.carsList.length
+                                          ? 0
+                                          : currentPage]
+                                  .nextChange ==
+                              null ||
+                      widget.carsList.isNotEmpty &&
+                          widget
+                                  .carsList[
+                                      currentPage >= widget.carsList.length
+                                          ? 0
+                                          : currentPage]
+                                  .nextChange !=
+                              0
+                  ?
+          Column(
+            children: [
+              SizedBox(
+                height: 16.h,
+              ),
+              OilChangeReminderContainer(
+                      txt:
+                          '${widget.carsList[currentPage >= widget.carsList.length ? 0 : currentPage].nextChange} ${S.of(context).Km}')
+                
+            ],
+          ) : const SizedBox.shrink()
         ],
       ),
     );
