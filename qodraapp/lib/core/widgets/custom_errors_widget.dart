@@ -29,7 +29,10 @@ class CustomErrorsWidgets extends StatelessWidget {
             children: [
               Row(
                 children: [
-                  Text(title , style: AppTextStyles.text16Medium,),
+                  Padding(
+                    padding:  EdgeInsets.symmetric(horizontal: 5.w),
+                    child: Text(title , style: AppTextStyles.text16Medium,),
+                  ),
                 ],
               ),
               ErrorWidgetUi(txt1: txt1, txt2: txt2, photo: photo , onPressed: onPressed,),
