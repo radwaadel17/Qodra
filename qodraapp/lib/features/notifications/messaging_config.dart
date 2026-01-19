@@ -4,9 +4,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:qodraapp/core/services/secure_prefs.dart';
-
-import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
+import 'package:qodraapp/features/home/presentation/views/home_view_ui.dart';
 
 final GlobalKey<NavigatorState> rootNavigatorKey = GlobalKey<NavigatorState>();
 
@@ -18,10 +17,10 @@ Future<void> firebaseMessagingBackgroundHandler(RemoteMessage message) async {
 
 class MessagingConfig {
   static final FlutterLocalNotificationsPlugin _local =
-  FlutterLocalNotificationsPlugin();
+      FlutterLocalNotificationsPlugin();
 
   static const AndroidNotificationChannel _androidChannel =
-  AndroidNotificationChannel(
+      AndroidNotificationChannel(
     'high_importance_channel',
     'High Importance Notifications',
     description: 'This channel is used for important notifications.',
@@ -33,7 +32,7 @@ class MessagingConfig {
     // 1) Create channel (Android)
     await _local
         .resolvePlatformSpecificImplementation<
-        AndroidFlutterLocalNotificationsPlugin>()
+            AndroidFlutterLocalNotificationsPlugin>()
         ?.createNotificationChannel(_androidChannel);
 
     // 2) Local notifications init
@@ -44,7 +43,7 @@ class MessagingConfig {
       requestAlertPermission: true,
     );
     const initSettings =
-    InitializationSettings(android: androidInit, iOS: iosInit);
+        InitializationSettings(android: androidInit, iOS: iosInit);
 
     await _local.initialize(
       initSettings,
@@ -59,7 +58,8 @@ class MessagingConfig {
           log('[LOCAL] payload parse error: $e');
         }
       },
-      onDidReceiveBackgroundNotificationResponse: _backgroundNotificationTapHandler,
+      onDidReceiveBackgroundNotificationResponse:
+          _backgroundNotificationTapHandler,
     );
 
     // 3) Permissions (iOS + Android 13+)
@@ -72,7 +72,7 @@ class MessagingConfig {
     // 4) Print FCM Token
     try {
       final token = await FirebaseMessaging.instance.getToken();
-       SecurePrefs.setString(fcmTokenKey , token ?? "");
+      SecurePrefs.setString(fcmTokenKey, token ?? "");
       debugPrint('✅ [FCM TOKEN] $token');
     } catch (e) {
       debugPrint('❌ [FCM TOKEN ERROR] $e');
@@ -95,7 +95,8 @@ class MessagingConfig {
           android: AndroidNotificationDetails(
             'high_importance_channel',
             'High Importance Notifications',
-            channelDescription: 'This channel is used for important notifications.',
+            channelDescription:
+                'This channel is used for important notifications.',
             importance: Importance.high,
             priority: Priority.high,
             icon: '@mipmap/ic_launcher',
@@ -133,11 +134,10 @@ class MessagingConfig {
     final ctx = rootNavigatorKey.currentContext;
     if (ctx == null) return;
 
-
-     Navigator.of(ctx).pushNamed(RoutesName.notificationsScreen);
-
-     debugPrint('➡️ [FCM NAV] data=$data');
-
-     Navigator.of(ctx).pushNamed(RoutesName.notificationsScreen);
+final state = ctx.findAncestorStateOfType<HomeViewUiState>();
+    if (state != null) {
+      state.setPage(1); 
+      debugPrint('➡️ [FCM NAV] Navigated to Notifications, data=$data');
+    }
   }
 }

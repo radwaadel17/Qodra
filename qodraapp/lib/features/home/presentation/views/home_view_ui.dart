@@ -9,10 +9,10 @@ class HomeViewUi extends StatefulWidget {
   const HomeViewUi({super.key});
 
   @override
-  State<HomeViewUi> createState() => _HomeViewUiState();
+  State<HomeViewUi> createState() => HomeViewUiState();
 }
 
-class _HomeViewUiState extends State<HomeViewUi> {
+class HomeViewUiState extends State<HomeViewUi> {
   final List<Widget> screenPage = const [
     HomeViewBody(),
     NotificationViewBody(),
@@ -59,4 +59,9 @@ class _HomeViewUiState extends State<HomeViewUi> {
         ),
       );
   }
+  //------------------------------------
+  void setPage(int index) {
+  isSelected = index;
+  setState(() {});
+}
 }
