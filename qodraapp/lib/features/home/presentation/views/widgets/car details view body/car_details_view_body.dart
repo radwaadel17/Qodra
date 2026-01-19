@@ -30,9 +30,10 @@ class CarDetailsViewBody extends StatelessWidget {
           SizedBox(
             height: 10.h,
           ),
+          carsInfoEntity.nextChange !=0  &&  carsInfoEntity.nextChange !=null ?
           OilChangeReminderContainer(
               txt:
-                  '${carsInfoEntity.nextChange} ${S.of(context).Km}'),
+                  '${carsInfoEntity.nextChange} ${S.of(context).Km}') : const SizedBox.shrink(),
           SizedBox(
             height: 20.h,
           ),
