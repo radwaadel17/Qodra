@@ -6,7 +6,7 @@ import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/app_text_styles.dart';
 import 'package:qodraapp/features/home/domain/entities/work_shop_entity.dart';
-import 'package:qodraapp/features/home/presentation/views/widgets/workshop%20container/details_opening_of_workshop.dart';
+import 'package:qodraapp/features/home/presentation/views/widgets/details_text.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 class NameAndAdressOfWorkShop extends StatelessWidget {
@@ -45,7 +45,7 @@ class NameAndAdressOfWorkShop extends StatelessWidget {
                 style: AppTextStyles.text12Regular
                     .copyWith(color: AppColors.darkGray),
               )),
-              Expanded(
+              /* Expanded(
                 child: DetailsAndOpeninigOfWorkshop(
                   onTap: () {
                     Navigator.pushNamed(
@@ -53,7 +53,17 @@ class NameAndAdressOfWorkShop extends StatelessWidget {
                         arguments: workShopEntity);
                   },
                 ),
-              ),
+              ), */
+              Padding(
+                padding: EdgeInsets.symmetric(horizontal: 8.w),
+                child: DetalisText(
+                  onTap: (){
+                      Navigator.pushNamed(
+                        context, RoutesName.workshopDetailsScreen,
+                        arguments: workShopEntity);
+                  },
+                ),
+              )
             ],
           ),
         ],

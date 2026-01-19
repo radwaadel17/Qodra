@@ -9,7 +9,7 @@ class CustomHomebar extends StatelessWidget {
   Widget build(BuildContext context) {
     return SafeArea(
       child: Padding(
-        padding: EdgeInsets.all(8.0.r),
+        padding: EdgeInsets.all(16.r),
         child: Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [

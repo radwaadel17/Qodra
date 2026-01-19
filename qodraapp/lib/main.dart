@@ -45,8 +45,7 @@ Future<void> main() async {
   setup();
   await SharedPrefs.init();
   await SecurePrefs.init();
-  String deviceId = await getDeviceId();
-  print('Device ID: $deviceId');
+  await getDeviceId();
   // 4) Init local notifications + FCM handlers + print token
   await MessagingConfig.init();
 
