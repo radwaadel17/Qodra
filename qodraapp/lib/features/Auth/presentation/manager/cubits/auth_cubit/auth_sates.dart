@@ -13,3 +13,7 @@ class AuthSucsess extends AuthSates {
   final String token;
   AuthSucsess({required this.token});
 }
+
+class ResetPasswordSucsess extends AuthSates {
+ 
+}

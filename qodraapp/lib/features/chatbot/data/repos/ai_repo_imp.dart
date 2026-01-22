@@ -9,7 +9,7 @@ class AiRepoImp implements AiRepo {
   RemoteDataSourceAi remoteDataSource;
   AiRepoImp(this.remoteDataSource);
   @override
-  Future<Either<Faluire, MessageEntity>> getAiResponse(
+  Future<Either<Failure, MessageEntity>> getAiResponse(
       {required String msg}) async {
     try {
       MessageEntity responseMsg =

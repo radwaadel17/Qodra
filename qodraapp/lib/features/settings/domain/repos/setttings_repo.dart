@@ -2,6 +2,6 @@ import 'package:dartz/dartz.dart';
 import 'package:qodraapp/core/errors/faluire.dart';
 
 abstract class SetttingsRepo {
-  Future<Either<Faluire, void>> transferWorkshop(
+  Future<Either<Failure, void>> transferWorkshop(
       {required String token, required String code, required String reason});
 }

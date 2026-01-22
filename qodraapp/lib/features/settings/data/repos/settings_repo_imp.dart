@@ -8,7 +8,7 @@ class SettingsRepoImp implements SetttingsRepo {
   SettingsRemoteDataSources remoteDataSources;
   SettingsRepoImp({required this.remoteDataSources});
   @override
-  Future<Either<Faluire, void>> transferWorkshop(
+  Future<Either<Failure, void>> transferWorkshop(
       {required String token,
       required String code,
       required String reason}) async {

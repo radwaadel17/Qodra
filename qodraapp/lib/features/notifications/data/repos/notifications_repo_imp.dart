@@ -14,7 +14,7 @@ class NotificationsRepoImp implements NotificationsRepo {
 
   NotificationsRepoImp({required this.notificationsRemoteDataSourceImp ,required this.notificationsLocalDataSourceImp  ,required this.networkInfo});
   @override
-  Future<Either<Faluire, List<NotificationEntity>>> getNotifactions(
+  Future<Either<Failure, List<NotificationEntity>>> getNotifactions(
       {required int notificationType, required String token}) async {
     try {
       if(!await  networkInfo.hasInternet()){

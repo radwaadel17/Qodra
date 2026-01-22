@@ -1,11 +1,11 @@
 import 'package:dio/dio.dart';
 
-abstract class Faluire {
+abstract class Failure {
   String errorMessage;
-  Faluire({required this.errorMessage});
+  Failure({required this.errorMessage});
 }
 
-class ServerFailure extends Faluire {
+class ServerFailure extends Failure {
   // ignore: non_constant_identifier_names
   factory ServerFailure.FromBadResponse(int? statusCode, dynamic response) {
   

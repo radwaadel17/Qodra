@@ -59,7 +59,7 @@ void setup() {
 
   // ---------- Repos ----------
   getIt.registerLazySingleton<AuthRepoImp>(
-    () => AuthRepoImp(RemoteDataSourceImp(getIt<ApiServices>())),
+    () => AuthRepoImp(RemoteDataSourceImp(getIt<ApiServices>()) , getIt<NetworkInfo>()),
   );
 
   getIt.registerLazySingleton<HomeRepoImp>(

@@ -4,10 +4,8 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:device_preview/device_preview.dart';
 import 'package:hive_flutter/hive_flutter.dart';
-
 import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
-
 import 'package:qodraapp/core/cubits/localization_cubit/localization_cubit.dart';
 import 'package:qodraapp/core/cubits/localization_cubit/localization_cubit_states.dart';
 import 'package:qodraapp/core/services/bloc_observer.dart';
@@ -19,6 +17,8 @@ import 'package:qodraapp/core/services/shared_perefrences.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
+import 'package:qodraapp/features/Auth/data/repos/auth_repo_imp.dart';
+import 'package:qodraapp/features/Auth/presentation/manager/cubits/auth_cubit/auth_cubit.dart';
 import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/service_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
@@ -67,8 +67,13 @@ Future<void> main() async {
   Bloc.observer = MyBlocObserver();
 
   runApp(
-    BlocProvider(
-      create: (context) => LocalizationCubit(),
+
+    MultiBlocProvider(
+      providers: [
+        BlocProvider(create:  (context) => LocalizationCubit(), ) , 
+        BlocProvider(create: (context) => AuthCubit(getIt<AuthRepoImp>()))
+      ],
+      
       child: const Qodra(),
     ),
   );

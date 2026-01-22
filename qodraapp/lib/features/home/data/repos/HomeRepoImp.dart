@@ -22,7 +22,7 @@ class HomeRepoImp implements HomeRepo {
   });
 
   @override
-  Future<Either<Faluire, UserInfoEntity>> getUserInfo({
+  Future<Either<Failure, UserInfoEntity>> getUserInfo({
     required String id,
     bool? isRefresh,
   }) async {
@@ -46,7 +46,7 @@ class HomeRepoImp implements HomeRepo {
 
   //--------------------------------------------------------
   @override
-  Future<Either<Faluire, List<CarsInfoEntity>>> getCarsInfo({
+  Future<Either<Failure, List<CarsInfoEntity>>> getCarsInfo({
     required String customerId,
     required String token,
     bool? isRefresh,
@@ -72,7 +72,7 @@ class HomeRepoImp implements HomeRepo {
   //---------------------------------------------------------------
 
   @override
-  Future<Either<Faluire, List<ServiceEntity>>> getLatestServicesInfo({
+  Future<Either<Failure, List<ServiceEntity>>> getLatestServicesInfo({
     required String userId,
     bool? isRefresh,
   }) async {
@@ -97,7 +97,7 @@ class HomeRepoImp implements HomeRepo {
   //-------------------------------------------------------------
   
   @override
-  Future<Either<Faluire, WorkShopEntity>> getWorkShopInfo({
+  Future<Either<Failure, WorkShopEntity>> getWorkShopInfo({
     required String token,
     bool? isRefresh,
   }) async {
@@ -122,7 +122,7 @@ class HomeRepoImp implements HomeRepo {
   //--------------------------------------------------------
 
   @override
-  Future<Either<Faluire, List<ServiceEntity>>> getLatestServicesInfoOfCar({
+  Future<Either<Failure, List<ServiceEntity>>> getLatestServicesInfoOfCar({
     required String token,
     required int carId,
   }) async {
