@@ -17,6 +17,7 @@ class SquareContainerCode extends StatelessWidget {
         boxShadow: const [AppShadows.dropShadow],
       ),
       child: TextField(
+        textDirection: TextDirection.ltr,
         controller: textEditingController,
         textAlign: TextAlign.center,
         keyboardType: TextInputType.number,
