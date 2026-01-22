@@ -1424,6 +1424,56 @@ class S {
       args: [],
     );
   }
+
+  /// `Code sent successfully, please check WhatsApp`
+  String get otp_sent_success {
+    return Intl.message(
+      'Code sent successfully, please check WhatsApp',
+      name: 'otp_sent_success',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `The number is not registered for the workshop`
+  String get phone_not_registered {
+    return Intl.message(
+      'The number is not registered for the workshop',
+      name: 'phone_not_registered',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Invalid OTP, please try again`
+  String get invalid_otp {
+    return Intl.message(
+      'Invalid OTP, please try again',
+      name: 'invalid_otp',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `OTP is correct, you can change your password`
+  String get otp_correct {
+    return Intl.message(
+      'OTP is correct, you can change your password',
+      name: 'otp_correct',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Password changed successfully`
+  String get password_changed_reset {
+    return Intl.message(
+      'Password changed successfully',
+      name: 'password_changed_reset',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

@@ -53,13 +53,17 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
         settings: settings,
       );
     case RoutesName.otpVerfication:
+    final String PhoneNum = settings.arguments as String ;
       return buildFadeRoute(
-        page: const OtpView(),
+        page:  OtpView( phoneNum: PhoneNum,  
+        ),
         settings: settings,
+        
       );
     case RoutesName.resetPasswordScreen:
+      final String PhoneNum = settings.arguments as String ;
       return buildFadeRoute(
-        page: const ResetPasswordView(),
+        page:  ResetPasswordView(phoneNum: PhoneNum,),
         settings: settings,
       );
     case RoutesName.homeScreen:

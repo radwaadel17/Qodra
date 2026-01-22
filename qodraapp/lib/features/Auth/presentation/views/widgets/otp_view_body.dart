@@ -1,20 +1,23 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/functions/error_bar_function.dart';
 import 'package:qodraapp/core/utlis/appImages.dart';
-import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/widgets/custom_app_bar.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
 import 'package:qodraapp/features/Auth/presentation/helpers/clear_code_function.dart';
 import 'package:qodraapp/features/Auth/presentation/helpers/code_calc_function.dart';
+import 'package:qodraapp/features/Auth/presentation/manager/cubits/send_otp_cubit/reset_cubit.dart';
+import 'package:qodraapp/features/Auth/presentation/manager/cubits/verfiy_otp_cubit/verify_otp_cubit.dart';
 import 'package:qodraapp/features/Auth/presentation/views/widgets/otp_row_codes.dart';
 import 'package:qodraapp/features/Auth/presentation/views/widgets/resend_code_text.dart';
 import 'package:qodraapp/features/Auth/presentation/views/widgets/sub_title_text.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 class OtpVerificationBody extends StatefulWidget {
-  const OtpVerificationBody({super.key});
+  const OtpVerificationBody({super.key, required this.phoneNum});
+  final String phoneNum ; 
 
   @override
   State<OtpVerificationBody> createState() => _OtpVerificationBodyState();
@@ -30,7 +33,7 @@ class _OtpVerificationBodyState extends State<OtpVerificationBody> {
     super.initState();
     startTimer();
     textEditingControllerList =
-        List.generate(5, (_) => TextEditingController());
+        List.generate(6, (_) => TextEditingController());
   }
   //----------------------------------------------------------------
 
@@ -62,7 +65,9 @@ class _OtpVerificationBodyState extends State<OtpVerificationBody> {
               if (seconds != 0) {
                 buildErrorBar(context, S.of(context).waitUntilTimerEnds);
               } else {
+                BlocProvider.of<SendOtpCubit>(context).sendOtp(phoneNum: widget.phoneNum);
                 clearData(textEditingControllerList);
+                startTimer();
               }
             }),
         const SizedBox(
@@ -73,7 +78,7 @@ class _OtpVerificationBodyState extends State<OtpVerificationBody> {
           onPressed: () {
             String code = codeCalc(textEditingControllerList);
             debugPrint(code);
-            Navigator.pushNamed(context, RoutesName.resetPasswordScreen);
+            BlocProvider.of<VerifyOtpCubit>(context).verfiyOtp(phone: widget.phoneNum, otp: code);
           },
           isOutlined: true,
         )

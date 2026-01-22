@@ -149,6 +149,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "invalidWorkshopTxt": MessageLookupByLibrary.simpleMessage(
       "كود الورشة غير صالح",
     ),
+    "invalid_otp": MessageLookupByLibrary.simpleMessage(
+      "الرمز خاطئ، حاول مرة أخرى",
+    ),
     "kilometersCount": MessageLookupByLibrary.simpleMessage("عدد الكيلومترات"),
     "language": MessageLookupByLibrary.simpleMessage("اللغة"),
     "language_ar": MessageLookupByLibrary.simpleMessage("العربية"),
@@ -252,14 +255,26 @@ class MessageLookup extends MessageLookupByLibrary {
     "order_review_message": MessageLookupByLibrary.simpleMessage(
       "الطلب قيد المراجعة\nسيتم إشعارك عند معالجة الطلب. قد يستغرق الأمر من 24 إلى 48 ساعة.",
     ),
+    "otp_correct": MessageLookupByLibrary.simpleMessage(
+      "رمز التحقق صحيح، يمكنك تغيير كلمة المرور",
+    ),
+    "otp_sent_success": MessageLookupByLibrary.simpleMessage(
+      "تم ارسال الكود بنجاح، برجاء الاطلاع على الواتساب",
+    ),
     "passwordRules": MessageLookupByLibrary.simpleMessage("قواعد كلمة السر"),
     "password_changed": MessageLookupByLibrary.simpleMessage(
       "تم تغيير كلمة السر بنجاح",
+    ),
+    "password_changed_reset": MessageLookupByLibrary.simpleMessage(
+      "تم تغيير الباسورد بنجاح",
     ),
     "passwordsDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "كلمتا السر غير متطابقتين",
     ),
     "phoneNumber": MessageLookupByLibrary.simpleMessage("رقم الهاتف"),
+    "phone_not_registered": MessageLookupByLibrary.simpleMessage(
+      "الرقم غير مسجل للورشه",
+    ),
     "plateNumber": MessageLookupByLibrary.simpleMessage("رقم اللوحة"),
     "reason_placeholder": MessageLookupByLibrary.simpleMessage(
       "قم بإدخال سبب طلب النقل ..",

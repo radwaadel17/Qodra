@@ -179,7 +179,14 @@
   "no_internet_retry": "لا يوجد اتصال بالإنترنت، أعد المحاولة" , 
   "error_occurred": "حدث خطأ ما",
   "error_occurred_retry": "حدث خطأ ما، يرجى إعادة المحاولة" ,
-  "no_notifications_available_retry": "لا توجد إشعارات متاحة، أعد المحاولة"
+  "no_notifications_available_retry": "لا توجد إشعارات متاحة، أعد المحاولة" ,
+
+
+  "otp_sent_success": "تم ارسال الكود بنجاح، برجاء الاطلاع على الواتساب",
+  "phone_not_registered": "الرقم غير مسجل للورشه" ,
+  "invalid_otp": "الرمز خاطئ، حاول مرة أخرى"  ,
+  "otp_correct": "رمز التحقق صحيح، يمكنك تغيير كلمة المرور" ,
+  "password_changed_reset": "تم تغيير الباسورد بنجاح"
 
 
 

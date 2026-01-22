@@ -28,7 +28,7 @@ class LangAndAddetionalSettingsContainer extends StatelessWidget {
               AdditonalSettingsRow(
                 txt: S.of(context).changePassword,
                 onTap: () {
-                  Navigator.pushNamed(context, RoutesName.resetPasswordScreen);
+                  Navigator.pushNamed(context, RoutesName.forgotPasswordScreen);
                 },
               ),
               AdditonalSettingsRow(

@@ -17,7 +17,7 @@ class OtpRowCodes extends StatelessWidget {
       child: Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: List.generate(
-              5,
+              6,
               (index) => SquareContainerCode(
                   textEditingController: textEditingControllerList[index]))),
     );

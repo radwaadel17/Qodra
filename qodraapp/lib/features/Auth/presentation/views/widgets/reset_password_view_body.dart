@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:qodraapp/core/functions/error_bar_function.dart';
 import 'package:qodraapp/core/functions/show_success_dialog.dart';
@@ -7,12 +8,14 @@ import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/widgets/custom_app_bar.dart';
 import 'package:qodraapp/core/widgets/custom_text_button.dart';
 import 'package:qodraapp/core/widgets/custom_text_field.dart';
+import 'package:qodraapp/features/Auth/presentation/manager/cubits/reset_password_cubit/resets_cubit.dart';
 import 'package:qodraapp/features/Auth/presentation/views/widgets/rules_password_container.dart';
 import 'package:qodraapp/features/Auth/presentation/views/widgets/sub_title_text.dart';
 import 'package:qodraapp/generated/l10n.dart';
 
 class ResetPasswordViewBody extends StatefulWidget {
-  const ResetPasswordViewBody({super.key});
+  const ResetPasswordViewBody({super.key, required this.phoneNum});
+  final String phoneNum ; 
 
   @override
   State<ResetPasswordViewBody> createState() => _ResetPasswordViewBodyState();
@@ -34,7 +37,7 @@ class _ResetPasswordViewBodyState extends State<ResetPasswordViewBody> {
   @override
   Widget build(BuildContext context) {
     return SingleChildScrollView(
-      physics: const BouncingScrollPhysics(),
+      physics: const AlwaysScrollableScrollPhysics(),
       child: Column(
         children: [
           CustomAppBar(
@@ -85,7 +88,7 @@ class _ResetPasswordViewBodyState extends State<ResetPasswordViewBody> {
                     textEditingControllerList[1].text) {
                   buildErrorBar(context, S.of(context).passwordsDoNotMatch);
                 } else {
-                  changePasswordWarning(context);
+                  BlocProvider.of<ResetPasswordCubit>(context).resetPassword(phone: widget.phoneNum, newPassword: textEditingControllerList[0].text);
                 }
               })
         ],

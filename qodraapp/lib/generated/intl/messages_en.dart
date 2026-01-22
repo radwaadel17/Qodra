@@ -152,6 +152,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "invalidWorkshopTxt": MessageLookupByLibrary.simpleMessage(
       "Invalid workshop code",
     ),
+    "invalid_otp": MessageLookupByLibrary.simpleMessage(
+      "Invalid OTP, please try again",
+    ),
     "kilometersCount": MessageLookupByLibrary.simpleMessage("Kilometers Count"),
     "language": MessageLookupByLibrary.simpleMessage("Language"),
     "language_ar": MessageLookupByLibrary.simpleMessage("Arabic"),
@@ -253,14 +256,26 @@ class MessageLookup extends MessageLookupByLibrary {
     "order_review_message": MessageLookupByLibrary.simpleMessage(
       "The request is under review\nYou will be notified once the request is processed. This may take 24 to 48 hours.",
     ),
+    "otp_correct": MessageLookupByLibrary.simpleMessage(
+      "OTP is correct, you can change your password",
+    ),
+    "otp_sent_success": MessageLookupByLibrary.simpleMessage(
+      "Code sent successfully, please check WhatsApp",
+    ),
     "passwordRules": MessageLookupByLibrary.simpleMessage("Password Rules"),
     "password_changed": MessageLookupByLibrary.simpleMessage(
+      "Password changed successfully",
+    ),
+    "password_changed_reset": MessageLookupByLibrary.simpleMessage(
       "Password changed successfully",
     ),
     "passwordsDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "Passwords do not match",
     ),
     "phoneNumber": MessageLookupByLibrary.simpleMessage("Phone Number"),
+    "phone_not_registered": MessageLookupByLibrary.simpleMessage(
+      "The number is not registered for the workshop",
+    ),
     "plateNumber": MessageLookupByLibrary.simpleMessage("Plate Number"),
     "reason_placeholder": MessageLookupByLibrary.simpleMessage(
       "Enter the reason for the transfer request...",

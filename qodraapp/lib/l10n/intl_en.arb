@@ -179,7 +179,17 @@
   "no_internet_retry": "No internet connection, please try again",
   "error_occurred": "An error occurred",
   "error_occurred_retry": "An error occurred, please try again" , 
-  "no_notifications_available_retry": "No notifications available, please try again"
+  "no_notifications_available_retry": "No notifications available, please try again" ,
+
+  "otp_sent_success": "Code sent successfully, please check WhatsApp",
+  "phone_not_registered": "The number is not registered for the workshop" , 
+  "invalid_otp": "Invalid OTP, please try again" ,
+  "otp_correct": "OTP is correct, you can change your password" ,
+  "password_changed_reset": "Password changed successfully"
+
+
+
+
 
 
 

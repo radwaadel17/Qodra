@@ -17,8 +17,6 @@ import 'package:qodraapp/core/services/shared_perefrences.dart';
 import 'package:qodraapp/core/utlis/app_colors.dart';
 import 'package:qodraapp/core/utlis/app_routes_name.dart';
 import 'package:qodraapp/core/utlis/constants.dart';
-import 'package:qodraapp/features/Auth/data/repos/auth_repo_imp.dart';
-import 'package:qodraapp/features/Auth/presentation/manager/cubits/auth_cubit/auth_cubit.dart';
 import 'package:qodraapp/features/home/domain/entities/cars_info_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/service_entity.dart';
 import 'package:qodraapp/features/home/domain/entities/user_info_entity.dart';
@@ -39,7 +37,6 @@ Future<void> main() async {
 
   // 2) Register background handler
   FirebaseMessaging.onBackgroundMessage(firebaseMessagingBackgroundHandler);
-
 
   // 3) App services
   setup();
@@ -67,13 +64,12 @@ Future<void> main() async {
   Bloc.observer = MyBlocObserver();
 
   runApp(
-
     MultiBlocProvider(
       providers: [
-        BlocProvider(create:  (context) => LocalizationCubit(), ) , 
-        BlocProvider(create: (context) => AuthCubit(getIt<AuthRepoImp>()))
+        BlocProvider(
+          create: (context) => LocalizationCubit(),
+        ),
       ],
-      
       child: const Qodra(),
     ),
   );
@@ -92,7 +88,8 @@ class Qodra extends StatelessWidget {
           Locale locale = const Locale('ar');
           if (state is LoadedLocalization) {
             locale = state.locale;
-            SharedPrefs.setString(selectedLanguageType, state.locale.languageCode);
+            SharedPrefs.setString(
+                selectedLanguageType, state.locale.languageCode);
           }
 
           return MaterialApp(

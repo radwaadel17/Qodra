@@ -1,19 +1,20 @@
-abstract class AuthSates {}
+abstract class AuthStates {}
 
-class AuthSateInit extends AuthSates {}
+class AuthSateInit extends AuthStates {}
 
-class AuthLoading extends AuthSates {}
+class AuthLoading extends AuthStates {}
 
-class AuthFaluire extends AuthSates {
+class AuthFaluire extends AuthStates {
   final String errorMessage;
   AuthFaluire({required this.errorMessage});
 }
 
-class AuthSucsess extends AuthSates {
+class AuthSucsess extends AuthStates {
   final String token;
   AuthSucsess({required this.token});
 }
 
-class ResetPasswordSucsess extends AuthSates {
+class ResetPasswordSucsess extends AuthStates {
  
 }
+
