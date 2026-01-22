@@ -40,7 +40,10 @@ class _LoginViewBodyState extends State<LoginViewBody> {
           });
         } else if (state is AuthFaluire) {
           isLoading = false;
-          final String msg = getErrorMessage(state.errorMessage, context);
+          if (state.errorMessage == 'No Internet Connection') {
+            buildErrorBar(context, S.of(context).no_internet_retry);
+          }
+        final String msg = getErrorMessage(state.errorMessage, context);
          buildErrorBar(context, msg);
         } else {
           isLoading = false;
