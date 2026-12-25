@@ -3,7 +3,7 @@
   <h1>WARSHTAK — ورشتك</h1>
 
   <p>
-    <strong>Smart Vehicle Maintenance & Service History Tracker</strong><br />
+    <strong>Smart Vehicle Maintenance &amp; Service History Tracker</strong><br />
     Published by <strong>Qudra</strong> &nbsp;&bull;&nbsp; Live on Google Play &amp; App Store
   </p>
 
@@ -137,10 +137,10 @@
 
 <br />
 
-<h2>My Role</h2>
+<h2>Our Role</h2>
 
 <p>
-  I built the app end to end: the interface, the data layer, the API integration, and both store releases (including the listings and the updates).
+  We built the app end to end: the interface, the data layer, the API integration, and both store releases (including the listings and the updates).
 </p>
 
 <br />
