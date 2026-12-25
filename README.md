@@ -21,11 +21,11 @@
   </p>
 
   <p>
-    <a href="https://apps.apple.com/">
+    <a href="https://apps.apple.com/ai/app/warshtak/id6777786981">
       <img src="https://img.shields.io/badge/Download%20on-App%20Store-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store" />
     </a>
     &nbsp;
-    <a href="https://play.google.com/store">
+    <a href="https://play.google.com/store/apps/details?id=com.qudra.zabtly">
       <img src="https://img.shields.io/badge/Get%20it%20on-Google%20Play-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play" />
     </a>
   </p>
